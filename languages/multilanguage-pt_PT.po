@@ -1,0 +1,6468 @@
+# Copyright (C) 2026 BestWebSoft
+# This file is distributed under the GPLv3 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Multilanguage by BestWebSoft 1.5.3\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/src\n"
+"POT-Creation-Date: 2026-12-25T23:57:08+00:00\n"
+"PO-Revision-Date: 2026-12-25T23:57:08+00:00\n"
+"Last-Translator: Automatically generated\n"
+"Language-Team: none\n"
+"Language: pt\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: WP-CLI 3.0.1\n"
+
+#. Plugin Name of the plugin
+#: multilanguage.php:3
+msgid "Multilanguage by BestWebSoft"
+msgstr "Multilanguage by BestWebSoft"
+
+#. Plugin URI of the plugin
+#: multilanguage.php:4
+msgid "https://bestwebsoft.com/products/wordpress/plugins/multilanguage/"
+msgstr "https://bestwebsoft.com/products/wordpress/plugins/multilanguage/"
+
+#. Description of the plugin
+#. AI-generated
+#: multilanguage.php:5 bws_menu/product_list.php:158
+msgid ""
+"Translate WordPress website content to other languages manually. Create "
+"multilingual pages, posts, widgets, menus, etc."
+msgstr ""
+"Traduza o conteúdo do site WordPress para outros idiomas manualmente. Crie "
+"páginas, posts, widgets, menus multilíngues, etc."
+
+#. Author of the plugin
+#: multilanguage.php:6
+msgid "BestWebSoft"
+msgstr "BestWebSoft"
+
+#. Author URI of the plugin
+#: multilanguage.php:10
+msgid "https://bestwebsoft.com/"
+msgstr "https://bestwebsoft.com/"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:95 bws_menu/bws_functions.php:298
+msgid "requires"
+msgstr "requer"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:97
+msgid ""
+"or higher, that is why it has been deactivated! Please upgrade WordPress and"
+" try again."
+msgstr ""
+"ou superior, por isso foi desativado! Por favor, atualize o WordPress e "
+"tente novamente."
+
+#. AI-generated
+#: bws_menu/bws_functions.php:98
+msgid "Back to the WordPress"
+msgstr "Voltar para o WordPress"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:100
+msgid "Plugins page"
+msgstr "Página de Plugins"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:124
+msgid "Like the plugin?"
+msgstr "Gostou do plugin?"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:125
+#, php-format
+msgid "%s reviews"
+msgstr "%s avaliações"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:126
+msgid "Rate it"
+msgstr "Avalie-o"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:135
+msgid "Need help?"
+msgstr "Precisa de ajuda?"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:136 bws_menu/bws_functions.php:1264
+#: bws_menu/class-bws-settings.php:1216
+msgid "Visit Help Center"
+msgstr "Visite o Centro de Ajuda"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:139
+msgid "Want to support the plugin?"
+msgstr "Quer apoiar o plugin?"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:140 bws_menu/bws_menu.php:708
+msgid "Donate"
+msgstr "Doar"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:170
+msgid "WARNING: Illegal use notification"
+msgstr "AVISO: Notificação de uso ilegal"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:170
+msgid ""
+"You can use one license of the Pro plugin for one domain only. Please check "
+"and edit your license or domain if necessary using your personal Client "
+"Area. We strongly recommend you to solve the problem within 24 hours, "
+"otherwise the Pro plugin will be deactivated."
+msgstr ""
+"Você pode usar uma licença do plugin Pro para um domínio apenas. Por favor, "
+"verifique e edite sua licença ou domínio, se necessário, usando sua área "
+"pessoal de cliente. Recomendamos fortemente que você resolva o problema em "
+"até 24 horas, caso contrário, o plugin Pro será desativado."
+
+#. AI-generated
+#: bws_menu/bws_functions.php:170 bws_menu/bws_functions.php:262
+#: bws_menu/bws_menu.php:805 bws_menu/class-bws-settings.php:194
+#: js/editor_blocks.js:3908 js/editor_blocks.js:7880 js/editor_blocks.js:7885
+#: js/editor_blocks.js:7890 js/editor_blocks.js:7895 js/editor_blocks.js:7900
+#: js/editor_blocks.js:7905 js/editor_blocks.js:12322
+#: js/editor_blocks.js:12323
+msgid "Learn More"
+msgstr "Saiba Mais"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:189
+msgid ""
+"Notice: Your Pro Trial license has expired. To continue using the plugin, "
+"you should buy a Pro license"
+msgstr ""
+"Aviso: Sua licença de teste do Pro expirou. Para continuar usando o plugin, "
+"você deve comprar uma licença Pro."
+
+#. AI-generated
+#: bws_menu/bws_functions.php:191
+msgid ""
+"Your license has expired. To continue getting top-priority support and "
+"plugin updates, you should extend it."
+msgstr ""
+"Sua licença expirou. Para continuar recebendo suporte prioritário e "
+"atualizações do plugin, você deve renová-la."
+
+#. AI-generated
+#: bws_menu/bws_functions.php:191 bws_menu/bws_functions.php:282
+#: js/editor_blocks.js:17553
+msgid "Learn more"
+msgstr "Saiba mais"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:211
+#, php-format
+msgid "Notice: You are using the Pro Trial license of %s plugin."
+msgstr "Aviso: Você está usando a licença de teste do Pro do plugin %s."
+
+#. AI-generated
+#: bws_menu/bws_functions.php:213
+msgid "Notice: You are using the Pro Trial license of plugin."
+msgstr "Aviso: Você está usando a licença de teste do Pro do plugin."
+
+#. AI-generated
+#: bws_menu/bws_functions.php:216
+msgid "The Pro Trial license will expire on"
+msgstr "A licença de teste Pro expirará em"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:253 bws_menu/bws_functions.php:278
+#: bws_menu/bws_functions.php:328 bws_menu/bws_functions.php:338
+#: bws_menu/bws_functions.php:596 bws_menu/bws_functions.php:629
+msgid "Close notice"
+msgstr "Fechar aviso"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:258
+msgid "It’s time to upgrade your"
+msgstr "É hora de atualizar seu"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:258
+msgid "to"
+msgstr "para"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:258
+msgid "version!"
+msgstr "versão!"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:259
+msgid "Extend standard plugin functionality with new great options."
+msgstr "Estenda a funcionalidade padrão do plugin com novas opções incríveis."
+
+#. AI-generated
+#: bws_menu/bws_functions.php:282
+#, php-format
+msgid ""
+"Your license key for %1$s expires on %2$s and you won't be granted TOP-"
+"PRIORITY SUPPORT or UPDATES."
+msgstr ""
+"Sua chave de licença para %1$s expira em %2$s e você não terá suporte "
+"prioritário ou atualizações."
+
+#. AI-generated
+#: bws_menu/bws_functions.php:300
+msgid ""
+"or higher! We do not guarantee that our plugin will work correctly. Please "
+"upgrade to WordPress latest version."
+msgstr ""
+"ou superior! Não garantimos que nosso plugin funcionará corretamente. Por "
+"favor, atualize para a versão mais recente do WordPress."
+
+#. AI-generated
+#: bws_menu/bws_functions.php:318
+#, php-format
+msgid "Thank you for installing %s plugin!"
+msgstr "Obrigado por instalar o plugin %s!"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:320
+msgid "Let's get started"
+msgstr "Vamos começar"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:321 bws_menu/bws_functions.php:354
+#: bws_menu/bws_menu.php:714 bws_menu/bws_menu.php:716
+#: includes/class-mltlngg-settings.php:31 js/editor_blocks.js:3724
+msgid "Settings"
+msgstr "Configurações"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:323 bws_menu/bws_menu.php:417
+#: bws_menu/class-bws-settings.php:929 bws_menu/class-bws-settings.php:1219
+#: bws_menu/class-bws-settings.php:1232 bws_menu/deprecated.php:262
+msgid "or"
+msgstr "ou"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:324 bws_menu/bws_functions.php:356
+#: includes/table.php:547
+msgid "Add New"
+msgstr "Adicionar Novo"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:343
+msgid "Thank you for installing plugins by BestWebSoft!"
+msgstr "Obrigado por instalar plugins BestWebSoft!"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:345
+msgid "More Details"
+msgstr "Mais Detalhes"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:346
+msgid "Less Details"
+msgstr "Menos Detalhes"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:377
+msgid "Deprecated function(-s) is used on the site here:"
+msgstr "Função(-ões) depreciada(-as) está(-ão) sendo usada(-as) no site aqui:"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:395
+msgid ""
+"This function(-s) will be removed over time. Please update the product(-s)."
+msgstr ""
+"Esta função(-ões) será(-ão) removida(-as) ao longo do tempo. Por favor, "
+"atualize o produto(-os)."
+
+#. AI-generated
+#: bws_menu/bws_functions.php:591
+#, php-format
+msgid "Thank you for choosing %s plugin!"
+msgstr "Obrigado por escolher o plugin %s!"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:592
+msgid ""
+"If you have a feature, suggestion or idea you'd like to see in the plugin, "
+"we'd love to hear about it!"
+msgstr ""
+"Se você tem um recurso, sugestão ou ideia que gostaria de ver no plugin, "
+"adoraríamos ouvir sobre isso!"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:593
+msgid "Suggest a Feature"
+msgstr "Sugerir uma Funcionalidade"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:634
+msgid "Affiliate Program"
+msgstr "Programa de Afiliados"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:635
+#, php-format
+msgid "Get %s"
+msgstr "Obtenha %s"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:636
+msgid "from each BestWebSoft plugin and theme sale you refer"
+msgstr "de cada venda de plugins e temas BestWebSoft que você indicar"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:640
+msgid "Join affiliate program"
+msgstr "Junte-se ao programa de afiliados"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:644
+msgid "Promote and sell products"
+msgstr "Promova e venda produtos"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:648
+msgid "Get commission!"
+msgstr "Ganhe comissão!"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:653
+msgid "Start Now"
+msgstr "Começar Agora"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:670 bws_menu/class-bws-settings.php:658
+#: bws_menu/class-bws-settings.php:663 bws_menu/class-bws-settings.php:734
+#: bws_menu/class-bws-settings.php:739
+msgid "Notice"
+msgstr "Aviso"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:670
+msgid "The plugin's settings have been changed."
+msgstr "As configurações do plugin foram alteradas."
+
+#. AI-generated
+#: bws_menu/bws_functions.php:671 bws_menu/class-bws-settings.php:240
+#: bws_menu/class-bws-settings.php:268
+msgid "Save Changes"
+msgstr "Salvar Alterações"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:693
+msgid ""
+"You can always look at premium options by checking the \"Pro Options\" in "
+"the \"Misc\" tab."
+msgstr ""
+"Você sempre pode verificar as opções premium clicando em \"Opções Pro\" na "
+"aba \"Diversos\"."
+
+#. AI-generated
+#: bws_menu/bws_functions.php:895
+msgid "Add BWS Shortcode"
+msgstr "Adicionar Shortcode BWS"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:896
+msgid "Add BWS Plugins Shortcode"
+msgstr "Adicionar Shortcode de Plugins BWS"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:918
+msgid "Add shortcode"
+msgstr "Adicionar shortcode"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:918
+msgid "Add BestWebSoft plugins' shortcodes using this button."
+msgstr "Adicione shortcodes dos plugins BestWebSoft usando este botão."
+
+#. AI-generated
+#: bws_menu/bws_functions.php:1034 includes/class-mltlngg-settings.php:146
+#: includes/class-mltlngg-settings.php:332 includes/table.php:489
+msgid "Close"
+msgstr "Fechar"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:1127
+msgid "Are you sure you want to restore default settings?"
+msgstr "Tem certeza de que deseja restaurar as configurações padrão?"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:1130
+msgid "Yes, restore all settings"
+msgstr "Sim, restaurar todas as configurações"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:1131
+msgid "No, go back to the settings page"
+msgstr "Não, voltar para a página de configurações"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:1195
+msgid "Plugin"
+msgstr "Plugin"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:1204
+msgid "Shortcode settings"
+msgstr "Configurações de shortcode"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:1214
+msgid "The shortcode will be inserted"
+msgstr "O shortcode será inserido"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:1269
+msgid "FAQ"
+msgstr "Perguntas frequentes"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:1275
+msgid "For more information:"
+msgstr "Para mais informações:"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:1276 bws_menu/bws_menu.php:518
+#: bws_menu/class-bws-settings.php:890
+msgid "Documentation"
+msgstr "Documentação"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:1277 bws_menu/bws_menu.php:520
+#: bws_menu/class-bws-settings.php:892
+msgid "Video Instructions"
+msgstr "Instruções em vídeo"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:1278
+msgid "Submit a Request"
+msgstr "Enviar um pedido"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:125 bws_menu/class-bws-settings.php:994
+msgid "Wrong license key"
+msgstr "Chave de licença incorreta"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:147 bws_menu/class-bws-settings.php:1020
+#: bws_menu/class-bws-settings.php:1097 bws_menu/class-bws-settings.php:1136
+msgid ""
+"Something went wrong. Please try again later. If the error appears again, "
+"please contact us"
+msgstr ""
+"Algo deu errado. Por favor, tente novamente mais tarde. Se o erro persistir,"
+" entre em contato conosco"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:147 bws_menu/class-bws-settings.php:1020
+#: bws_menu/class-bws-settings.php:1097 bws_menu/class-bws-settings.php:1136
+msgid "We are sorry for inconvenience."
+msgstr "Sentimos muito pelo inconveniente."
+
+#. AI-generated
+#: bws_menu/bws_menu.php:154 bws_menu/class-bws-settings.php:1026
+#: bws_menu/class-bws-settings.php:1142
+msgid "Wrong license key."
+msgstr "Chave de licença incorreta."
+
+#. AI-generated
+#: bws_menu/bws_menu.php:156
+msgid ""
+"This license key is bound to another site. Change it via personal Client "
+"Area."
+msgstr ""
+"Esta chave de licença está vinculada a outro site. Altere-a via Área do "
+"Cliente pessoal."
+
+#. AI-generated
+#: bws_menu/bws_menu.php:156
+msgid "Log in"
+msgstr "Fazer login"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:158 bws_menu/bws_menu.php:425
+#: bws_menu/deprecated.php:174
+msgid ""
+"Unfortunately, you have exceeded the number of available tries per day."
+msgstr ""
+"Infelizmente, você excedeu o número de tentativas disponíveis por dia."
+
+#. AI-generated
+#: bws_menu/bws_menu.php:160
+#, php-format
+msgid ""
+"Unfortunately, Your license has expired. To continue getting top-priority "
+"support and plugin updates, you should extend it in your %s"
+msgstr ""
+"Infelizmente, sua licença expirou. Para continuar recebendo suporte "
+"prioritário e atualizações do plugin, você deve renová-la em seu %s"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:162 bws_menu/class-bws-settings.php:1150
+msgid ""
+"Unfortunately, the Pro licence was already installed to this domain. The Pro"
+" Trial license can be installed only once."
+msgstr ""
+"Infelizmente, a licença Pro já foi instalada neste domínio. A licença de "
+"teste Pro pode ser instalada apenas uma vez."
+
+#. AI-generated
+#: bws_menu/bws_menu.php:168 bws_menu/class-bws-settings.php:1041
+msgid "The license key is valid."
+msgstr "A chave de licença é válida."
+
+#. AI-generated
+#: bws_menu/bws_menu.php:170 bws_menu/class-bws-settings.php:1045
+msgid "Your license will expire on"
+msgstr "Sua licença expirará em"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:173
+msgid "Congratulations! Pro Membership license is activated successfully."
+msgstr "Parabéns! A licença do Pro Membership foi ativada com sucesso."
+
+#. AI-generated
+#: bws_menu/bws_menu.php:180 bws_menu/class-bws-settings.php:1160
+msgid ""
+"Something went wrong. Try again later or upload the plugin manually. We are "
+"sorry for inconvenience."
+msgstr ""
+"Algo deu errado. Tente novamente mais tarde ou faça o upload do plugin "
+"manualmente. Pedimos desculpas pelo inconveniente."
+
+#. AI-generated
+#: bws_menu/bws_menu.php:191
+msgid "Please enter your license key."
+msgstr "Por favor, insira sua chave de licença."
+
+#. AI-generated
+#: bws_menu/bws_menu.php:203
+msgid "Not set"
+msgstr "Não definido"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:206
+msgid "On"
+msgstr "Ligado"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:206
+msgid "Off"
+msgstr "Desligado"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:207 bws_menu/bws_menu.php:208
+#: bws_menu/bws_menu.php:209 bws_menu/bws_menu.php:210
+#: bws_menu/bws_menu.php:211 bws_menu/bws_menu.php:212
+#: bws_menu/bws_menu.php:221
+msgid "N/A"
+msgstr "N/A"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:212
+msgid "Mb"
+msgstr "Mb"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:213 bws_menu/bws_menu.php:214
+#: bws_menu/bws_menu.php:215 bws_menu/bws_menu.php:219
+msgid "Yes"
+msgstr "Sim"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:213 bws_menu/bws_menu.php:214
+#: bws_menu/bws_menu.php:215 bws_menu/bws_menu.php:219
+msgid "No"
+msgstr "Não"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:226
+msgid "WordPress Environment"
+msgstr "Ambiente do WordPress"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:228
+msgid "Home URL"
+msgstr "URL da Home"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:229
+msgid "Website URL"
+msgstr "URL do Website"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:230
+msgid "WP Version"
+msgstr "Versão do WP"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:231
+msgid "WP Multisite"
+msgstr "WP Multisite"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:232
+msgid "WP Memory Limit"
+msgstr "Limite de Memória do WP"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:233
+msgid "Active Theme"
+msgstr "Tema Ativo"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:233 bws_menu/bws_menu.php:278
+#: bws_menu/bws_menu.php:281
+#, php-format
+msgid "by %s"
+msgstr "por %s"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:237
+msgid "Server Environment"
+msgstr "Ambiente do Servidor"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:239
+msgid "Operating System"
+msgstr "Sistema Operacional"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:240
+msgid "Server"
+msgstr "Servidor"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:241
+msgid "PHP Version"
+msgstr "Versão do PHP"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:242
+msgid "PHP Allow URL fopen"
+msgstr "PHP Permitir URL fopen"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:243
+msgid "PHP Memory Limit"
+msgstr "Limite de Memória do PHP"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:244
+msgid "Memory Usage"
+msgstr "Uso de Memória"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:245
+msgid "PHP Max Upload Size"
+msgstr "Tamanho Máximo de Upload do PHP"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:246
+msgid "PHP Max Post Size"
+msgstr "Tamanho Máximo de Envio do PHP"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:247
+msgid "PHP Max Script Execute Time"
+msgstr "Tempo Máximo de Execução do Script do PHP"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:248
+msgid "PHP Exif support"
+msgstr "Suporte Exif do PHP"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:249
+msgid "PHP IPTC support"
+msgstr "Suporte IPTC do PHP"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:250
+msgid "PHP XML support"
+msgstr "Suporte XML do PHP"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:256
+msgid "Database"
+msgstr "Banco de Dados"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:258
+msgid "WP DB version"
+msgstr "Versão do WP DB"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:259
+msgid "MySQL version"
+msgstr "Versão do MySQL"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:260
+msgid "SQL Mode"
+msgstr "Modo SQL"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:264
+msgid "Active Plugins"
+msgstr "Plugins Ativos"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:269
+msgid "Inactive Plugins"
+msgstr "Plugins Inativos"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:290
+msgid "Please enter a valid email address."
+msgstr "Por favor, insira um endereço de email válido."
+
+#. AI-generated
+#: bws_menu/bws_menu.php:292
+#, php-format
+msgid "Email with system info is sent to %s."
+msgstr "Email com informações do sistema foi enviado para %s."
+
+#. AI-generated
+#: bws_menu/bws_menu.php:296
+msgid "Thank you for contacting us."
+msgstr "Obrigado por nos contatar."
+
+#. AI-generated
+#: bws_menu/bws_menu.php:320
+msgid "Sorry, email message could not be delivered."
+msgstr "Desculpe, a mensagem de email não pode ser entregue."
+
+#. AI-generated
+#: bws_menu/bws_menu.php:345 bws_menu/bws_menu.php:376
+#: bws_menu/bws_menu.php:470 bws_menu/deprecated.php:29
+msgid "Plugins"
+msgstr "Plugins"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:355 bws_menu/bws_menu.php:387
+#: bws_menu/bws_menu.php:790 bws_menu/deprecated.php:30
+msgid "Themes"
+msgstr "Temas"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:364 bws_menu/bws_menu.php:398
+#: bws_menu/bws_menu.php:826
+msgid "System status"
+msgstr "Status do sistema"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:405
+msgid "Support"
+msgstr "Suporte"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:406
+msgid "Manage purchased licenses & subscriptions"
+msgstr "Gerenciar licenças e assinaturas compradas"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:415
+#, php-format
+msgid "Get Access to %s+ Premium Plugins"
+msgstr "Obter Acesso a %s+ Plugins Premium"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:417
+msgid "Subscribe to Pro Membership"
+msgstr "Assine o Pro Membership"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:427 bws_menu/bws_menu.php:450
+#: bws_menu/class-bws-settings.php:946 bws_menu/deprecated.php:135
+msgid "Check license key"
+msgstr "Verificar chave de licença"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:436
+msgid "Enter your license key"
+msgstr "Digite sua chave de licença"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:448 bws_menu/bws_menu.php:722
+#: bws_menu/bws_menu.php:731 bws_menu/class-bws-settings.php:919
+#: bws_menu/deprecated.php:172 bws_menu/deprecated.php:180
+#: bws_menu/deprecated.php:270 bws_menu/deprecated.php:283
+msgid "Activate"
+msgstr "Ativar"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:471
+msgid "Upload Plugin"
+msgstr "Carregar Plugin"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:476
+#, php-format
+msgid ""
+"The plugin generated %d characters of <strong>unexpected output</strong> "
+"during activation. If you notice &#8220;headers already sent&#8221; "
+"messages, problems with syndication feeds or other issues, try deactivating "
+"or removing this plugin."
+msgstr ""
+"O plugin gerou %d caracteres de <strong>saída inesperada</strong> durante a "
+"ativação. Se você notar mensagens de &#8220;cabeçalhos já enviados&#8221;, "
+"problemas com feeds de sindicação ou outros problemas, tente desativar ou "
+"remover este plugin."
+
+#. AI-generated
+#: bws_menu/bws_menu.php:478
+msgid ""
+"Plugin could not be activated because it triggered a <strong>fatal "
+"error</strong>."
+msgstr ""
+"O plugin não pode ser ativado porque acionou um <strong>erro fatal</strong>."
+
+#. AI-generated
+#: bws_menu/bws_menu.php:483
+msgid "Plugin <strong>activated</strong>."
+msgstr "Plugin <strong>ativado</strong>."
+
+#. AI-generated
+#: bws_menu/bws_menu.php:500
+msgid "Download Pro Plugin"
+msgstr "Baixar Plugin Pro"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:502 bws_menu/class-bws-settings.php:873
+msgid "Your Pro plugin is ready"
+msgstr "Seu plugin Pro está pronto"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:504 bws_menu/class-bws-settings.php:875
+msgid "Your plugin has been zipped, and now is ready to download."
+msgstr "Seu plugin foi compactado e agora está pronto para download."
+
+#. AI-generated
+#: bws_menu/bws_menu.php:507 bws_menu/class-bws-settings.php:878
+msgid "Download Now"
+msgstr "Baixar Agora"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:511 bws_menu/class-bws-settings.php:882
+msgid "Need help installing the plugin?"
+msgstr "Precisa de ajuda para instalar o plugin?"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:513 bws_menu/class-bws-settings.php:884
+msgid ""
+"How to install WordPress plugin from your admin Dashboard (ZIP archive)"
+msgstr ""
+"Como instalar um plugin do WordPress a partir do seu painel de administração"
+" (arquivo ZIP)"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:516 bws_menu/class-bws-settings.php:888
+msgid "Get Started"
+msgstr "Começar"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:522 bws_menu/class-bws-settings.php:894
+msgid "Knowledge Base"
+msgstr "Base de Conhecimento"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:525
+msgid "Licenses & Domains"
+msgstr "Licenças e Domínios"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:530
+msgid "Client Area"
+msgstr "Área do Cliente"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:534
+msgid "Return to BestWebSoft Panel"
+msgstr "Voltar ao Painel BestWebSoft"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:550 bws_menu/bws_menu.php:588
+#: bws_menu/bws_menu.php:764 includes/class-mltlngg-settings.php:299
+#: includes/table.php:587
+msgid "All"
+msgstr "Todos"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:559 bws_menu/bws_menu.php:813
+msgid "Installed"
+msgstr "Instalados"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:568
+msgid "Not Installed"
+msgstr "Não Instalados"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:575
+msgid "Filter results"
+msgstr "Filtrar resultados"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:578 bws_menu/bws_menu.php:754
+#: js/editor_blocks.js:23772 js/editor_blocks.js:23969
+#: js/editor_blocks.js:24069
+msgid "Category"
+msgstr "Categoria"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:674
+msgid "Not installed"
+msgstr "Não instalado"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:678
+msgid "Renew to get updates"
+msgstr "Renove para receber atualizações"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:681
+#, php-format
+msgid "Update to v %s"
+msgstr "Atualizar para a versão %s"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:696 bws_menu/bws_menu.php:725
+msgid "Get Pro"
+msgstr "Obter Pro"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:702 bws_menu/class-bws-settings.php:207
+#: bws_menu/class-bws-settings.php:1229 includes/table.php:533
+msgid "Upgrade to Pro"
+msgstr "Upgrade para Pro"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:722 bws_menu/bws_menu.php:731
+msgid "Activate this plugin"
+msgstr "Ativar este plugin"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:736
+msgid "Install this plugin"
+msgstr "Instalar este plugin"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:736
+msgid "Install Now"
+msgstr "Instalar agora"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:749
+msgid "Nothing found. Try another criteria."
+msgstr "Nada encontrado. Tente outro critério."
+
+#. AI-generated
+#: bws_menu/bws_menu.php:802
+#, php-format
+msgid "By %s"
+msgstr "Por %s"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:811
+msgid "Already Installed"
+msgstr "Já Instalado"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:823
+msgid "Browse More WordPress Themes"
+msgstr "Navegar por mais temas do WordPress"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:844
+msgid "Send to support"
+msgstr "Enviar para suporte"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:851
+msgid "Send to custom email &#187;"
+msgstr "Enviar para e-mail personalizado &#187;"
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:179 js/editor_blocks.js:22685
+msgid "Information"
+msgstr "Informações"
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:194
+msgid "Inactive"
+msgstr "Inativo"
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:202
+msgid "Expired"
+msgstr "Expirado"
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:205
+#, php-format
+msgid "%s day(-s) left"
+msgstr "%s dia(s) restante(s)"
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:211
+#, php-format
+msgid "Expired on %s"
+msgstr "Expirou em %s"
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:211
+msgid "Renew Now"
+msgstr "Renovar Agora"
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:213 includes/table.php:594
+msgid "Active"
+msgstr "Ativo"
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:219
+msgid "License"
+msgstr "Licença"
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:222
+msgid "Status"
+msgstr "Status"
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:226
+msgid "Version"
+msgstr "Versão"
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:373
+msgid "All plugin settings were restored."
+msgstr "Todas as configurações do plugin foram restauradas."
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:544 includes/class-mltlngg-settings.php:33
+msgid "Custom Code"
+msgstr "Código Personalizado"
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:550
+msgid ""
+"The ability to add custom code is available in the Pro version. If the Pro "
+"version is not available please contact us via Help Center"
+msgstr ""
+"A capacidade de adicionar código personalizado está disponível na versão "
+"Pro. Se a versão Pro não estiver disponível, entre em contato conosco via "
+"Central de Ajuda"
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:561
+msgid "You do not have sufficient permissions to edit plugins for this site."
+msgstr "Você não tem permissões suficientes para editar plugins neste site."
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:567
+msgid "These styles will be added to the header on all pages of your site."
+msgstr ""
+"Estilos serão adicionados ao cabeçalho em todas as páginas do seu site."
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:571
+#, php-format
+msgid ""
+"This PHP code will be hooked to the %s Action and will be printed on front "
+"end only."
+msgstr ""
+"Este código PHP será anexado à ação %s e será impresso apenas no frontend."
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:575
+msgid "These code will be added to the header on all pages of your site."
+msgstr ""
+"Este código será adicionado ao cabeçalho em todas as páginas do seu site."
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:587
+msgid "Browsing"
+msgstr "Navegação"
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:601
+#, php-format
+msgid "Activate custom %s code."
+msgstr "Ativar código personalizado %s."
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:612
+#, php-format
+msgid "Learn more about %s"
+msgstr "Saiba mais sobre %s"
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:626
+msgid "Erase all custom code"
+msgstr "Apagar todo o código personalizado"
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:626
+msgid "Are you sure you want to delete all custom code?"
+msgstr "Tem certeza de que deseja excluir todo o código personalizado?"
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:647
+msgid "Miscellaneous Settings"
+msgstr "Configurações Diversas"
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:658 bws_menu/class-bws-settings.php:734
+#, php-format
+msgid ""
+"It is prohibited to change %1$s settings on this site in the %2$s network "
+"settings."
+msgstr ""
+"É proibido alterar as configurações de %1$s neste site nas configurações da "
+"rede %2$s."
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:663 bws_menu/class-bws-settings.php:739
+#, php-format
+msgid ""
+"It is prohibited to view %1$s settings on this site in the %2$s network "
+"settings."
+msgstr ""
+"É proibido visualizar as configurações de %1$s neste site nas configurações "
+"da rede %2$s."
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:674
+msgid "Pro Options"
+msgstr "Opções Pro"
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:684
+msgid "Enable to display plugin Pro options."
+msgstr "Habilitar para exibir as opções Pro do plugin."
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:690
+msgid "Track Usage"
+msgstr "Rastrear Uso"
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:700
+msgid ""
+"Enable to allow tracking plugin usage anonymously in order to make it "
+"better."
+msgstr ""
+"Habilitar para permitir o rastreamento anônimo do uso do plugin a fim de "
+"melhorá-lo."
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:705
+msgid "Default Settings"
+msgstr "Configurações Padrão"
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:707
+msgid "Restore Settings"
+msgstr "Restaurar Configurações"
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:708
+msgid "This will restore plugin settings to defaults."
+msgstr "Isso restaurará as configurações do plugin para os valores padrão."
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:723
+msgid "Import / Export"
+msgstr "Importar / Exportar"
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:857 includes/class-mltlngg-settings.php:34
+msgid "License Key"
+msgstr "Chave de Licença"
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:922
+#, php-format
+msgid "Enter your license key to activate %s and get premium plugin features."
+msgstr ""
+"Digite sua chave de licença para ativar o %s e obter recursos premium do "
+"plugin."
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:925 bws_menu/class-bws-settings.php:1146
+#: bws_menu/deprecated.php:277
+msgid ""
+"Unfortunately, you have exceeded the number of available tries per day. "
+"Please, upload the plugin manually."
+msgstr ""
+"Infelizmente, você excedeu o número de tentativas disponíveis por dia. Por "
+"favor, faça o upload do plugin manualmente."
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:929 bws_menu/deprecated.php:262
+#, php-format
+msgid "Start Your Free %s-Day Trial Now"
+msgstr "Comece sua trial grátis de %s dias agora"
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:948
+msgid ""
+"If necessary, you can check if the license key is correct or reenter it in "
+"the field below."
+msgstr ""
+"Se necessário, você pode verificar se a chave de licença está correta ou "
+"reentrá-la no campo abaixo."
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:959
+msgid "Manage License Settings"
+msgstr "Gerenciar Configurações de Licença"
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:961
+msgid "Login to Client Area"
+msgstr "Fazer login na Área do Cliente"
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:963
+msgid ""
+"Manage active licenses, download BWS products, and view your payment history"
+" using BestWebSoft Client Area."
+msgstr ""
+"Gerencie licenças ativas, faça download de produtos BWS e visualize seu "
+"histórico de pagamentos usando a Área do Cliente BestWebSoft."
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:987
+msgid "Security check"
+msgstr "Verificação de segurança"
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:1028 bws_menu/class-bws-settings.php:1144
+msgid "This license key is bound to another site."
+msgstr "Esta chave de licença está vinculada a outro site."
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:1030
+msgid ""
+"This license key is valid, but Your license has expired. If you want to "
+"update our plugin in future, you should extend the license."
+msgstr ""
+"Esta chave de licença é válida, mas sua licença expirou. Se você quiser "
+"atualizar nosso plugin no futuro, deve estender a licença."
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:1032
+msgid "Unfortunately, you have exceeded the number of available tries."
+msgstr "Infelizmente, você excedeu o número de tentativas disponíveis."
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:1034
+msgid ""
+"Unfortunately, the Pro Trial licence was already installed to this domain. "
+"The Pro Trial license can be installed only once."
+msgstr ""
+"Infelizmente, a licença Pro Trial já foi instalada neste domínio. A licença "
+"Pro Trial pode ser instalada apenas uma vez."
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:1039
+msgid "The Pro Trial license key is valid."
+msgstr "A chave de licença do Pro Trial é válida."
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:1052 bws_menu/deprecated.php:157
+#, php-format
+msgid ""
+"In order to continue using the plugin it is necessary to buy a %s license."
+msgstr "Para continuar usando o plugin, é necessário comprar uma licença %s."
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:1148
+#, php-format
+msgid ""
+"Unfortunately, Your license has expired. To continue getting top-priority "
+"support and plugin updates, you should extend it in your %s."
+msgstr ""
+"Infelizmente, sua licença expirou. Para continuar recebendo suporte "
+"prioritário e atualizações do plugin, você deve renová-la em seu %s."
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:1197
+msgid "Please, enter Your license key"
+msgstr "Por favor, insira sua chave de licença"
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:1212
+msgid "Need Help?"
+msgstr "Precisa de Ajuda?"
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:1214
+msgid "Read the Instruction"
+msgstr "Leia a Instrução"
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:1219
+msgid "Watch the Video"
+msgstr "Assista ao Vídeo"
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:1233
+msgid "Start Your Free Trial"
+msgstr "Comece Seu Trial Gratuito"
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:1271
+msgid "Request a Feature"
+msgstr "Solicite uma Funcionalidade"
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:1277
+#, php-format
+msgid "How can we improve %s?"
+msgstr "Como podemos melhorar o %s?"
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:1279
+msgid "We look forward to hear your ideas."
+msgstr "Estamos ansiosos para ouvir suas ideias."
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:1281
+msgid "Describe your idea"
+msgstr "Descreva sua ideia"
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:1284 bws_menu/deactivation-form.php:124
+msgid "Send website data and allow to contact me back"
+msgstr "Enviar dados do site e permitir que nos contactem de volta"
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:1289
+msgid "Submit"
+msgstr "Enviar"
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:1290 bws_menu/deactivation-form.php:131
+msgid "Processing"
+msgstr "Processando"
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:1291
+msgid "Thank you!"
+msgstr "Obrigado!"
+
+#. AI-generated
+#: bws_menu/deactivation-form.php:26
+msgid "Need help? We are ready to answer your questions."
+msgstr "Precisa de ajuda? Estamos prontos para responder às suas perguntas."
+
+#. AI-generated
+#: bws_menu/deactivation-form.php:26
+msgid "Contact Support"
+msgstr "Contatar Suporte"
+
+#. AI-generated
+#: bws_menu/deactivation-form.php:31
+msgid "The plugin is not working"
+msgstr "O plugin não está funcionando"
+
+#. AI-generated
+#: bws_menu/deactivation-form.php:33
+msgid "Kindly share what didn't work so we can fix it in future updates..."
+msgstr ""
+"Por favor, compartilhe o que não funcionou para que possamos corrigir nas "
+"próximas atualizações..."
+
+#. AI-generated
+#: bws_menu/deactivation-form.php:37
+msgid "The plugin didn't work as expected"
+msgstr "O plugin não funcionou como esperado"
+
+#. AI-generated
+#: bws_menu/deactivation-form.php:39
+msgid "What did you expect?"
+msgstr "O que você esperava?"
+
+#. AI-generated
+#: bws_menu/deactivation-form.php:43
+msgid "The plugin suddenly stopped working"
+msgstr "O plugin parou de funcionar repentinamente"
+
+#. AI-generated
+#: bws_menu/deactivation-form.php:50
+msgid "The plugin broke my site"
+msgstr "O plugin quebrou meu site"
+
+#. AI-generated
+#: bws_menu/deactivation-form.php:57
+msgid "I couldn't understand how to get it work"
+msgstr "Não consegui entender como fazê-lo funcionar"
+
+#. AI-generated
+#: bws_menu/deactivation-form.php:64
+msgid "I found a better plugin"
+msgstr "Encontrei um plugin melhor"
+
+#. AI-generated
+#: bws_menu/deactivation-form.php:66
+msgid "What's the plugin name?"
+msgstr "Qual é o nome do plugin?"
+
+#. AI-generated
+#: bws_menu/deactivation-form.php:70
+msgid ""
+"The plugin is great, but I need specific feature that you don't support"
+msgstr ""
+"O plugin é ótimo, mas preciso de uma funcionalidade específica que você não "
+"suporta"
+
+#. AI-generated
+#: bws_menu/deactivation-form.php:72
+msgid "What feature?"
+msgstr "Qual funcionalidade?"
+
+#. AI-generated
+#: bws_menu/deactivation-form.php:76
+msgid "I no longer need the plugin"
+msgstr "Eu não preciso mais do plugin"
+
+#. AI-generated
+#: bws_menu/deactivation-form.php:82
+msgid "It's a temporary deactivation, I'm just debugging an issue"
+msgstr "É uma desativação temporária, estou apenas depurando um problema"
+
+#. AI-generated
+#: bws_menu/deactivation-form.php:88
+msgid "Other"
+msgstr "Outro"
+
+#. AI-generated
+#: bws_menu/deactivation-form.php:97
+msgid "Quick Feedback"
+msgstr "Feedback Rápido"
+
+#. AI-generated
+#: bws_menu/deactivation-form.php:99
+msgid "If you have a moment, please let us know why you are deactivating"
+msgstr ""
+"Se você tiver um momento, por favor nos informe o motivo da desativação"
+
+#. AI-generated
+#: bws_menu/deactivation-form.php:129
+msgid "Submit and Deactivate"
+msgstr "Enviar e Desativar"
+
+#. AI-generated
+#: bws_menu/deactivation-form.php:130
+msgid "Skip and Deactivate"
+msgstr "Pular e Desativar"
+
+#. AI-generated
+#: bws_menu/deactivation-form.php:276
+msgid "Please tell us the reason so we can improve it."
+msgstr "Por favor, nos diga o motivo para que possamos melhorá-lo."
+
+#. AI-generated
+#: bws_menu/deprecated.php:31
+msgid "System Status"
+msgstr "Status do Sistema"
+
+#. AI-generated
+#: bws_menu/deprecated.php:131
+msgid ""
+"If necessary, you can check if the license key is correct or reenter it in "
+"the field below. You can find your license key on your personal page - "
+"Client Area - on our website"
+msgstr ""
+"Se necessário, você pode verificar se a chave de licença está correta ou "
+"reescrevê-la no campo abaixo. Você pode encontrar sua chave de licença na "
+"sua página pessoal - Área do Cliente - em nosso site"
+
+#. AI-generated
+#: bws_menu/deprecated.php:131
+msgid ""
+"(your username is the email address specified during the purchase). If "
+"necessary, please submit \"Lost your password?\" request."
+msgstr ""
+"(seu nome de usuário é o endereço de e-mail especificado durante a compra). "
+"Se necessário, por favor, envie uma solicitação de \"Esqueceu sua senha?\""
+
+#. AI-generated
+#: bws_menu/deprecated.php:157
+msgid "After that, you can activate it by entering your license key."
+msgstr "Após isso, você pode ativá-lo inserindo sua chave de licença."
+
+#. AI-generated
+#: bws_menu/deprecated.php:160 bws_menu/deprecated.php:255
+msgid "License key can be found in the"
+msgstr "A chave de licença pode ser encontrada em"
+
+#. AI-generated
+#: bws_menu/deprecated.php:162 bws_menu/deprecated.php:257
+msgid "(your username is the email address specified during the purchase)."
+msgstr ""
+"(seu nome de usuário é o endereço de email especificado durante a compra)."
+
+#. AI-generated
+#: bws_menu/deprecated.php:189
+msgid ""
+"Congratulations! The Pro license of the plugin is activated successfully."
+msgstr "Parabéns! A licença Pro do plugin foi ativada com sucesso."
+
+#. AI-generated
+#: bws_menu/deprecated.php:191 bws_menu/deprecated.php:235
+msgid "Please, go to"
+msgstr "Por favor, vá para"
+
+#. AI-generated
+#: bws_menu/deprecated.php:191 bws_menu/deprecated.php:235
+msgid "the setting page"
+msgstr "a página de configurações"
+
+#. AI-generated
+#: bws_menu/deprecated.php:209
+msgid "Restore all plugin settings to defaults"
+msgstr "Restaurar todas as configurações do plugin para padrão"
+
+#. AI-generated
+#: bws_menu/deprecated.php:211
+msgid "Restore settings"
+msgstr "Restaurar configurações"
+
+#. AI-generated
+#: bws_menu/deprecated.php:233
+msgid ""
+"Congratulations! Pro version of the plugin is  installed and activated "
+"successfully."
+msgstr "Parabéns! A versão Pro do plugin foi instalada e ativada com sucesso."
+
+#. AI-generated
+#: bws_menu/deprecated.php:244
+msgid "Show Pro features"
+msgstr "Mostrar recursos Pro"
+
+#. AI-generated
+#: bws_menu/deprecated.php:251
+msgid "Enter your license key to install and activate"
+msgstr "Insira sua chave de licença para instalar e ativar"
+
+#. AI-generated
+#: bws_menu/deprecated.php:253
+msgid "version of the plugin."
+msgstr "versão do plugin."
+
+#. AI-generated
+#: bws_menu/product_list.php:13
+msgid "Admin Tools"
+msgstr "Ferramentas Administrativas"
+
+#. AI-generated
+#: bws_menu/product_list.php:14
+msgid "Content"
+msgstr "Conteúdo"
+
+#. AI-generated
+#: bws_menu/product_list.php:15
+msgid "eCommerce"
+msgstr "Comércio Eletrônico"
+
+#. AI-generated
+#: bws_menu/product_list.php:16
+msgid "Marketing"
+msgstr "Marketing"
+
+#. AI-generated
+#: bws_menu/product_list.php:17
+msgid "Navigation"
+msgstr "Navegação"
+
+#. AI-generated
+#: bws_menu/product_list.php:18 includes/class-mltlngg-settings.php:273
+msgid "Recommended"
+msgstr "Recomendado"
+
+#. AI-generated
+#: bws_menu/product_list.php:19
+msgid "Security"
+msgstr "Segurança"
+
+#. AI-generated
+#: bws_menu/product_list.php:20
+msgid "SEO"
+msgstr "SEO"
+
+#. AI-generated
+#: bws_menu/product_list.php:27
+msgid ""
+"Detects adblocks and displays a non-closable popup banner asking users to "
+"turn off their adblocker."
+msgstr ""
+"Detecta bloqueadores de anúncios e exibe um banner pop-up não fechável "
+"pedindo aos usuários que desative seu bloqueador de anúncios."
+
+#. AI-generated
+#: bws_menu/product_list.php:39
+msgid "Give a birth for your bike rental and booking WordPress website."
+msgstr "Crie seu site de aluguel e reserva de bicicletas no WordPress."
+
+#. AI-generated
+#: bws_menu/product_list.php:51
+msgid "Best secure captcha plugin to protect your WordPress forms."
+msgstr ""
+"Melhor plugin de captcha seguro para proteger seus formulários do WordPress."
+
+#. AI-generated
+#: bws_menu/product_list.php:61
+msgid ""
+"Allow customers to reach you using secure contact form plugin any website "
+"must have."
+msgstr ""
+"Permita que os clientes entrem em contato com você usando um plugin de "
+"formulário de contato seguro, que todo site deve ter."
+
+#. AI-generated
+#: bws_menu/product_list.php:71
+msgid ""
+"Add custom post types and taxonomies to WordPress website search results."
+msgstr ""
+"Adicione tipos de postagem personalizados e taxonomias aos resultados de "
+"pesquisa do seu site WordPress."
+
+#. AI-generated
+#: bws_menu/product_list.php:81
+msgid ""
+"Get latest error log messages to diagnose website problems. Define and fix "
+"issues faster."
+msgstr ""
+"Obtenha as últimas mensagens de log de erro para diagnosticar problemas do "
+"site. Defina e corrija problemas mais rápido."
+
+#. AI-generated
+#: bws_menu/product_list.php:88
+msgid ""
+"Add beautiful galleries, albums & images to your WordPress website in a few "
+"clicks."
+msgstr ""
+"Adicione galerias, álbuns e imagens bonitas ao seu site WordPress com apenas"
+" alguns cliques."
+
+#. AI-generated
+#: bws_menu/product_list.php:98
+msgid ""
+"Stronger security solution which protects your WordPress website from hacks "
+"and unauthorized login attempts."
+msgstr ""
+"Solução de segurança mais forte que protege seu site WordPress contra hacks "
+"e tentativas não autorizadas de login."
+
+#. AI-generated
+#: bws_menu/product_list.php:108
+msgid "Protect WordPress website forms from spam entries with reCaptcha."
+msgstr ""
+"Proteja os formulários do seu site WordPress de entradas de spam usando o "
+"reCaptcha."
+
+#. AI-generated
+#: bws_menu/product_list.php:118
+msgid ""
+"Generate and add XML sitemap to WordPress website. Help search engines index"
+" your blog."
+msgstr ""
+"Gere e adicione um sitemap XML ao seu site WordPress. Ajude os mecanismos de"
+" busca a indexar seu blog."
+
+#. AI-generated
+#: bws_menu/product_list.php:128
+msgid ""
+"Protect WordPress website – allow and deny access for certain IP addresses, "
+"hostnames, etc."
+msgstr ""
+"Proteja o site WordPress – permita e negue acesso para certos endereços IP, "
+"nomes de host, etc."
+
+#. AI-generated
+#: bws_menu/product_list.php:138
+msgid ""
+"Protect WordPress website against brute force attacks. Limit rate of login "
+"attempts."
+msgstr ""
+"Proteja o site WordPress contra ataques de força bruta. Limite a taxa de "
+"tentativas de login."
+
+#. AI-generated
+#: bws_menu/product_list.php:148
+msgid ""
+"Add LinkedIn Share and Follow buttons to WordPress posts, pages and widgets."
+" 5 plugins included – profile, insider, etc."
+msgstr ""
+"Adicione botões de compartilhamento e seguir do LinkedIn em posts, páginas e"
+" widgets do WordPress. Cinco plugins incluídos – perfil, insider, etc."
+
+#. AI-generated
+#: bws_menu/product_list.php:168
+msgid ""
+"Add customizable pagination to WordPress website. Split long content to "
+"multiple pages for better navigation."
+msgstr ""
+"Adicione paginação personalizável ao site WordPress. Divida o conteúdo longo"
+" em várias páginas para uma navegação melhor."
+
+#. AI-generated
+#: bws_menu/product_list.php:178
+msgid ""
+"Generate PDF files and print WordPress posts/pages. Customize document "
+"header/footer styles and appearance."
+msgstr ""
+"Gere arquivos PDF e imprima posts/páginas do WordPress. Personalize os "
+"estilos e aparência do cabeçalho e rodapé do documento."
+
+#. AI-generated
+#: bws_menu/product_list.php:188
+msgid ""
+"Add extra fields to default WordPress user profile. The easiest way to "
+"create and manage additional custom values."
+msgstr ""
+"Adicione campos extras ao perfil de usuário padrão do WordPress. A maneira "
+"mais fácil de criar e gerenciar valores adicionais personalizados."
+
+#. AI-generated
+#: bws_menu/product_list.php:198
+msgid ""
+"Add customizable quotes and tips blocks to WordPress posts, pages and "
+"widgets."
+msgstr ""
+"Adicione blocos de citações e dicas personalizáveis em posts, páginas e "
+"widgets do WordPress."
+
+#. AI-generated
+#: bws_menu/product_list.php:205
+msgid ""
+"Automatically check and update WordPress website core with all installed "
+"plugins and themes to the latest versions."
+msgstr ""
+"Verifique e atualize automaticamente o núcleo do site WordPress com todos os"
+" plugins e temas instalados para as versões mais recentes."
+
+#. AI-generated
+#: bws_menu/product_list.php:215
+msgid ""
+"Powerful user role management plugin for WordPress website. Create, edit, "
+"copy, and delete user roles."
+msgstr ""
+"Plugin de gerenciamento de funções de usuário poderoso para o site "
+"WordPress. Crie, edite, copie e exclua funções de usuário."
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:32
+msgid "Misc"
+msgstr "Diversos"
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:54
+msgid "Drop-down list (flag + title)"
+msgstr "Lista suspensa (bandeira + título)"
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:55
+msgid "Drop-down list (title)"
+msgstr "Lista suspensa (título)"
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:56
+msgid "Drop-down list (flag)"
+msgstr "Lista suspensa (bandeira)"
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:57
+msgid "List (flag + title)"
+msgstr "Lista (bandeira + título)"
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:58
+msgid "List (title)"
+msgstr "Lista (título)"
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:59
+msgid "List (short title)"
+msgstr "Lista (título curto)"
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:60 includes/table.php:58
+msgid "Flag"
+msgstr "Bandeira"
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:61
+msgid "Google Auto Translate (drop-down only)"
+msgstr "Tradução Automática do Google (apenas lista suspensa)"
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:62
+msgid "Google Auto Translate (horizontal)"
+msgstr "Tradução Automática do Google (horizontal)"
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:63
+msgid "Google Auto Translate (vertical)"
+msgstr "Tradução Automática do Google (vertical)"
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:110 includes/table.php:426
+msgid "Settings saved."
+msgstr "Configurações salvas."
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:122
+msgid "Multilanguage Settings"
+msgstr "Configurações Multilíngues"
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:127
+msgid "Google Auto Translate"
+msgstr "Tradução Automática do Google"
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:129
+msgid ""
+"Enable to activate webpages auto translate. When google auto translate is "
+"enabled, a Google language switcher is displayed on the page allowing "
+"visitors to translate the page content automatically."
+msgstr ""
+"Ativar para ativar a tradução automática das páginas web. Quando a tradução "
+"automática do Google está ativada, um seletor de idioma do Google é exibido "
+"na página, permitindo que os visitantes traduzam automaticamente o conteúdo "
+"da página."
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:133
+msgid "Default Language Switcher Type (for shortcode only)"
+msgstr "Tipo Padrão do Seletor de Idiomas (apenas para shortcode)"
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:150
+msgid "Switch Language Automatically"
+msgstr "Alternar Idioma Automaticamente"
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:152
+msgid ""
+"Enable to identify user IP and switch website language automatically based "
+"on the location."
+msgstr ""
+"Ativar para identificar o IP do usuário e alternar automaticamente o idioma "
+"do site com base na localização."
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:156
+msgid "Slug Position in the URL"
+msgstr "Posição do Slug na URL"
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:181
+msgid "Before"
+msgstr "Antes"
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:197
+msgid "After"
+msgstr "Depois"
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:208
+msgid "Permalink Translation"
+msgstr "Tradução de Permalinks"
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:210
+msgid ""
+"Enable to translate pages, posts, and custom posts slugs in different "
+"languages."
+msgstr ""
+"Ativar para traduzir os slugs de páginas, posts e posts personalizados em "
+"diferentes idiomas."
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:220
+msgid "Default Language Slug"
+msgstr "Slug do Idioma Padrão"
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:222
+msgid "Enable to show default language slug in the URL."
+msgstr "Ativar para exibir o slug do idioma padrão na URL."
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:226
+msgid "WordPress Language"
+msgstr "Idioma do WordPress"
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:228
+msgid ""
+"Enable to switch WordPress language automatically when the language is "
+"changed in the front-end. Installed WordPress language packs are required. "
+"To install a new language simply go to the Settings > General and choose it "
+"in the Site Language option."
+msgstr ""
+"Ativar para alternar automaticamente o idioma do WordPress quando o idioma "
+"for alterado no front-end. Pacotes de idiomas do WordPress instalados são "
+"necessários. Para instalar um novo idioma, vá até Configurações > Gerais e "
+"escolha-o na opção Idioma do Site."
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:232
+msgid "Open Graph Markup"
+msgstr "Marcação Open Graph"
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:238
+#, php-format
+msgid "Enable to add the ability to translate %s."
+msgstr "Ativar para adicionar a capacidade de traduzir %s."
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:239
+msgid "open graph meta tags"
+msgstr "tags meta de open graph"
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:242
+#, php-format
+msgid ""
+"This option automatically adds metadata for each language in the %s section."
+" Facebook and other social networks use this data when your pages are "
+"shared."
+msgstr ""
+"Esta opção adiciona automaticamente metadados para cada idioma na seção %s. "
+"O Facebook e outras redes sociais usam esses dados quando suas páginas são "
+"compartilhadas."
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:250
+msgid "Hreflang Attribute"
+msgstr "Atributo hreflang"
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:252
+#, php-format
+msgid ""
+"Enable to add hreflang attribute used by search engines and display the "
+"correct language or regional URL in search results. This option inserts "
+"automatically the respective link for each language within the %s section."
+msgstr ""
+"Habilitar para adicionar o atributo hreflang usado por motores de busca e "
+"exibir a URL correta do idioma ou região nos resultados de pesquisa. Esta "
+"opção insere automaticamente o respectivo link para cada idioma na seção %s."
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:256
+msgid "Translate Menu"
+msgstr "Traduzir Menu"
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:258
+#, php-format
+msgid ""
+"Enable to translation for the created menu on the page %s (only Pages, "
+"Posts, Categories, only if a translation has been made for the corresponding"
+" objects)"
+msgstr ""
+"Habilitar tradução para o menu criado na página %s (apenas Páginas, "
+"Postagens, Categorias, apenas se uma tradução foi feita para os objetos "
+"correspondentes)."
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:258
+msgid "Menus"
+msgstr "Menus"
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:263
+msgid "Translation Saving Mode for Classic Editor"
+msgstr "Modo de Salvamento de Tradução para Editor Clássico"
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:268 js/editor_blocks.js:5347
+#: js/editor_blocks.js:6023 js/editor_blocks.js:6035 js/editor_blocks.js:6047
+msgid "Auto"
+msgstr "Automático"
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:268
+msgid ""
+"If this option is selected, there may be a problem with custom post types."
+msgstr ""
+"Se esta opção for selecionada, pode haver problemas com tipos personalizados"
+" de postagens."
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:273
+msgid "Manual (Save Changes button)"
+msgstr "Manual (Botão Salvar Alterações)"
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:276
+msgid ""
+"Enable Manual mode if you have some problems with translations saving using "
+"Auto mode."
+msgstr ""
+"Habilitar o modo Manual se você tiver problemas com o salvamento de "
+"traduções usando o modo Automático."
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:281
+msgid "Default Search by"
+msgstr "Pesquisa Padrão por"
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:285
+msgid "Current language"
+msgstr "Idioma atual"
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:289
+msgid "All active languages"
+msgstr "Todos os idiomas ativos"
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:295
+msgid "Enable translate for"
+msgstr "Habilitar tradução para"
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:336
+msgid "Import Database"
+msgstr "Importar Banco de Dados"
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:340
+#, php-format
+msgid ""
+"This option is common to all subdomains.%sWe recommend you do not change "
+"this option without the consent of the administrator of your network."
+msgstr ""
+"Esta opção é comum a todos os subdomínios.%sRecomendamos que você não altere"
+" esta opção sem a concordância do administrador da sua rede."
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:342
+#, php-format
+msgid "Please upload the files manually using the following link %s."
+msgstr ""
+"Por favor, faça o upload dos arquivos manualmente usando o seguinte link %s."
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:347
+msgid "Import Now"
+msgstr "Importar Agora"
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:350
+msgid ""
+"Receive an information about each IP address, and to which country it "
+"belongs to."
+msgstr ""
+"Receber informações sobre cada endereço IP e a qual país ele pertence."
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:353
+msgid "Follow this instruction to download or update the country table"
+msgstr "Siga esta instrução para baixar ou atualizar a tabela de países"
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:353
+msgid "How to import or update the Country Table"
+msgstr "Como importar ou atualizar a tabela de países"
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:388
+msgid "Language Switcher"
+msgstr "Alternador de Idioma"
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:391
+msgid "Add \"Multilanguage Switcher\" to a widget."
+msgstr "Adicione o \"Multilanguage Switcher\" a um widget."
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:391
+msgid "Navigate to Widgets"
+msgstr "Navegue até os Widgets"
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:392
+msgid "Add \"Multilanguage Switcher\" to a menu."
+msgstr "Adicione o \"Multilanguage Switcher\" a um menu."
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:392
+msgid "Navigate to Menus"
+msgstr "Navegue até os Menus"
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:393
+msgid ""
+"Add a language switcher to your posts, pages or custom post types by using "
+"the following shortcode:"
+msgstr ""
+"Adicione um alternador de idioma aos seus posts, páginas ou tipos de post "
+"personalizados usando o seguinte shortcode:"
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:395
+msgid ""
+"Add a language switcher to PHP template files by using the following code"
+msgstr ""
+"Adicione um alternador de idioma aos arquivos de modelo PHP usando o "
+"seguinte código"
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:411
+msgid "Please enable JavaScript in your browser."
+msgstr "Por favor, habilite o JavaScript no seu navegador."
+
+#. AI-generated
+#: includes/table.php:24
+msgid "language"
+msgstr "idioma"
+
+#. AI-generated
+#: includes/table.php:25
+msgid "languages"
+msgstr "idiomas"
+
+#. AI-generated
+#: includes/table.php:56 includes/table.php:441 js/editor_blocks.js:9195
+#: js/editor_blocks.js:22040 js/editor_blocks.js:22047
+#: js/editor_blocks.js:22844 js/editor_blocks.js:22938
+#: js/editor_blocks.js:23772 js/editor_blocks.js:23980
+#: js/editor_blocks.js:24104 js/editor_blocks.js:25318
+#: js/editor_blocks.js:25323 js/editor_blocks.js:25328
+#: js/editor_blocks.js:26199 js/editor_blocks.js:26360
+#: js/editor_blocks.js:26677 js/editor_blocks.js:26703
+#: js/editor_blocks.js:26784 js/editor_blocks.js:26917
+#: js/editor_blocks.js:26922 js/editor_blocks.js:26927
+#: js/editor_blocks.js:27179 js/editor_blocks.js:27878
+#: js/editor_blocks.js:27957
+msgid "Title"
+msgstr "Título"
+
+#. AI-generated
+#: includes/table.php:57 includes/table.php:493
+msgid "URL Slug"
+msgstr "Slug da URL"
+
+#. AI-generated
+#: includes/table.php:59 includes/table.php:479
+msgid "Order"
+msgstr "Ordem"
+
+#. AI-generated
+#: includes/table.php:88 includes/table.php:447 includes/table.php:457
+#: js/editor_blocks.js:2359 js/editor_blocks.js:5304 js/editor_blocks.js:5334
+#: js/editor_blocks.js:5346 js/editor_blocks.js:5507 js/editor_blocks.js:5518
+#: js/editor_blocks.js:5896 js/editor_blocks.js:5926 js/editor_blocks.js:5956
+#: js/editor_blocks.js:5986 js/editor_blocks.js:5998 js/editor_blocks.js:6010
+#: js/editor_blocks.js:6022 js/editor_blocks.js:6034 js/editor_blocks.js:6046
+#: js/editor_blocks.js:17790 js/editor_blocks.js:23806
+msgid "Default"
+msgstr "Padrão"
+
+#. AI-generated
+#: includes/table.php:93 js/editor_blocks.js:5018
+msgid "Edit"
+msgstr "Editar"
+
+#. AI-generated
+#: includes/table.php:100 includes/table.php:114 includes/table.php:125
+msgid "Enable"
+msgstr "Habilitar"
+
+#. AI-generated
+#: includes/table.php:102 includes/table.php:115 includes/table.php:120
+msgid "Disable"
+msgstr "Desabilitar"
+
+#. AI-generated
+#: includes/table.php:104 includes/table.php:116 includes/table.php:121
+#: includes/table.php:126 js/editor_blocks.js:15855
+msgid "Delete"
+msgstr "Excluir"
+
+#. AI-generated
+#: includes/table.php:271 includes/table.php:546
+msgid "Languages"
+msgstr "Idiomas"
+
+#. AI-generated
+#: includes/table.php:317
+msgid "Language added"
+msgstr "Idioma adicionado"
+
+#. AI-generated
+#: includes/table.php:319
+msgid "Incorrect language data."
+msgstr "Dados de idioma incorretos."
+
+#. AI-generated
+#: includes/table.php:388
+#, php-format
+msgid "Error: File size > %s."
+msgstr "Erro: Tamanho do arquivo > %s."
+
+#. AI-generated
+#: includes/table.php:390
+msgid "Error: Invalid file type."
+msgstr "Erro: Tipo de arquivo inválido."
+
+#. AI-generated
+#: includes/table.php:402
+msgid "Error: Failed to move file."
+msgstr "Erro: Falha ao mover o arquivo."
+
+#. AI-generated
+#: includes/table.php:405
+#, php-format
+msgid "Error: Image width and height should not exceed %s."
+msgstr "Erro: A largura e altura da imagem não devem exceder %s."
+
+#. AI-generated
+#: includes/table.php:409
+msgid "Uploading Error: Check image properties."
+msgstr "Erro ao fazer upload: Verifique as propriedades da imagem."
+
+#. AI-generated
+#: includes/table.php:430
+msgid "Edit Language"
+msgstr "Editar Idioma"
+
+#. AI-generated
+#: includes/table.php:449
+msgid "Enable to use it as a default language."
+msgstr "Habilitar para usá-lo como idioma padrão."
+
+#. AI-generated
+#: includes/table.php:453
+msgid "Flag Image"
+msgstr "Imagem de Bandeira"
+
+#. AI-generated
+#: includes/table.php:460 js/editor_blocks.js:5352 js/editor_blocks.js:6028
+#: js/editor_blocks.js:6040 js/editor_blocks.js:6052
+msgid "Custom"
+msgstr "Personalizado"
+
+#. AI-generated
+#: includes/table.php:467
+msgid "Current flag"
+msgstr "Sinal atual"
+
+#. AI-generated
+#: includes/table.php:475
+#, php-format
+msgid ""
+"Upload image of %1$s maximum dimensions in JPG, JPEG or PNG formats (maximum"
+" file size - %2$s)."
+msgstr ""
+"Carregar imagem de %1$s dimensões máximas nos formatos JPG, JPEG ou PNG "
+"(tamanho máximo do arquivo - %2$s)."
+
+#. AI-generated
+#: includes/table.php:519
+msgid "Site Title"
+msgstr "Título do Site"
+
+#. AI-generated
+#: includes/table.php:525
+msgid "Tagline"
+msgstr "Tagline"
+
+#. AI-generated
+#: includes/table.php:540
+msgid "Save changes"
+msgstr "Salvar alterações"
+
+#. AI-generated
+#: includes/table.php:557
+msgid "You have the same order for two or more languages."
+msgstr "Você tem a mesma ordem para dois ou mais idiomas."
+
+#. AI-generated
+#: includes/table.php:601 js/editor_blocks.js:11225
+msgid "Disabled"
+msgstr "Desativado"
+
+#. AI-generated
+#: includes/table.php:647
+msgctxt "plural"
+msgid "enabled"
+msgstr "habilitado"
+
+#. AI-generated
+#: includes/table.php:647
+msgctxt "singular"
+msgid "enabled"
+msgstr "habilitado"
+
+#. AI-generated
+#: includes/table.php:664
+msgctxt "plural"
+msgid "disabled"
+msgstr "desativados"
+
+#. AI-generated
+#: includes/table.php:664
+msgctxt "singular"
+msgid "disabled"
+msgstr "desativado"
+
+#. AI-generated
+#: includes/table.php:680
+msgctxt "plural"
+msgid "deleted"
+msgstr "excluídos"
+
+#. AI-generated
+#: includes/table.php:680
+msgctxt "singular"
+msgid "deleted"
+msgstr "excluído"
+
+#. AI-generated
+#: includes/table.php:684
+msgid "Unknown action"
+msgstr "Ação desconhecida"
+
+#. AI-generated
+#: includes/table.php:708
+msgid "Choose a language"
+msgstr "Escolha um idioma"
+
+#. AI-generated
+#: includes/table.php:712
+msgid "Choose language from list below"
+msgstr "Escolha o idioma na lista abaixo"
+
+#. AI-generated
+#: includes/table.php:730
+#, php-format
+msgid ""
+"In order to add a language that is not in the list use %1$s the instruction."
+" %2$s"
+msgstr ""
+"Para adicionar um idioma que não está na lista, use %1$s a instrução. %2$s"
+
+#. AI-generated
+#: includes/table.php:738 js/gutenberg-script.js:150
+msgid "Add Language"
+msgstr "Adicionar Idioma"
+
+#. AI-generated
+#: js/editor_blocks.js:899 js/editor_blocks.js:13382 js/editor_blocks.js:24602
+#: js/editor_blocks.js:24982 js/editor_blocks.js:25390
+#: js/editor_blocks.js:25395 js/editor_blocks.js:25400
+#: js/editor_blocks.js:25780 js/editor_blocks.js:27199
+msgid "Button text"
+msgstr "Texto do botão"
+
+#. AI-generated
+#: js/editor_blocks.js:1288
+msgid "Facebook"
+msgstr "Facebook"
+
+#. AI-generated
+#: js/editor_blocks.js:1292
+msgid "Twitter"
+msgstr "Twitter"
+
+#. AI-generated
+#: js/editor_blocks.js:1296
+msgid "Instagram"
+msgstr "Instagram"
+
+#. AI-generated
+#: js/editor_blocks.js:1300
+msgid "Pinterest"
+msgstr "Pinterest"
+
+#. AI-generated
+#: js/editor_blocks.js:1304
+msgid "LinkedIn"
+msgstr "LinkedIn"
+
+#. AI-generated
+#: js/editor_blocks.js:1308
+msgid "YouTube"
+msgstr "YouTube"
+
+#. AI-generated
+#: js/editor_blocks.js:1312
+msgid "Email"
+msgstr "E-mail"
+
+#. AI-generated
+#: js/editor_blocks.js:1714
+msgid ""
+"Description for this block. You can use this space for describing your "
+"block."
+msgstr ""
+"Descrição para este bloco. Você pode usar este espaço para descrever seu "
+"bloco."
+
+#. AI-generated
+#: js/editor_blocks.js:1714
+msgid ""
+"Description for this block. Use this space for describing your block. Any "
+"text will do."
+msgstr ""
+"Descrição para este bloco. Use este espaço para descrever seu bloco. "
+"Qualquer texto serve."
+
+#. AI-generated
+#: js/editor_blocks.js:2074
+msgid "URL"
+msgstr "URL"
+
+#. AI-generated
+#: js/editor_blocks.js:2077
+msgid "Opens in new tab"
+msgstr "Abre em nova aba"
+
+#. AI-generated
+#: js/editor_blocks.js:2079 js/editor_blocks.js:6390
+msgid "Nofollow link"
+msgstr "Link nofollow"
+
+#. AI-generated
+#: js/editor_blocks.js:2111
+msgid "Search or type url"
+msgstr "Pesquisar ou digitar URL"
+
+#. AI-generated
+#: js/editor_blocks.js:2157
+msgid "(current %s: %s)"
+msgstr "(atual %s: %s)"
+
+#. AI-generated
+#: js/editor_blocks.js:2173 js/editor_blocks.js:15906
+msgid "Untitled Color"
+msgstr "Cor Sem Título"
+
+#. AI-generated
+#: js/editor_blocks.js:2206 js/editor_blocks.js:5525 js/editor_blocks.js:6462
+#: js/editor_blocks.js:6866
+msgid "None"
+msgstr "Nenhum"
+
+#. AI-generated
+#: js/editor_blocks.js:2208 js/editor_blocks.js:5509 js/editor_blocks.js:6524
+#: js/editor_blocks.js:15067 js/editor_blocks.js:28417
+#: js/editor_blocks.js:28910
+msgid "Normal"
+msgstr "Normal"
+
+#. AI-generated
+#: js/editor_blocks.js:2209
+msgid "Multiply"
+msgstr "Multiplicar"
+
+#. AI-generated
+#: js/editor_blocks.js:2211
+msgid "Screen"
+msgstr "Tela"
+
+#. AI-generated
+#: js/editor_blocks.js:2212
+msgid "Overlay"
+msgstr "Superposição"
+
+#. AI-generated
+#: js/editor_blocks.js:2214
+msgid "Darken"
+msgstr "Escurecer"
+
+#. AI-generated
+#: js/editor_blocks.js:2215
+msgid "Lighten"
+msgstr "Clarear"
+
+#. AI-generated
+#: js/editor_blocks.js:2217
+msgid "Color Dodge"
+msgstr "Dodge de Cor"
+
+#. AI-generated
+#: js/editor_blocks.js:2218
+msgid "Color Burn"
+msgstr "Queimura de Cor"
+
+#. AI-generated
+#: js/editor_blocks.js:2220
+msgid "Hard Light"
+msgstr "Luz Dura"
+
+#. AI-generated
+#: js/editor_blocks.js:2221
+msgid "Soft Light"
+msgstr "Luz Suave"
+
+#. AI-generated
+#: js/editor_blocks.js:2223
+msgid "Difference"
+msgstr "Diferença"
+
+#. AI-generated
+#: js/editor_blocks.js:2224
+msgid "Exclusion"
+msgstr "Exclusão"
+
+#. AI-generated
+#: js/editor_blocks.js:2226
+msgid "Hue"
+msgstr "Matiz"
+
+#. AI-generated
+#: js/editor_blocks.js:2227
+msgid "Saturation"
+msgstr "Saturação"
+
+#. AI-generated
+#: js/editor_blocks.js:2229 js/editor_blocks.js:18789
+#: js/editor_blocks.js:18861 js/editor_blocks.js:20945
+#: js/editor_blocks.js:21549 js/editor_blocks.js:22092
+#: js/editor_blocks.js:22116 js/editor_blocks.js:24091
+#: js/editor_blocks.js:27916 js/editor_blocks.js:29412
+msgid "Color"
+msgstr "Cor"
+
+#. AI-generated
+#: js/editor_blocks.js:2230
+msgid "Luminosity"
+msgstr "Luminosidade"
+
+#. AI-generated
+#: js/editor_blocks.js:2232
+msgid "Initial"
+msgstr "Inicial"
+
+#. AI-generated
+#: js/editor_blocks.js:2233
+msgid "Inherit"
+msgstr "Herdar"
+
+#. AI-generated
+#: js/editor_blocks.js:2235
+msgid "Unset"
+msgstr "Remover"
+
+#. AI-generated
+#: js/editor_blocks.js:2240
+msgid "Mix Blend Mode"
+msgstr "Modo de Mesclagem"
+
+#. AI-generated
+#: js/editor_blocks.js:2241
+msgid "Not supported in all browsers."
+msgstr "Não é suportado em todos os navegadores."
+
+#. AI-generated
+#: js/editor_blocks.js:2295
+msgid "preview"
+msgstr "visualização"
+
+#. AI-generated
+#: js/editor_blocks.js:2327
+msgid "Describe the purpose of the image"
+msgstr "Descreva o propósito da imagem"
+
+#. AI-generated
+#: js/editor_blocks.js:2327
+msgid "Leave empty if the image is purely decorative."
+msgstr "Deixe em branco se a imagem for puramente decorativa."
+
+#. AI-generated
+#: js/editor_blocks.js:2329
+msgid "Alt Text (Alternative Text)"
+msgstr "Texto Alternativo (Alt Text)"
+
+#. AI-generated
+#: js/editor_blocks.js:2363 js/editor_blocks.js:20480
+msgid "Square"
+msgstr "Quadrado"
+
+#. AI-generated
+#: js/editor_blocks.js:2367
+msgid "Circle"
+msgstr "Círculo"
+
+#. AI-generated
+#: js/editor_blocks.js:2371
+msgid "Blob %s"
+msgstr "Forma %s"
+
+#. AI-generated
+#: js/editor_blocks.js:2377 js/editor_blocks.js:16848
+msgid "Shape"
+msgstr "Forma"
+
+#. AI-generated
+#: js/editor_blocks.js:2385
+msgid "Flip Shape Horizontally"
+msgstr "Inverter Forma Horizontalmente"
+
+#. AI-generated
+#: js/editor_blocks.js:2389
+msgid "Flip Shape Vertically"
+msgstr "Inverter Forma Verticalmente"
+
+#. AI-generated
+#: js/editor_blocks.js:2393
+msgid "Stretch Shape Mask"
+msgstr "Esticar Máscara da Forma"
+
+#. AI-generated
+#: js/editor_blocks.js:2461 js/editor_blocks.js:5085 js/editor_blocks.js:5296
+#: js/editor_blocks.js:6021 js/editor_blocks.js:6033 js/editor_blocks.js:6045
+#: js/editor_blocks.js:17124 js/editor_blocks.js:24040
+msgid "Image Size"
+msgstr "Tamanho da Imagem"
+
+#. AI-generated
+#: js/editor_blocks.js:2536 js/editor_blocks.js:17234
+msgid "Column Paddings"
+msgstr "Preenchimento das Colunas"
+
+#. AI-generated
+#: js/editor_blocks.js:2629
+msgid "Desktop"
+msgstr "Desktop"
+
+#. AI-generated
+#: js/editor_blocks.js:2630
+msgid "Tablet"
+msgstr "Tablet"
+
+#. AI-generated
+#: js/editor_blocks.js:2631
+msgid "Mobile"
+msgstr "Mobile"
+
+#. AI-generated
+#: js/editor_blocks.js:2831 js/editor_blocks.js:3480 js/editor_blocks.js:4525
+#: js/editor_blocks.js:4993 js/editor_blocks.js:5003 js/editor_blocks.js:8901
+#: js/editor_blocks.js:15875 js/editor_blocks.js:15885
+msgid "Reset"
+msgstr "Redefinir"
+
+#. AI-generated
+#: js/editor_blocks.js:3128 js/editor_blocks.js:4750
+msgid "No matches found"
+msgstr "Nenhum resultado encontrado"
+
+#. AI-generated
+#: js/editor_blocks.js:3271 js/editor_blocks.js:9210
+msgid "Align Left"
+msgstr "Alinhar à Esquerda"
+
+#. AI-generated
+#: js/editor_blocks.js:3275 js/editor_blocks.js:3284 js/editor_blocks.js:3298
+#: js/editor_blocks.js:9212
+msgid "Align Center"
+msgstr "Alinhar ao Centro"
+
+#. AI-generated
+#: js/editor_blocks.js:3277 js/editor_blocks.js:9214
+msgid "Align Right"
+msgstr "Alinhar à Direita"
+
+#. AI-generated
+#: js/editor_blocks.js:3280 js/editor_blocks.js:3294
+msgid "Align Top"
+msgstr "Alinhar ao Topo"
+
+#. AI-generated
+#: js/editor_blocks.js:3288 js/editor_blocks.js:3300
+msgid "Align Bottom"
+msgstr "Alinhar à Base"
+
+#. AI-generated
+#: js/editor_blocks.js:3290
+msgid "Stretch"
+msgstr "Esticar"
+
+#. AI-generated
+#: js/editor_blocks.js:3385
+msgid "Font Size"
+msgstr "Tamanho da Fonte"
+
+#. AI-generated
+#: js/editor_blocks.js:3407
+msgid "System Fonts"
+msgstr "Fontes do Sistema"
+
+#. AI-generated
+#: js/editor_blocks.js:3409
+msgid "Sans-Serif"
+msgstr "Sans-Serif"
+
+#. AI-generated
+#: js/editor_blocks.js:3412
+msgid "Serif"
+msgstr "Serif"
+
+#. AI-generated
+#: js/editor_blocks.js:3415
+msgid "Serif Alternative"
+msgstr "Alternativa Serif"
+
+#. AI-generated
+#: js/editor_blocks.js:3417
+msgid "Monospace"
+msgstr "Monospace"
+
+#. AI-generated
+#: js/editor_blocks.js:3418
+msgid "Google Fonts"
+msgstr "Fontes do Google"
+
+#. AI-generated
+#: js/editor_blocks.js:3430 js/editor_blocks.js:5470
+msgid "Font Family"
+msgstr "Família da Fonte"
+
+#. AI-generated
+#: js/editor_blocks.js:3508
+msgid "Column Arrangement"
+msgstr "Arranjo de Colunas"
+
+#. AI-generated
+#: js/editor_blocks.js:3717
+msgid "Simple"
+msgstr "Simples"
+
+#. AI-generated
+#: js/editor_blocks.js:3717 js/editor_blocks.js:4106
+msgid "Advanced"
+msgstr "Avançado"
+
+#. AI-generated
+#: js/editor_blocks.js:3750 js/editor_blocks.js:7615 js/editor_blocks.js:17018
+msgid "Spacing"
+msgstr "Espaçamento"
+
+#. AI-generated
+#: js/editor_blocks.js:3893
+msgid "Premium features"
+msgstr "Recursos Premium"
+
+#. AI-generated
+#: js/editor_blocks.js:3898 js/editor_blocks.js:3899
+msgid "Upgrade to Premium"
+msgstr "Atualizar para Premium"
+
+#. AI-generated
+#: js/editor_blocks.js:3902 js/editor_blocks.js:3903
+msgid "Try Premium Demo"
+msgstr "Testar Demonstração Premium"
+
+#. AI-generated
+#: js/editor_blocks.js:3976
+msgid "Go Premium"
+msgstr "Tornar-se Premium"
+
+#. AI-generated
+#: js/editor_blocks.js:4007
+msgid "No designs found"
+msgstr "Nenhum design encontrado"
+
+#. AI-generated
+#: js/editor_blocks.js:4096 js/editor_blocks.js:4283 js/editor_blocks.js:28321
+#: js/editor_blocks.js:29626
+msgid "Layout"
+msgstr "Layout"
+
+#. AI-generated
+#: js/editor_blocks.js:4097
+msgid "Layout Tab"
+msgstr "Abas de Layout"
+
+#. AI-generated
+#: js/editor_blocks.js:4101 js/editor_blocks.js:4259
+msgid "Style"
+msgstr "Estilo"
+
+#. AI-generated
+#: js/editor_blocks.js:4102
+msgid "Style Tab"
+msgstr "Aba de Estilo"
+
+#. AI-generated
+#: js/editor_blocks.js:4107
+msgid "Advanced Tab"
+msgstr "Aba Avançada"
+
+#. AI-generated
+#: js/editor_blocks.js:4208 js/editor_blocks.js:4244
+msgid "Edit Style"
+msgstr "Editar Estilo"
+
+#. AI-generated
+#: js/editor_blocks.js:4251
+msgid "Unlink Style"
+msgstr "Desvincular Estilo"
+
+#. AI-generated
+#: js/editor_blocks.js:4411 js/editor_blocks.js:4415 js/editor_blocks.js:4419
+#: js/editor_blocks.js:4423 js/editor_blocks.js:4427 js/editor_blocks.js:4431
+#: js/editor_blocks.js:4435 js/editor_blocks.js:4439 js/editor_blocks.js:4443
+#: js/editor_blocks.js:4447 js/editor_blocks.js:4451 js/editor_blocks.js:4455
+#: js/editor_blocks.js:9169 js/editor_blocks.js:9173 js/editor_blocks.js:9177
+#: js/editor_blocks.js:9181 js/editor_blocks.js:9185 js/editor_blocks.js:9189
+#: js/editor_blocks.js:20223 js/editor_blocks.js:20230
+#: js/editor_blocks.js:23723 js/editor_blocks.js:23738
+#: js/editor_blocks.js:27816 js/editor_blocks.js:27820
+#: js/editor_blocks.js:28307 js/editor_blocks.js:28867
+#: js/editor_blocks.js:28872
+msgctxt "Nth Title"
+msgid "%s %d"
+msgstr "%s %d"
+
+#. AI-generated
+#: js/editor_blocks.js:4411 js/editor_blocks.js:4415 js/editor_blocks.js:4419
+#: js/editor_blocks.js:4423
+msgid "Wave"
+msgstr "Onda"
+
+#. AI-generated
+#: js/editor_blocks.js:4413
+msgid "Straight"
+msgstr "Retrato"
+
+#. AI-generated
+#: js/editor_blocks.js:4427 js/editor_blocks.js:4431
+msgid "Slant"
+msgstr "Inclinado"
+
+#. AI-generated
+#: js/editor_blocks.js:4435 js/editor_blocks.js:4439 js/editor_blocks.js:4443
+msgid "Curve"
+msgstr "Curva"
+
+#. AI-generated
+#: js/editor_blocks.js:4447 js/editor_blocks.js:4451 js/editor_blocks.js:4455
+msgid "Rounded"
+msgstr "Arredondado"
+
+#. AI-generated
+#: js/editor_blocks.js:4528 js/editor_blocks.js:6585 js/editor_blocks.js:7060
+#: js/editor_blocks.js:20934 js/editor_blocks.js:22833
+#: js/editor_blocks.js:22897 js/editor_blocks.js:26666
+#: js/editor_blocks.js:26684 js/editor_blocks.js:29355
+#: js/editor_blocks.js:29358
+msgid "Icon"
+msgstr "Ícone"
+
+#. AI-generated
+#: js/editor_blocks.js:4710
+msgid "Type to search icon"
+msgstr "Digite para pesquisar ícone"
+
+#. AI-generated
+#: js/editor_blocks.js:4717
+msgid "Icon Settings"
+msgstr "Configurações do Ícone"
+
+#. AI-generated
+#: js/editor_blocks.js:4737
+msgid "Upload SVG"
+msgstr "Carregar SVG"
+
+#. AI-generated
+#: js/editor_blocks.js:4741
+msgid "Clear icon"
+msgstr "Limpar ícone"
+
+#. AI-generated
+#: js/editor_blocks.js:4753
+msgid "Drop your SVG here"
+msgstr "Solte seu SVG aqui"
+
+#. AI-generated
+#: js/editor_blocks.js:4770 js/editor_blocks.js:9227 js/editor_blocks.js:20997
+#: js/editor_blocks.js:22068 js/editor_blocks.js:22935
+#: js/editor_blocks.js:22964 js/editor_blocks.js:22988
+#: js/editor_blocks.js:23009 js/editor_blocks.js:24101
+#: js/editor_blocks.js:24134 js/editor_blocks.js:24168
+#: js/editor_blocks.js:24225 js/editor_blocks.js:24260
+#: js/editor_blocks.js:26223 js/editor_blocks.js:26247
+#: js/editor_blocks.js:26293 js/editor_blocks.js:26339
+#: js/editor_blocks.js:26700 js/editor_blocks.js:26735
+#: js/editor_blocks.js:27954 js/editor_blocks.js:27991
+#: js/editor_blocks.js:28024
+msgid "Align"
+msgstr "Alinhamento"
+
+#. AI-generated
+#: js/editor_blocks.js:4807
+msgid "Selected color"
+msgstr "Cor selecionada"
+
+#. AI-generated
+#: js/editor_blocks.js:4840
+msgid "Selected image"
+msgstr "Imagem selecionada"
+
+#. AI-generated
+#: js/editor_blocks.js:5007 js/editor_blocks.js:15859
+#: js/editor_blocks.js:15889
+msgid "Cancel"
+msgstr "Cancelar"
+
+#. AI-generated
+#: js/editor_blocks.js:5056 js/editor_blocks.js:5285 js/editor_blocks.js:23958
+#: js/editor_blocks.js:28862 js/editor_blocks.js:28867
+#: js/editor_blocks.js:28872
+msgid "Image"
+msgstr "Imagem"
+
+#. AI-generated
+#: js/editor_blocks.js:5092 js/editor_blocks.js:5104 js/editor_blocks.js:5112
+#: js/editor_blocks.js:24051
+msgid "Image Width"
+msgstr "Largura da Imagem"
+
+#. AI-generated
+#: js/editor_blocks.js:5120 js/editor_blocks.js:5125 js/editor_blocks.js:5130
+msgid "Force square image"
+msgstr "Forçar imagem quadrada"
+
+#. AI-generated
+#: js/editor_blocks.js:5135 js/editor_blocks.js:6531 js/editor_blocks.js:16823
+#: js/editor_blocks.js:20896 js/editor_blocks.js:21504
+#: js/editor_blocks.js:21983 js/editor_blocks.js:22756
+#: js/editor_blocks.js:22800 js/editor_blocks.js:23782
+#: js/editor_blocks.js:23925 js/editor_blocks.js:29012
+#: js/editor_blocks.js:29760
+msgid "Border Radius"
+msgstr "Raio das bordas"
+
+#. AI-generated
+#: js/editor_blocks.js:5144 js/editor_blocks.js:7142 js/editor_blocks.js:20907
+#: js/editor_blocks.js:21515 js/editor_blocks.js:21998
+#: js/editor_blocks.js:22811 js/editor_blocks.js:23793
+#: js/editor_blocks.js:23936 js/editor_blocks.js:29023
+#: js/editor_blocks.js:29771
+msgid "Shadow / Outline"
+msgstr "Sombra / Contorno"
+
+#. AI-generated
+#: js/editor_blocks.js:5153
+msgid "Blend Mode"
+msgstr "Modo de Mesclagem"
+
+#. AI-generated
+#: js/editor_blocks.js:5303
+msgid "Background Image Position"
+msgstr "Posição da Imagem de Fundo"
+
+#. AI-generated
+#: js/editor_blocks.js:5305 js/editor_blocks.js:5897 js/editor_blocks.js:5927
+#: js/editor_blocks.js:5957
+msgid "Top Left"
+msgstr "Superior Esquerda"
+
+#. AI-generated
+#: js/editor_blocks.js:5308 js/editor_blocks.js:5900 js/editor_blocks.js:5930
+#: js/editor_blocks.js:5960
+msgid "Top Center"
+msgstr "Superior Centro"
+
+#. AI-generated
+#: js/editor_blocks.js:5311 js/editor_blocks.js:5903 js/editor_blocks.js:5933
+#: js/editor_blocks.js:5963
+msgid "Top Right"
+msgstr "Topo Direita"
+
+#. AI-generated
+#: js/editor_blocks.js:5314 js/editor_blocks.js:5906 js/editor_blocks.js:5936
+#: js/editor_blocks.js:5966
+msgid "Center Left"
+msgstr "Centro Esquerda"
+
+#. AI-generated
+#: js/editor_blocks.js:5317 js/editor_blocks.js:5909 js/editor_blocks.js:5939
+#: js/editor_blocks.js:5969
+msgid "Center Center"
+msgstr "Centro Centro"
+
+#. AI-generated
+#: js/editor_blocks.js:5320 js/editor_blocks.js:5912 js/editor_blocks.js:5942
+#: js/editor_blocks.js:5972
+msgid "Center Right"
+msgstr "Centro Direita"
+
+#. AI-generated
+#: js/editor_blocks.js:5323 js/editor_blocks.js:5915 js/editor_blocks.js:5945
+#: js/editor_blocks.js:5975
+msgid "Bottom Left"
+msgstr "Fundo Esquerda"
+
+#. AI-generated
+#: js/editor_blocks.js:5326 js/editor_blocks.js:5918 js/editor_blocks.js:5948
+#: js/editor_blocks.js:5978
+msgid "Bottom Center"
+msgstr "Fundo Centro"
+
+#. AI-generated
+#: js/editor_blocks.js:5328 js/editor_blocks.js:5920 js/editor_blocks.js:5950
+#: js/editor_blocks.js:5980
+msgid "Bottom Right"
+msgstr "Fundo Direita"
+
+#. AI-generated
+#: js/editor_blocks.js:5333
+msgid "Background Image Repeat"
+msgstr "Repetição da Imagem de Fundo"
+
+#. AI-generated
+#: js/editor_blocks.js:5335 js/editor_blocks.js:5987 js/editor_blocks.js:5999
+#: js/editor_blocks.js:6011
+msgid "No-Repeat"
+msgstr "Não Repetir"
+
+#. AI-generated
+#: js/editor_blocks.js:5337 js/editor_blocks.js:5989 js/editor_blocks.js:6001
+#: js/editor_blocks.js:6013
+msgid "Repeat"
+msgstr "Repetir"
+
+#. AI-generated
+#: js/editor_blocks.js:5338 js/editor_blocks.js:5990 js/editor_blocks.js:6002
+#: js/editor_blocks.js:6014
+msgid "Repeat-X"
+msgstr "Repetir-X"
+
+#. AI-generated
+#: js/editor_blocks.js:5340 js/editor_blocks.js:5992 js/editor_blocks.js:6004
+#: js/editor_blocks.js:6016
+msgid "Repeat-Y"
+msgstr "Repetir-Y"
+
+#. AI-generated
+#: js/editor_blocks.js:5345
+msgid "Background Image Size"
+msgstr "Tamanho da Imagem de Fundo"
+
+#. AI-generated
+#: js/editor_blocks.js:5349 js/editor_blocks.js:6025 js/editor_blocks.js:6037
+#: js/editor_blocks.js:6049
+msgid "Cover"
+msgstr "Cobrir"
+
+#. AI-generated
+#: js/editor_blocks.js:5350 js/editor_blocks.js:6026 js/editor_blocks.js:6038
+#: js/editor_blocks.js:6050
+msgid "Contain"
+msgstr "Contém"
+
+#. AI-generated
+#: js/editor_blocks.js:5357 js/editor_blocks.js:6057 js/editor_blocks.js:6067
+#: js/editor_blocks.js:6077
+msgid "Custom Size"
+msgstr "Tamanho Personalizado"
+
+#. AI-generated
+#: js/editor_blocks.js:5475 js/editor_blocks.js:5485 js/editor_blocks.js:5492
+#: js/editor_blocks.js:5584 js/editor_blocks.js:5594 js/editor_blocks.js:5601
+#: js/editor_blocks.js:20951 js/editor_blocks.js:21543
+#: js/editor_blocks.js:22080 js/editor_blocks.js:22103
+msgid "Size"
+msgstr "Tamanho"
+
+#. AI-generated
+#: js/editor_blocks.js:5499
+msgid "Weight"
+msgstr "Peso"
+
+#. AI-generated
+#: js/editor_blocks.js:5510
+msgid "Bold"
+msgstr "Negrito"
+
+#. AI-generated
+#: js/editor_blocks.js:5517 js/editor_blocks.js:16908
+msgid "Transform"
+msgstr "Transformar"
+
+#. AI-generated
+#: js/editor_blocks.js:5519
+msgid "Uppercase"
+msgstr "Maiúsculas"
+
+#. AI-generated
+#: js/editor_blocks.js:5522
+msgid "Lowercase"
+msgstr "Minúsculas"
+
+#. AI-generated
+#: js/editor_blocks.js:5524
+msgid "Capitalize"
+msgstr "Capitalizar"
+
+#. AI-generated
+#: js/editor_blocks.js:5532 js/editor_blocks.js:5546 js/editor_blocks.js:5560
+msgid "Line-Height"
+msgstr "Altura da Linha"
+
+#. AI-generated
+#: js/editor_blocks.js:5574
+msgid "Letter Spacing"
+msgstr "Espaçamento entre Letras"
+
+#. AI-generated
+#: js/editor_blocks.js:5610 js/editor_blocks.js:16888
+msgid "Typography"
+msgstr "Tipografia"
+
+#. AI-generated
+#: js/editor_blocks.js:5777 js/editor_blocks.js:6425 js/editor_blocks.js:7090
+#: js/editor_blocks.js:7112
+msgid "Single"
+msgstr "Simples"
+
+#. AI-generated
+#: js/editor_blocks.js:5778 js/editor_blocks.js:6426 js/editor_blocks.js:7093
+#: js/editor_blocks.js:7115
+msgid "Gradient"
+msgstr "Gradiente"
+
+#. AI-generated
+#: js/editor_blocks.js:5784 js/editor_blocks.js:5798 js/editor_blocks.js:6432
+#: js/editor_blocks.js:6436 js/editor_blocks.js:6489 js/editor_blocks.js:6494
+msgctxt "Panel title"
+msgid "%s #%d"
+msgstr "%s #%d"
+
+#. AI-generated
+#: js/editor_blocks.js:5788 js/editor_blocks.js:17084
+msgid "Background Color Opacity"
+msgstr "Opacidade da Cor de Fundo"
+
+#. AI-generated
+#: js/editor_blocks.js:5802
+msgid "Adv. Gradient Color Settings"
+msgstr "Configurações Avançadas de Gradiente de Cor"
+
+#. AI-generated
+#: js/editor_blocks.js:5806 js/editor_blocks.js:6440 js/editor_blocks.js:6498
+msgid "Gradient Direction (degrees)"
+msgstr "Direção do Gradiente (graus)"
+
+#. AI-generated
+#: js/editor_blocks.js:5816 js/editor_blocks.js:5826
+msgid "Color %d Location"
+msgstr "Localização da Cor %d"
+
+#. AI-generated
+#: js/editor_blocks.js:5836
+msgid "Background Gradient Blend Mode"
+msgstr "Modo de Mesclagem de Gradiente de Fundo"
+
+#. AI-generated
+#: js/editor_blocks.js:5841 js/editor_blocks.js:5851 js/editor_blocks.js:5861
+msgid "Background Image or Video"
+msgstr "Imagem ou Vídeo de Fundo"
+
+#. AI-generated
+#: js/editor_blocks.js:5841 js/editor_blocks.js:5851 js/editor_blocks.js:5861
+msgid "Background Image"
+msgstr "Imagem de Fundo"
+
+#. AI-generated
+#: js/editor_blocks.js:5842 js/editor_blocks.js:5852 js/editor_blocks.js:5862
+#: js/editor_blocks.js:21408
+msgid "Use .mp4 format for videos"
+msgstr "Use o formato .mp4 para vídeos"
+
+#. AI-generated
+#: js/editor_blocks.js:5871 js/editor_blocks.js:17089
+msgid "Background Media Tint Strength"
+msgstr "Força da Tinta do Mídia de Fundo"
+
+#. AI-generated
+#: js/editor_blocks.js:5886 js/editor_blocks.js:17099
+msgid "Fixed Background"
+msgstr "Fundo Fixo"
+
+#. AI-generated
+#: js/editor_blocks.js:5891
+msgid "Adv. Background Image Settings"
+msgstr "Configurações Avançadas de Imagem de Fundo"
+
+#. AI-generated
+#: js/editor_blocks.js:5895 js/editor_blocks.js:5925 js/editor_blocks.js:5955
+#: js/editor_blocks.js:17114
+msgid "Image Position"
+msgstr "Posição da Imagem"
+
+#. AI-generated
+#: js/editor_blocks.js:5985 js/editor_blocks.js:5997 js/editor_blocks.js:6009
+#: js/editor_blocks.js:17119
+msgid "Image Repeat"
+msgstr "Repetição da Imagem"
+
+#. AI-generated
+#: js/editor_blocks.js:6087 js/editor_blocks.js:17129
+msgid "Image Blend Mode"
+msgstr "Modo de Mesclagem da Imagem"
+
+#. AI-generated
+#: js/editor_blocks.js:6126
+msgid "Background Color Type"
+msgstr "Tipo de Cor de Fundo"
+
+#. AI-generated
+#: js/editor_blocks.js:6127
+msgid "Background Color"
+msgstr "Cor de Fundo"
+
+#. AI-generated
+#: js/editor_blocks.js:6381
+msgid "Link / URL"
+msgstr "Link / URL"
+
+#. AI-generated
+#: js/editor_blocks.js:6386 js/editor_blocks.js:7465
+msgid "Open link in new tab"
+msgstr "Abrir link em nova aba"
+
+#. AI-generated
+#: js/editor_blocks.js:6394 js/editor_blocks.js:7064 js/editor_blocks.js:18783
+#: js/editor_blocks.js:18855
+msgid "Design"
+msgstr "Design"
+
+#. AI-generated
+#: js/editor_blocks.js:6397 js/editor_blocks.js:20822
+#: js/editor_blocks.js:21893 js/editor_blocks.js:22688
+#: js/editor_blocks.js:23714 js/editor_blocks.js:28858
+#: js/editor_blocks.js:29617
+msgid "Basic"
+msgstr "Básico"
+
+#. AI-generated
+#: js/editor_blocks.js:6401
+msgid "Ghost"
+msgstr "Fantasma"
+
+#. AI-generated
+#: js/editor_blocks.js:6405 js/editor_blocks.js:7068 js/editor_blocks.js:20826
+#: js/editor_blocks.js:21897 js/editor_blocks.js:22690
+#: js/editor_blocks.js:27812 js/editor_blocks.js:28301
+#: js/editor_blocks.js:28861 js/editor_blocks.js:29620
+msgid "Plain"
+msgstr "Simples"
+
+#. AI-generated
+#: js/editor_blocks.js:6409
+msgid "Link"
+msgstr "Link"
+
+#. AI-generated
+#: js/editor_blocks.js:6416
+msgid "Use social colors"
+msgstr "Usar cores sociais"
+
+#. AI-generated
+#: js/editor_blocks.js:6432 js/editor_blocks.js:6436 js/editor_blocks.js:6489
+#: js/editor_blocks.js:6494
+msgid "Button Color"
+msgstr "Cor do Botão"
+
+#. AI-generated
+#: js/editor_blocks.js:6450 js/editor_blocks.js:6508 js/editor_blocks.js:15077
+#: js/editor_blocks.js:20991 js/editor_blocks.js:24124
+#: js/editor_blocks.js:24162 js/editor_blocks.js:24205
+#: js/editor_blocks.js:24250 js/editor_blocks.js:27948
+#: js/editor_blocks.js:28497 js/editor_blocks.js:29050
+#: js/editor_blocks.js:29798
+msgid "Text Color"
+msgstr "Cor do Texto"
+
+#. AI-generated
+#: js/editor_blocks.js:6454
+msgid "Change to Normal Button on Hover"
+msgstr "Mudar para Botão Normal ao Passar o Mouse"
+
+#. AI-generated
+#: js/editor_blocks.js:6459
+msgid "Hover Effect"
+msgstr "Efeito ao Passar o Mouse"
+
+#. AI-generated
+#: js/editor_blocks.js:6464
+msgid "Lift"
+msgstr "Elevação"
+
+#. AI-generated
+#: js/editor_blocks.js:6465
+msgid "Scale"
+msgstr "Escala"
+
+#. AI-generated
+#: js/editor_blocks.js:6467
+msgid "Lift & Scale"
+msgstr "Elevação e Escala"
+
+#. AI-generated
+#: js/editor_blocks.js:6468
+msgid "Scale More"
+msgstr "Escalar Mais"
+
+#. AI-generated
+#: js/editor_blocks.js:6470
+msgid "Lift & Scale More"
+msgstr "Lançar e Escalar Mais"
+
+#. AI-generated
+#: js/editor_blocks.js:6474
+msgid "Hover Opacity"
+msgstr "Opacidade ao Passar o Mouse"
+
+#. AI-generated
+#: js/editor_blocks.js:6484
+msgid "Hover Colors"
+msgstr "Cores ao Passar o Mouse"
+
+#. AI-generated
+#: js/editor_blocks.js:6519
+msgid "Button Size"
+msgstr "Tamanho do Botão"
+
+#. AI-generated
+#: js/editor_blocks.js:6521
+msgid "Tiny"
+msgstr "Minúsculo"
+
+#. AI-generated
+#: js/editor_blocks.js:6523
+msgid "Small"
+msgstr "Pequeno"
+
+#. AI-generated
+#: js/editor_blocks.js:6526
+msgid "Medium"
+msgstr "Médio"
+
+#. AI-generated
+#: js/editor_blocks.js:6527
+msgid "Large"
+msgstr "Grande"
+
+#. AI-generated
+#: js/editor_blocks.js:6540
+msgid "Vertical Padding"
+msgstr "Preenchimento Vertical"
+
+#. AI-generated
+#: js/editor_blocks.js:6549
+msgid "Horizontal Padding"
+msgstr "Preenchimento Horizontal"
+
+#. AI-generated
+#: js/editor_blocks.js:6559 js/editor_blocks.js:6879
+msgid "Border Width"
+msgstr "Largura da Bordas"
+
+#. AI-generated
+#: js/editor_blocks.js:6567 js/editor_blocks.js:17154
+#: js/editor_blocks.js:18828 js/editor_blocks.js:18900
+msgid "Shadow"
+msgstr "Sombra"
+
+#. AI-generated
+#: js/editor_blocks.js:6576 js/editor_blocks.js:17184
+#: js/editor_blocks.js:17817 js/editor_blocks.js:20957
+#: js/editor_blocks.js:21553
+msgid "Opacity"
+msgstr "Opacidade"
+
+#. AI-generated
+#: js/editor_blocks.js:6589
+msgid "Adv. Icon Settings"
+msgstr "Config. Ícone Avanç."
+
+#. AI-generated
+#: js/editor_blocks.js:6593 js/editor_blocks.js:7160 js/editor_blocks.js:7167
+#: js/editor_blocks.js:7174 js/editor_blocks.js:22887
+#: js/editor_blocks.js:29375
+msgid "Icon Size"
+msgstr "Tamanho do Ícone"
+
+#. AI-generated
+#: js/editor_blocks.js:6601
+msgid "Icon Position"
+msgstr "Posição do Ícone"
+
+#. AI-generated
+#: js/editor_blocks.js:6603 js/editor_blocks.js:8220 js/editor_blocks.js:8544
+msgid "Left"
+msgstr "Esquerda"
+
+#. AI-generated
+#: js/editor_blocks.js:6605 js/editor_blocks.js:8198 js/editor_blocks.js:8534
+msgid "Right"
+msgstr "Direita"
+
+#. AI-generated
+#: js/editor_blocks.js:6609
+msgid "Icon Spacing"
+msgstr "Espaçamento do Ícone"
+
+#. AI-generated
+#: js/editor_blocks.js:6865
+msgid "Borders"
+msgstr "Bordas"
+
+#. AI-generated
+#: js/editor_blocks.js:6868
+msgid "Solid"
+msgstr "Sólido"
+
+#. AI-generated
+#: js/editor_blocks.js:6869
+msgid "Dashed"
+msgstr "Tracejado"
+
+#. AI-generated
+#: js/editor_blocks.js:6871
+msgid "Dotted"
+msgstr "Pontilhado"
+
+#. AI-generated
+#: js/editor_blocks.js:6942 js/editor_blocks.js:22744
+msgid "Border Color"
+msgstr "Cor da Borda"
+
+#. AI-generated
+#: js/editor_blocks.js:7072
+msgid "Shaped"
+msgstr "Formatado"
+
+#. AI-generated
+#: js/editor_blocks.js:7076 js/editor_blocks.js:22698
+msgid "Outlined"
+msgstr "Contorno"
+
+#. AI-generated
+#: js/editor_blocks.js:7082
+msgid "Say Hello to Gorgeous Icons 👋"
+msgstr "Olá a Ícones Esplêndidos 👋"
+
+#. AI-generated
+#: js/editor_blocks.js:7083
+msgid ""
+"Liven up your icons with gradient fills, multiple colors and background "
+"shapes. This feature is only available on Stackable Premium"
+msgstr ""
+"Dê vida aos seus ícones com preenchimentos gradientes, múltiplas cores e "
+"formas de fundo. Esta funcionalidade está disponível apenas no Stackable "
+"Premium"
+
+#. AI-generated
+#: js/editor_blocks.js:7085
+msgid "Icon Color Type"
+msgstr "Tipo de Cor do Ícone"
+
+#. AI-generated
+#: js/editor_blocks.js:7098
+msgid "Multicolor"
+msgstr "Multicolor"
+
+#. AI-generated
+#: js/editor_blocks.js:7103 js/editor_blocks.js:22895
+#: js/editor_blocks.js:29365
+msgid "Icon Color"
+msgstr "Cor do Ícone"
+
+#. AI-generated
+#: js/editor_blocks.js:7107 js/editor_blocks.js:7120
+msgid "Icon Shape / Outline Color"
+msgstr "Forma / Contorno da Cor do Ícone"
+
+#. AI-generated
+#: js/editor_blocks.js:7124
+msgid "Icon Shape Border Radius"
+msgstr "Raio de Corner da Forma do Ícone"
+
+#. AI-generated
+#: js/editor_blocks.js:7124
+msgid "Outline Border Radius"
+msgstr "Raio de Corner do Contorno"
+
+#. AI-generated
+#: js/editor_blocks.js:7133
+msgid "Icon Shape Padding"
+msgstr "Preenchimento da Forma do Ícone"
+
+#. AI-generated
+#: js/editor_blocks.js:7133
+msgid "Outline Padding"
+msgstr "Preenchimento do Contorno"
+
+#. AI-generated
+#: js/editor_blocks.js:7151
+msgid "Outline Width"
+msgstr "Largura do Contorno"
+
+#. AI-generated
+#: js/editor_blocks.js:7181 js/editor_blocks.js:29381
+msgid "Icon Opacity"
+msgstr "Opacidade do Ícone"
+
+#. AI-generated
+#: js/editor_blocks.js:7190 js/editor_blocks.js:29392
+msgid "Icon Rotation"
+msgstr "Rotação do Ícone"
+
+#. AI-generated
+#: js/editor_blocks.js:7459
+msgctxt "name"
+msgid "%s Link"
+msgstr "%s Link"
+
+#. AI-generated
+#: js/editor_blocks.js:7878
+msgid "Say Hello to More Layouts 👋"
+msgstr "Olá a Mais Layouts 👋"
+
+#. AI-generated
+#: js/editor_blocks.js:7879
+msgid ""
+"Get more layouts for this block. This feature is only available on Stackable"
+" Premium."
+msgstr ""
+"Obtenha mais layouts para este bloco. Esta funcionalidade está disponível "
+"apenas no Stackable Premium."
+
+#. AI-generated
+#: js/editor_blocks.js:7883
+msgid "Say Hello to More Designs 👋"
+msgstr "Olá a Mais Designs 👋"
+
+#. AI-generated
+#: js/editor_blocks.js:7884
+msgid ""
+"Get more pre-set sections / designs for this block. This feature is only "
+"available on Stackable Premium."
+msgstr ""
+"Obtenha mais seções / designs pré-definidos para este bloco. Esta "
+"funcionalidade está disponível apenas no Stackable Premium."
+
+#. AI-generated
+#: js/editor_blocks.js:7888
+msgid "Say Hello to More Shapes 👋"
+msgstr "Olá a Mais Formas 👋"
+
+#. AI-generated
+#: js/editor_blocks.js:7889
+msgid ""
+"Get more cool shapes for your images. This feature is only available on "
+"Stackable Premium."
+msgstr ""
+"Obtenha mais formas legais para suas imagens. Esta funcionalidade está "
+"disponível apenas no Stackable Premium."
+
+#. AI-generated
+#: js/editor_blocks.js:7893
+msgid "Say Hello to More Effects 👋"
+msgstr "Olá a Mais Efeitos 👋"
+
+#. AI-generated
+#: js/editor_blocks.js:7894
+msgid ""
+"Get more flashy image & hover effects. This feature is only available on "
+"Stackable Premium."
+msgstr ""
+"Obtenha mais efeitos de imagem e hover chamativos. Esta funcionalidade está "
+"disponível apenas no Stackable Premium."
+
+#. AI-generated
+#: js/editor_blocks.js:7898
+msgid "Say Hello to Fine-Grained Controls 👋"
+msgstr "Olá a Controles Detalhados 👋"
+
+#. AI-generated
+#: js/editor_blocks.js:7899
+msgid ""
+"Get column spacing options, column colors and more. This feature is only "
+"available on Stackable Premium."
+msgstr ""
+"Obtenha opções de espaçamento de colunas, cores de coluna e muito mais. Esta"
+" funcionalidade está disponível apenas no Stackable Premium."
+
+#. AI-generated
+#: js/editor_blocks.js:7903
+msgid "Say Hello to More Post Controls 👋"
+msgstr "Conheça Mais Controles de Post 👋"
+
+#. AI-generated
+#: js/editor_blocks.js:7904
+msgid ""
+"Get a load more button, more post options and Custom Post Types. This "
+"feature is only available on Stackable Premium."
+msgstr ""
+"Obtenha um botão de carregamento adicional, mais opções de post e Tipos de "
+"Post Personalizados. Esta funcionalidade está disponível apenas no Stackable"
+" Premium."
+
+#. AI-generated
+#: js/editor_blocks.js:7917 js/editor_blocks.js:12458
+msgid "You can hide premium hints in the settings"
+msgstr "Você pode ocultar dicas premium nas configurações"
+
+#. AI-generated
+#: js/editor_blocks.js:8183 js/editor_blocks.js:8187 js/editor_blocks.js:8529
+msgid "Top"
+msgstr "Topo"
+
+#. AI-generated
+#: js/editor_blocks.js:8185 js/editor_blocks.js:8196 js/editor_blocks.js:8207
+#: js/editor_blocks.js:8218
+msgid "auto"
+msgstr "auto"
+
+#. AI-generated
+#: js/editor_blocks.js:8209 js/editor_blocks.js:8539
+msgid "Bottom"
+msgstr "Base"
+
+#. AI-generated
+#: js/editor_blocks.js:8932
+msgid "Column Widths"
+msgstr "Larguras de Coluna"
+
+#. AI-generated
+#: js/editor_blocks.js:9169 js/editor_blocks.js:9173 js/editor_blocks.js:9177
+#: js/editor_blocks.js:9181 js/editor_blocks.js:9185 js/editor_blocks.js:9189
+msgid "Heading"
+msgstr "Título"
+
+#. AI-generated
+#: js/editor_blocks.js:9195 js/editor_blocks.js:17788
+msgctxt "component"
+msgid "%s HTML Tag"
+msgstr "Tag HTML %s"
+
+#. AI-generated
+#: js/editor_blocks.js:9216
+msgid "Justified"
+msgstr "Justificado"
+
+#. AI-generated
+#: js/editor_blocks.js:10547
+msgid "Group into Container"
+msgstr "Agrupar em Container"
+
+#. AI-generated
+#: js/editor_blocks.js:10551
+msgid "Ungroup from Container"
+msgstr "Desagrupar do Container"
+
+#. AI-generated
+#: js/editor_blocks.js:10656
+msgid "Stackable Welcome Guide"
+msgstr "Guia de Bem-Vindo ao Stackable"
+
+#. AI-generated
+#: js/editor_blocks.js:10661
+msgid ""
+"Hello there 👋 I see you might be new to Stackable, we've made a short "
+"3-minute video so you can make the most out of our unique blocks."
+msgstr ""
+"Olá 👋 Vejo que você pode ser novo no Stackable, fizemos um vídeo curto de 3 "
+"minutos para que você possa tirar o máximo proveito dos nossos blocos "
+"únicos."
+
+#. AI-generated
+#: js/editor_blocks.js:10662
+msgid "Video Tutorial"
+msgstr "Tutorial em Vídeo"
+
+#. AI-generated
+#: js/editor_blocks.js:10673
+msgid "Close it, I'm good"
+msgstr "Fechar, estou bem"
+
+#. AI-generated
+#: js/editor_blocks.js:10835
+msgid "UI Kits"
+msgstr "Kits de UI"
+
+#. AI-generated
+#: js/editor_blocks.js:10836
+msgid "Block Designs"
+msgstr "Designs de Blocos"
+
+#. AI-generated
+#: js/editor_blocks.js:10873
+msgid "All Block Designs"
+msgstr "Todos os Designs de Blocos"
+
+#. AI-generated
+#: js/editor_blocks.js:10888
+msgid "Free Designs"
+msgstr "Designs Grátis"
+
+#. AI-generated
+#: js/editor_blocks.js:10903
+msgid "Premium Designs"
+msgstr "Designs Premium"
+
+#. AI-generated
+#: js/editor_blocks.js:11003
+msgid "E.g. light, dark, red, minimalist..."
+msgstr "Ex.: claro, escuro, vermelho, minimalista..."
+
+#. AI-generated
+#: js/editor_blocks.js:11031
+msgid "Refresh Library"
+msgstr "Atualizar Biblioteca"
+
+#. AI-generated
+#: js/editor_blocks.js:11039
+msgid "Large preview"
+msgstr "Visualização grande"
+
+#. AI-generated
+#: js/editor_blocks.js:11046
+msgid "Medium preview"
+msgstr "Visualização média"
+
+#. AI-generated
+#: js/editor_blocks.js:11053
+msgid "Small preview"
+msgstr "Visualização pequena"
+
+#. AI-generated
+#: js/editor_blocks.js:11225
+msgid "Enabled"
+msgstr "Habilitado"
+
+#. AI-generated
+#: js/editor_blocks.js:12408
+msgid "Pick a layout or design"
+msgstr "Escolha um layout ou design"
+
+#. AI-generated
+#: js/editor_blocks.js:12443
+msgid "Select a variation to start with."
+msgstr "Selecione uma variação para começar."
+
+#. AI-generated
+#: js/editor_blocks.js:12443
+msgid "Or pick from our Design Library."
+msgstr "Ou escolha da nossa Biblioteca de Design."
+
+#. AI-generated
+#: js/editor_blocks.js:12443
+msgid "Select a design from our library to start with."
+msgstr "Selecione um design da nossa biblioteca para começar."
+
+#. AI-generated
+#: js/editor_blocks.js:12454
+msgid "Skip"
+msgstr "Pular"
+
+#. AI-generated
+#: js/editor_blocks.js:14080
+msgid "Check"
+msgstr "Verificar"
+
+#. AI-generated
+#: js/editor_blocks.js:14091
+msgid "Plus"
+msgstr "Mais"
+
+#. AI-generated
+#: js/editor_blocks.js:14102 js/editor_blocks.js:22071
+msgid "Arrow"
+msgstr "Seta"
+
+#. AI-generated
+#: js/editor_blocks.js:14113
+msgid "Cross"
+msgstr "X"
+
+#. AI-generated
+#: js/editor_blocks.js:14124
+msgid "Star"
+msgstr "Estrela"
+
+#. AI-generated
+#: js/editor_blocks.js:15023
+msgid "Highlight Text"
+msgstr "Destacar Texto"
+
+#. AI-generated
+#: js/editor_blocks.js:15052
+msgid "Color & Highlight"
+msgstr "Cor & Destaque"
+
+#. AI-generated
+#: js/editor_blocks.js:15068 js/editor_blocks.js:20839
+msgid "Highlight"
+msgstr "Destaque"
+
+#. AI-generated
+#: js/editor_blocks.js:15070
+msgid "Low"
+msgstr "Baixo"
+
+#. AI-generated
+#: js/editor_blocks.js:15083
+msgid "Highlight Color"
+msgstr "Cor do Destaque"
+
+#. AI-generated
+#: js/editor_blocks.js:15819
+msgid "Style name"
+msgstr "Nome do estilo"
+
+#. AI-generated
+#: js/editor_blocks.js:15844
+msgid "Delete color"
+msgstr "Excluir cor"
+
+#. AI-generated
+#: js/editor_blocks.js:15851
+msgid "Delete \"%s\""
+msgstr "Excluir \"%s\""
+
+#. AI-generated
+#: js/editor_blocks.js:15851
+msgid ""
+"Any blocks that use this color will become unlinked with this global color. "
+"Delete this color?"
+msgstr ""
+"Quaisquer blocos que usem esta cor ficarão desassociados desta cor global. "
+"Deseja excluir esta cor?"
+
+#. AI-generated
+#: js/editor_blocks.js:15864
+msgid "Add New Color"
+msgstr "Adicionar Nova Cor"
+
+#. AI-generated
+#: js/editor_blocks.js:15881
+msgid "Reset Color Palette"
+msgstr "Redefinir Paleta de Cores"
+
+#. AI-generated
+#: js/editor_blocks.js:15881
+msgid ""
+"Resetting the global colors will revert all colors to its original color "
+"palette. Any added colors will be deleted and will become unlinked. Proceed?"
+msgstr ""
+"A redefinição das cores globais reverterá todas as cores para a paleta "
+"original. Todas as cores adicionadas serão excluídas e ficarão "
+"desassociadas. Deseja prosseguir?"
+
+#. AI-generated
+#: js/editor_blocks.js:15983
+msgid "Custom Color %s"
+msgstr "Cor Personalizada %s"
+
+#. AI-generated
+#: js/editor_blocks.js:16021
+msgid "Global Color Palette"
+msgstr "Paleta de Cores Global"
+
+#. AI-generated
+#: js/editor_blocks.js:16023
+msgid "Change your color palette for all your blocks across your site."
+msgstr "Altere sua paleta de cores para todos os seus blocos em todo o site."
+
+#. AI-generated
+#: js/editor_blocks.js:16026
+msgid "Learn more about Global Colors"
+msgstr "Saiba mais sobre Cores Globais"
+
+#. AI-generated
+#: js/editor_blocks.js:16031
+msgid "Use only Stackable colors"
+msgstr "Use apenas cores do Stackable"
+
+#. AI-generated
+#: js/editor_blocks.js:16266
+msgid "Reset %s Global Typography Style"
+msgstr "Redefinir Estilo de Tipografia Global %s"
+
+#. AI-generated
+#: js/editor_blocks.js:16266 js/editor_blocks.js:16356
+msgid "Body Text"
+msgstr "Texto do Corpo"
+
+#. AI-generated
+#: js/editor_blocks.js:16267
+msgid ""
+"Resetting this typography style will revert all typography to its original "
+"style. Proceed?"
+msgstr ""
+"Ao redefinir este estilo de tipografia, todos os estilos de tipografia serão"
+" revertidos para o estilo original. Deseja continuar?"
+
+#. AI-generated
+#: js/editor_blocks.js:16272 js/editor_blocks.js:16339
+#: js/editor_blocks.js:16342 js/editor_blocks.js:16345
+#: js/editor_blocks.js:16348 js/editor_blocks.js:16351
+#: js/editor_blocks.js:16354
+msgid "Heading %d"
+msgstr "Título %d"
+
+#. AI-generated
+#: js/editor_blocks.js:16386
+msgid "Global Typography"
+msgstr "Tipografia Global"
+
+#. AI-generated
+#: js/editor_blocks.js:16388
+msgid ""
+"Change the typography of your headings for all your blocks in your site."
+msgstr "Mude a tipografia dos seus títulos para todos os blocos do seu site."
+
+#. AI-generated
+#: js/editor_blocks.js:16391
+msgid "Learn more about Global Typography"
+msgstr "Saiba mais sobre Tipografia Global"
+
+#. AI-generated
+#: js/editor_blocks.js:16392
+msgid "Apply Typography Styles to"
+msgstr "Aplicar Estilos de Tipografia para"
+
+#. AI-generated
+#: js/editor_blocks.js:16395
+msgid "Stackable and native blocks only"
+msgstr "Somente blocos Stackable e nativos"
+
+#. AI-generated
+#: js/editor_blocks.js:16396
+msgid "Stackable blocks only"
+msgstr "Somente blocos Stackable"
+
+#. AI-generated
+#: js/editor_blocks.js:16398
+msgid "Stackable and all other blocks"
+msgstr "Blocos Stackable e todos os outros"
+
+#. AI-generated
+#: js/editor_blocks.js:16460
+msgid "Get Premium"
+msgstr "Obter Versão Premium"
+
+#. AI-generated
+#: js/editor_blocks.js:16461
+msgid "Achieve More with Premium"
+msgstr "Alcance Mais com a Versão Premium"
+
+#. AI-generated
+#: js/editor_blocks.js:16462
+msgid ""
+"If you're enjoying Stackable blocks, we have a Premium version that lets you"
+" do so much more. Check it out now."
+msgstr ""
+"Se você está gostando dos blocos Stackable, temos uma versão Premium que "
+"permite fazer muito mais. Confira agora."
+
+#. AI-generated
+#: js/editor_blocks.js:16636
+msgid ""
+"When Stackable blocks are updated, block internal workings may change & "
+"editing existing blocks may result in errors if the changes are not backward"
+" compatible. This area tests multiple outdated blocks on whether they can "
+"migrate properly to newer versions."
+msgstr ""
+"Quando os blocos Stackable são atualizados, o funcionamento interno dos "
+"blocos pode mudar e a edição de blocos existentes pode resultar em erros se "
+"as alterações não forem compatíveis com versões anteriores. Esta área testa "
+"múltiplos blocos desatualizados para verificar se eles podem migrar "
+"corretamente para versões mais recentes."
+
+#. AI-generated
+#: js/editor_blocks.js:16644
+msgid "Load Tests from Server"
+msgstr "Carregar Testes do Servidor"
+
+#. AI-generated
+#: js/editor_blocks.js:16648
+msgid "Run All Tests"
+msgstr "Executar Todos os Testes"
+
+#. AI-generated
+#: js/editor_blocks.js:16663
+msgid "%d / %d Tests"
+msgstr "%d / %d Testes"
+
+#. AI-generated
+#: js/editor_blocks.js:16673
+msgid "Passed"
+msgstr "Passou"
+
+#. AI-generated
+#: js/editor_blocks.js:16673
+msgid "Failed"
+msgstr "Falhou"
+
+#. AI-generated
+#: js/editor_blocks.js:16673
+msgid "Skipped"
+msgstr "Ignorado"
+
+#. AI-generated
+#: js/editor_blocks.js:16673
+msgid "v%s"
+msgstr "v%s"
+
+#. AI-generated
+#: js/editor_blocks.js:16677
+msgid "Copy code"
+msgstr "Copiar código"
+
+#. AI-generated
+#: js/editor_blocks.js:16679
+msgid "Note"
+msgstr "Nota"
+
+#. AI-generated
+#: js/editor_blocks.js:16746
+msgid ""
+"Enter some HTML below to see whether it renders correctly as a block. Check "
+"the browser console for block errors."
+msgstr ""
+"Insira algum HTML abaixo para verificar se ele é renderizado corretamente "
+"como um bloco. Verifique o console do navegador por erros de bloco."
+
+#. AI-generated
+#: js/editor_blocks.js:16752 js/editor_blocks.js:16753
+msgid "Valid"
+msgstr "Válido"
+
+#. AI-generated
+#: js/editor_blocks.js:16755 js/editor_blocks.js:16756
+msgid "Invalid"
+msgstr "Inválido"
+
+#. AI-generated
+#: js/editor_blocks.js:16762 js/editor_blocks.js:16765
+msgid "Stackable Debugger"
+msgstr "Depurador Stackable"
+
+#. AI-generated
+#: js/editor_blocks.js:16766
+msgid ""
+"This area contains a number of testing and debugging tools made specifically"
+" for Stackable."
+msgstr ""
+"Esta área contém uma série de ferramentas de teste e depuração criadas "
+"especificamente para o Stackable."
+
+#. AI-generated
+#: js/editor_blocks.js:16768
+msgid "Block Validity Checker"
+msgstr "Verificador de Validade do Bloco"
+
+#. AI-generated
+#: js/editor_blocks.js:16771
+msgid "Block Migration Tests"
+msgstr "Testes de Migração de Blocos"
+
+#. AI-generated
+#: js/editor_blocks.js:16813
+msgid "Full Height"
+msgstr "Altura Total"
+
+#. AI-generated
+#: js/editor_blocks.js:16814
+msgid "Block height takes up the full height of the screen"
+msgstr "A altura do bloco ocupa toda a altura da tela"
+
+#. AI-generated
+#: js/editor_blocks.js:16818 js/editor_blocks.js:28938
+msgid "Restrict to Content Width"
+msgstr "Restringir à Largura do Conteúdo"
+
+#. AI-generated
+#: js/editor_blocks.js:16819
+msgid ""
+"Restricts content to a narrower space when block width is set to full width"
+msgstr ""
+"Restringe o conteúdo para um espaço mais estreito quando a largura do bloco "
+"é definida como largura total"
+
+#. AI-generated
+#: js/editor_blocks.js:16824
+msgid "Adjusts the radius of block corners to make them more rounded"
+msgstr "Ajusta o raio dos cantos do bloco para torná-los mais arredondados"
+
+#. AI-generated
+#: js/editor_blocks.js:16828
+msgid "Shadow/Outline"
+msgstr "Sombra/Contorno"
+
+#. AI-generated
+#: js/editor_blocks.js:16829
+msgid ""
+"Adjusts the intensity of the shadow/outline of the block and the appearance "
+"of the block border"
+msgstr ""
+"Ajusta a intensidade da sombra/contorno do bloco e a aparência da borda do "
+"bloco"
+
+#. AI-generated
+#: js/editor_blocks.js:16833
+msgid "Align (general / all)"
+msgstr "Alinhamento (geral / todos)"
+
+#. AI-generated
+#: js/editor_blocks.js:16834
+msgid ""
+"Adjusts the placement of all content in the block to align left, center or "
+"right"
+msgstr ""
+"Ajusta a posição de todo o conteúdo do bloco para alinhamento à esquerda, "
+"centro ou direita"
+
+#. AI-generated
+#: js/editor_blocks.js:16838 js/editor_blocks.js:23778
+#: js/editor_blocks.js:27848 js/editor_blocks.js:28323
+#: js/editor_blocks.js:28375 js/editor_blocks.js:29334
+msgid "Columns"
+msgstr "Colunas"
+
+#. AI-generated
+#: js/editor_blocks.js:16839
+msgid "Sets the number of columns"
+msgstr "Define o número de colunas"
+
+#. AI-generated
+#: js/editor_blocks.js:16843
+msgid "Column / Container Background"
+msgstr "Plano de Fundo da Coluna / Contêiner"
+
+#. AI-generated
+#: js/editor_blocks.js:16844
+msgid "Background settings for the container or columns."
+msgstr "Configurações de fundo para o contêiner ou colunas."
+
+#. AI-generated
+#: js/editor_blocks.js:16849
+msgid "Change the shape of the image"
+msgstr "Muda a forma da imagem"
+
+#. AI-generated
+#: js/editor_blocks.js:16853 js/editor_blocks.js:16858
+msgid "Image size"
+msgstr "Tamanho da imagem"
+
+#. AI-generated
+#: js/editor_blocks.js:16854
+msgid ""
+"Sets the image display size to thumbnail, medium, large or full size. A "
+"smaller image size will also load faster."
+msgstr ""
+"Define o tamanho de exibição da imagem como miniatura, média, grande ou "
+"tamanho completo. Um tamanho de imagem menor também carregará mais rápido."
+
+#. AI-generated
+#: js/editor_blocks.js:16859
+msgid "Adjusts the image size / width while preseving the aspect ratio"
+msgstr "Ajusta o tamanho / largura da imagem enquanto mantém a proporção"
+
+#. AI-generated
+#: js/editor_blocks.js:16863 js/editor_blocks.js:17474
+msgid "Image width"
+msgstr "Largura da imagem"
+
+#. AI-generated
+#: js/editor_blocks.js:16864 js/editor_blocks.js:17475
+msgid "Adjusts the image width"
+msgstr "Ajusta a largura da imagem"
+
+#. AI-generated
+#: js/editor_blocks.js:16868 js/editor_blocks.js:17479
+msgid "Image height"
+msgstr "Altura da imagem"
+
+#. AI-generated
+#: js/editor_blocks.js:16869 js/editor_blocks.js:17480
+msgid "Adjusts the image height"
+msgstr "Ajusta a altura da imagem"
+
+#. AI-generated
+#: js/editor_blocks.js:16873
+msgid "Force Square Image"
+msgstr "Forçar Imagem Quadrada"
+
+#. AI-generated
+#: js/editor_blocks.js:16874
+msgid "Crops image into a square"
+msgstr "Recorta a imagem em formato quadrado"
+
+#. AI-generated
+#: js/editor_blocks.js:16878
+msgid "Border radius (of image)"
+msgstr "Raio da borda (da imagem)"
+
+#. AI-generated
+#: js/editor_blocks.js:16879
+msgid "Adjusts the radius of image corners to make them more rounded"
+msgstr "Ajusta o raio das bordas da imagem para torná-las mais arredondadas"
+
+#. AI-generated
+#: js/editor_blocks.js:16883
+msgid "Shadow (of image)"
+msgstr "Sombra (da imagem)"
+
+#. AI-generated
+#: js/editor_blocks.js:16884
+msgid "Adjusts the intensity of the image shadow"
+msgstr "Ajusta a intensidade da sombra da imagem"
+
+#. AI-generated
+#: js/editor_blocks.js:16889
+msgid ""
+"Change the font family, size, weight and spacing of the font of this text"
+msgstr ""
+"Altera a família de fontes, tamanho, peso e espaçamento desta fonte de texto"
+
+#. AI-generated
+#: js/editor_blocks.js:16893
+msgid "Font family"
+msgstr "Família de fontes"
+
+#. AI-generated
+#: js/editor_blocks.js:16894
+msgid "Sets the font set to be used for the element"
+msgstr "Define o conjunto de fontes a ser usado para o elemento"
+
+#. AI-generated
+#: js/editor_blocks.js:16898
+msgid "Font size"
+msgstr "Tamanho da fonte"
+
+#. AI-generated
+#: js/editor_blocks.js:16899
+msgid "Sets the size of text characters"
+msgstr "Define o tamanho dos caracteres de texto"
+
+#. AI-generated
+#: js/editor_blocks.js:16903
+msgid "Font weight"
+msgstr "Peso da fonte"
+
+#. AI-generated
+#: js/editor_blocks.js:16904
+msgid "Sets the thinness or thickness of text characters"
+msgstr "Define a finura ou espessura dos caracteres de texto"
+
+#. AI-generated
+#: js/editor_blocks.js:16909
+msgid "Sets the usage of upper or lower case"
+msgstr "Define o uso de letras maiúsculas ou minúsculas"
+
+#. AI-generated
+#: js/editor_blocks.js:16913
+msgid "Line height"
+msgstr "Espaçamento entre linhas"
+
+#. AI-generated
+#: js/editor_blocks.js:16914
+msgid "Sets the vertical distance between lines of text"
+msgstr "Define a distância vertical entre as linhas de texto"
+
+#. AI-generated
+#: js/editor_blocks.js:16918
+msgid "Letter spacing"
+msgstr "Espaçamento entre letras"
+
+#. AI-generated
+#: js/editor_blocks.js:16919
+msgid "Sets the distance or space between letters"
+msgstr "Define a distância ou espaço entre as letras"
+
+#. AI-generated
+#: js/editor_blocks.js:16923
+msgid "Image alignment"
+msgstr "Alinhamento da imagem"
+
+#. AI-generated
+#: js/editor_blocks.js:16924 js/editor_blocks.js:17340
+msgid "Adjusts the placement of the image to align left, center or right"
+msgstr "Ajusta a posição da imagem para alinhar à esquerda, centro ou direita"
+
+#. AI-generated
+#: js/editor_blocks.js:16928
+msgid "Number alignment"
+msgstr "Alinhamento do número"
+
+#. AI-generated
+#: js/editor_blocks.js:16929
+msgid "Adjusts the placement of the number to align left, center or right"
+msgstr "Ajusta a posição do número para alinhar à esquerda, centro ou direita"
+
+#. AI-generated
+#: js/editor_blocks.js:16933
+msgid "Icon alignment"
+msgstr "Alinhamento do ícone"
+
+#. AI-generated
+#: js/editor_blocks.js:16934
+msgid "Adjusts the placement of the icon to align left, center or right"
+msgstr "Ajusta a posição do ícone para alinhar à esquerda, centro ou direita"
+
+#. AI-generated
+#: js/editor_blocks.js:16938
+msgid "Title / subtitle alignment"
+msgstr "Alinhamento do título / subtítulo"
+
+#. AI-generated
+#: js/editor_blocks.js:16939
+msgid ""
+"Adjusts the placement of the title or subtitle to align left, center or "
+"right"
+msgstr ""
+"Ajusta a posição do título ou subtítulo para alinhar à esquerda, centro ou "
+"direita"
+
+#. AI-generated
+#: js/editor_blocks.js:16943
+msgid "Name / position alignment"
+msgstr "Alinhamento do nome / posição"
+
+#. AI-generated
+#: js/editor_blocks.js:16944
+msgid ""
+"Adjusts the placement of the name or position to align left, center or right"
+msgstr ""
+"Ajusta a posição do nome ou posição para alinhar à esquerda, centro ou "
+"direita"
+
+#. AI-generated
+#: js/editor_blocks.js:16948
+msgid "Description / text alignment"
+msgstr "Alinhamento da descrição / texto"
+
+#. AI-generated
+#: js/editor_blocks.js:16949
+msgid "Adjusts the placement of the text to align left, center or right"
+msgstr "Ajusta a posição do texto para alinhar à esquerda, centro ou direita"
+
+#. AI-generated
+#: js/editor_blocks.js:16953
+msgid "Button / link alignment"
+msgstr "Alinhamento do botão / link"
+
+#. AI-generated
+#: js/editor_blocks.js:16954
+msgid ""
+"Adjusts the placement of the button or link to align left, center or right"
+msgstr ""
+"Ajusta a posição do botão ou link para alinhar à esquerda, centro ou direita"
+
+#. AI-generated
+#: js/editor_blocks.js:16958
+msgid "Button padding"
+msgstr "Preenchimento do botão"
+
+#. AI-generated
+#: js/editor_blocks.js:16959
+msgid "Adjusts the space between the button text and button borders"
+msgstr "Ajusta o espaço entre o texto do botão e as bordas do botão"
+
+#. AI-generated
+#: js/editor_blocks.js:16963
+msgid "Button vertical padding"
+msgstr "Preenchimento vertical do botão"
+
+#. AI-generated
+#: js/editor_blocks.js:16964
+msgid ""
+"Adjusts the space between the button text and button's top and bottom "
+"borders"
+msgstr ""
+"Ajusta o espaço entre o texto do botão e as bordas superior e inferior do "
+"botão"
+
+#. AI-generated
+#: js/editor_blocks.js:16968
+msgid "Button horizontal padding"
+msgstr "Preenchimento horizontal do botão"
+
+#. AI-generated
+#: js/editor_blocks.js:16969
+msgid "Adjusts the space between the button text and button's side borders"
+msgstr "Ajusta o espaço entre o texto do botão e as bordas laterais do botão"
+
+#. AI-generated
+#: js/editor_blocks.js:16973
+msgid "Button size"
+msgstr "Tamanho do botão"
+
+#. AI-generated
+#: js/editor_blocks.js:16974
+msgid ""
+"Sets the size of the button. Choose from tiny, small, normal, medium or "
+"large."
+msgstr ""
+"Define o tamanho do botão. Escolha entre pequeno, pequeno, normal, médio ou "
+"grande."
+
+#. AI-generated
+#: js/editor_blocks.js:16978 js/editor_blocks.js:17073
+msgid "Hover effect"
+msgstr "Efeito ao passar o mouse"
+
+#. AI-generated
+#: js/editor_blocks.js:16979 js/editor_blocks.js:17074
+msgid "Triggers animation or effects when you mouse over"
+msgstr "Dispara animações ou efeitos ao passar o mouse sobre o elemento"
+
+#. AI-generated
+#: js/editor_blocks.js:16983
+msgid "Hover opacity"
+msgstr "Opacidade ao passar o mouse"
+
+#. AI-generated
+#: js/editor_blocks.js:16984
+msgid "Adjusts the transparency of the button when you mouse over"
+msgstr "Ajusta a transparência do botão ao passar o mouse"
+
+#. AI-generated
+#: js/editor_blocks.js:16988
+msgid "Hover colors"
+msgstr "Cores ao passar o mouse"
+
+#. AI-generated
+#: js/editor_blocks.js:16989
+msgid "Triggers a change in color when you mouse over"
+msgstr "Muda a cor ao passar o mouse"
+
+#. AI-generated
+#: js/editor_blocks.js:16993
+msgid "Button shadow"
+msgstr "Sombra do botão"
+
+#. AI-generated
+#: js/editor_blocks.js:16994
+msgid "Adjusts the intensity of the button shadow"
+msgstr "Ajusta a intensidade da sombra do botão"
+
+#. AI-generated
+#: js/editor_blocks.js:16998
+msgid "Button border radius"
+msgstr "Raio de borda do botão"
+
+#. AI-generated
+#: js/editor_blocks.js:16999
+msgid "Adjusts the radius of button corners to make them more rounded"
+msgstr "Ajusta o raio das bordas do botão para torná-las mais arredondadas"
+
+#. AI-generated
+#: js/editor_blocks.js:17003
+msgid "Button color type"
+msgstr "Tipo de cor do botão"
+
+#. AI-generated
+#: js/editor_blocks.js:17004
+msgid "Sets the button color type to single or gradient"
+msgstr "Define o tipo de cor do botão como única ou gradiente"
+
+#. AI-generated
+#: js/editor_blocks.js:17008
+msgid "Change to normal button on hover"
+msgstr "Mudar para botão normal ao passar o mouse"
+
+#. AI-generated
+#: js/editor_blocks.js:17009
+msgid "Triggers change from ghost to normal button when you mouse over"
+msgstr "Ativa a mudança do botão fantasma para normal ao passar o mouse"
+
+#. AI-generated
+#: js/editor_blocks.js:17013
+msgid "Collapse buttons on"
+msgstr "Colapsar botões em"
+
+#. AI-generated
+#: js/editor_blocks.js:17014
+msgid "Sets when buttons will be triggered to arrange vertically"
+msgstr ""
+"Define quando os botões serão acionados para se arranjar verticalmente"
+
+#. AI-generated
+#: js/editor_blocks.js:17019
+msgid "Adjusts the space between block elements"
+msgstr "Ajusta o espaço entre elementos de bloco"
+
+#. AI-generated
+#: js/editor_blocks.js:17023
+msgid "Block title spacing"
+msgstr "Espaçamento do título do bloco"
+
+#. AI-generated
+#: js/editor_blocks.js:17024
+msgid "Adjusts the space below the block title"
+msgstr "Ajusta o espaço abaixo do título do bloco"
+
+#. AI-generated
+#: js/editor_blocks.js:17028
+msgid "Block description spacing"
+msgstr "Espaçamento da descrição do bloco"
+
+#. AI-generated
+#: js/editor_blocks.js:17029
+msgid "Adjusts the space below the block description"
+msgstr "Ajusta o espaço abaixo da descrição do bloco"
+
+#. AI-generated
+#: js/editor_blocks.js:17033
+msgid "Image spacing"
+msgstr "Espaçamento da imagem"
+
+#. AI-generated
+#: js/editor_blocks.js:17034 js/editor_blocks.js:17370
+msgid "Adjusts the space below the image"
+msgstr "Ajusta o espaço abaixo da imagem"
+
+#. AI-generated
+#: js/editor_blocks.js:17038
+msgid "Number spacing"
+msgstr "Espaçamento do número"
+
+#. AI-generated
+#: js/editor_blocks.js:17039
+msgid "Adjusts the space below the number"
+msgstr "Ajusta o espaço abaixo do número"
+
+#. AI-generated
+#: js/editor_blocks.js:17043
+msgid "Icon spacing"
+msgstr "Espaçamento do ícone"
+
+#. AI-generated
+#: js/editor_blocks.js:17044
+msgid "Adjusts the space below the icon"
+msgstr "Ajusta o espaço abaixo do ícone"
+
+#. AI-generated
+#: js/editor_blocks.js:17048
+msgid "Title spacing"
+msgstr "Espaçamento do título"
+
+#. AI-generated
+#: js/editor_blocks.js:17049 js/editor_blocks.js:17275
+#: js/editor_blocks.js:17375 js/editor_blocks.js:17425
+msgid "Adjusts the space below the title"
+msgstr "Ajusta o espaço abaixo do título"
+
+#. AI-generated
+#: js/editor_blocks.js:17053
+msgid "Name / position spacing"
+msgstr "Espaçamento nome / posição"
+
+#. AI-generated
+#: js/editor_blocks.js:17054
+msgid "Adjusts the space below the name / position"
+msgstr "Ajusta o espaço abaixo do nome / posição"
+
+#. AI-generated
+#: js/editor_blocks.js:17058 js/editor_blocks.js:17394
+#: js/editor_blocks.js:17434
+msgid "Description Spacing"
+msgstr "Espaçamento da descrição"
+
+#. AI-generated
+#: js/editor_blocks.js:17059 js/editor_blocks.js:17395
+#: js/editor_blocks.js:17435
+msgid "Adjusts the space below the description"
+msgstr "Ajusta o espaço abaixo da descrição"
+
+#. AI-generated
+#: js/editor_blocks.js:17063
+msgid "Button spacing"
+msgstr "Espaçamento do botão"
+
+#. AI-generated
+#: js/editor_blocks.js:17064
+msgid "Adjusts the space beloe the button"
+msgstr "Ajusta o espaço abaixo do botão"
+
+#. AI-generated
+#: js/editor_blocks.js:17068
+msgid "Button spacing gap"
+msgstr "Espaço entre os botões"
+
+#. AI-generated
+#: js/editor_blocks.js:17069
+msgid "Adjusts the gap between the buttons"
+msgstr "Ajusta o espaçamento entre os botões"
+
+#. AI-generated
+#: js/editor_blocks.js:17078
+msgid "Background Toggle On/Off"
+msgstr "Alternar fundo On/Off"
+
+#. AI-generated
+#: js/editor_blocks.js:17079
+msgid ""
+"Turns the block background on/off. Turn on to enable different background "
+"settings."
+msgstr ""
+"Ativa ou desativa o fundo do bloco. Ative para habilitar diferentes "
+"configurações de fundo."
+
+#. AI-generated
+#: js/editor_blocks.js:17085
+msgid "Adjusts the transparency of the background color"
+msgstr "Ajusta a transparência da cor de fundo"
+
+#. AI-generated
+#: js/editor_blocks.js:17090
+msgid "Adjusts the intensity of the background media tint"
+msgstr "Ajusta a intensidade da tonalidade da mídia de fundo"
+
+#. AI-generated
+#: js/editor_blocks.js:17094
+msgid "Color type"
+msgstr "Tipo de cor"
+
+#. AI-generated
+#: js/editor_blocks.js:17095
+msgid "Sets the color to either a single color or a gradient"
+msgstr "Define a cor para uma única cor ou um gradiente"
+
+#. AI-generated
+#: js/editor_blocks.js:17100
+msgid "Keeps the background image fixed in place while scrolling"
+msgstr "Mantém a imagem de fundo fixa ao rolar"
+
+#. AI-generated
+#: js/editor_blocks.js:17104
+msgid "Gradient direction"
+msgstr "Direção do gradiente"
+
+#. AI-generated
+#: js/editor_blocks.js:17105
+msgid "Sets the direction (in degrees) of the colors"
+msgstr "Define a direção (em graus) das cores"
+
+#. AI-generated
+#: js/editor_blocks.js:17109
+msgid "Gradient Color location"
+msgstr "Localização da cor do gradiente"
+
+#. AI-generated
+#: js/editor_blocks.js:17110
+msgid "Sets the placement of each color in relation to the other color"
+msgstr "Define a posição de cada cor em relação à outra cor"
+
+#. AI-generated
+#: js/editor_blocks.js:17115
+msgid "Chooses which part of the background image will be the focal point"
+msgstr "Escolhe qual parte da imagem de fundo será o ponto focal"
+
+#. AI-generated
+#: js/editor_blocks.js:17120
+msgid "Covers the background with tiled images"
+msgstr "Cobre o fundo com imagens em azulejo"
+
+#. AI-generated
+#: js/editor_blocks.js:17125
+msgid "Sets the display image size"
+msgstr "Define o tamanho da imagem exibida"
+
+#. AI-generated
+#: js/editor_blocks.js:17130
+msgid ""
+"Sets how this background gradient/image blends into the other background"
+msgstr ""
+"Define como este gradiente/imagem de fundo se mistura com o outro fundo"
+
+#. AI-generated
+#: js/editor_blocks.js:17134
+msgid "Separator Top On and Off"
+msgstr "Separador Top Ligado e Desligado"
+
+#. AI-generated
+#: js/editor_blocks.js:17135
+msgid ""
+"Turns the top separator on/off. Turn on to enable different separator "
+"settings."
+msgstr ""
+"Ativa/desativa o separador superior. Ative para habilitar configurações de "
+"separador diferentes."
+
+#. AI-generated
+#: js/editor_blocks.js:17139
+msgid "Separator Bottom On and Off"
+msgstr "Ativar/Desativar Separador Inferior"
+
+#. AI-generated
+#: js/editor_blocks.js:17140
+msgid ""
+"Turns the bottom separator on/off. Turn on to enable different separator "
+"settings."
+msgstr ""
+"Ativa/desativa o separador inferior. Ative para habilitar configurações de "
+"separador diferentes."
+
+#. AI-generated
+#: js/editor_blocks.js:17144
+msgid "Separator height"
+msgstr "Altura do separador"
+
+#. AI-generated
+#: js/editor_blocks.js:17145
+msgid "Adjusts the height of the separator to stretch or compress vertically"
+msgstr "Ajusta a altura do separador para esticar ou comprimir verticalmente"
+
+#. AI-generated
+#: js/editor_blocks.js:17149
+msgid "Separator width"
+msgstr "Largura do separador"
+
+#. AI-generated
+#: js/editor_blocks.js:17150
+msgid "Adusts the width of the separator to stretch or compress horizantally"
+msgstr ""
+"Ajusta a largura do separador para esticar ou comprimir horizontalmente"
+
+#. AI-generated
+#: js/editor_blocks.js:17155
+msgid ""
+"Adjusts the intensity of the separator shadow and makes the separator more "
+"prominent"
+msgstr ""
+"Ajusta a intensidade da sombra do separador e torna o separador mais "
+"proeminente"
+
+#. AI-generated
+#: js/editor_blocks.js:17159 js/editor_blocks.js:18835
+#: js/editor_blocks.js:18907
+msgid "Bring to Front"
+msgstr "Levar para Frente"
+
+#. AI-generated
+#: js/editor_blocks.js:17160
+msgid "Brings the separator layer in front of other block elements"
+msgstr "Leva a camada do separador à frente de outros elementos de bloco"
+
+#. AI-generated
+#: js/editor_blocks.js:17164
+msgid "Layer 2"
+msgstr "Camada 2"
+
+#. AI-generated
+#: js/editor_blocks.js:17165
+msgid ""
+"Turns a second separator layer on/off. Turn on to enable the separate layer "
+"settings."
+msgstr ""
+"Ativa ou desativa a segunda camada de separador. Ative para habilitar as "
+"configurações da camada separada."
+
+#. AI-generated
+#: js/editor_blocks.js:17169
+msgid "Layer 3"
+msgstr "Camada 3"
+
+#. AI-generated
+#: js/editor_blocks.js:17170
+msgid ""
+"Turns a third separator layer on/off. Turn on to enable the separate layer "
+"settings."
+msgstr ""
+"Ativa ou desativa a terceira camada de separador. Ative para habilitar as "
+"configurações da camada separada."
+
+#. AI-generated
+#: js/editor_blocks.js:17174
+msgid "Layer Opacity"
+msgstr "Opacidade da Camada"
+
+#. AI-generated
+#: js/editor_blocks.js:17175
+msgid "Adjusts the transparency of the separator layer"
+msgstr "Ajusta a transparência da camada de separador"
+
+#. AI-generated
+#: js/editor_blocks.js:17179
+msgid "Layer blend mode"
+msgstr "Modo de mesclagem da camada"
+
+#. AI-generated
+#: js/editor_blocks.js:17180
+msgid "Sets how the sepator layer is blended into the background"
+msgstr "Define como a camada de separador é mesclada com o fundo"
+
+#. AI-generated
+#: js/editor_blocks.js:17185
+msgid "Adjusts the transparency of the entire block"
+msgstr "Ajusta a transparência do bloco inteiro"
+
+#. AI-generated
+#: js/editor_blocks.js:17189 js/editor_blocks.js:17829
+msgid "Z-Index"
+msgstr "Índice Z"
+
+#. AI-generated
+#: js/editor_blocks.js:17190
+msgid ""
+"Sets the stack order of different blocks to make one appear in front of "
+"another. A block with a higher z-index will show up on top of another block "
+"with a lower z-index."
+msgstr ""
+"Define a ordem de empilhamento de diferentes blocos para que um apareça à "
+"frente do outro. Um bloco com um índice Z maior será exibido acima de outro "
+"bloco com um índice Z menor."
+
+#. AI-generated
+#: js/editor_blocks.js:17194 js/editor_blocks.js:17934
+msgid "Block Spacing"
+msgstr "Espaçamento do Bloco"
+
+#. AI-generated
+#: js/editor_blocks.js:17195
+msgid "Set margins, paddings and alignment of the block and its content"
+msgstr ""
+"Defina os margens, preenchimentos e alinhamentos do bloco e do seu conteúdo"
+
+#. AI-generated
+#: js/editor_blocks.js:17199 js/editor_blocks.js:18085
+#: js/editor_blocks.js:18115 js/editor_blocks.js:18143
+msgid "Block Margins"
+msgstr "Margem do Bloco"
+
+#. AI-generated
+#: js/editor_blocks.js:17200
+msgid ""
+"Sets the block margin, i.e. the space outside the block between the block "
+"border and the next block"
+msgstr ""
+"Define a margem do bloco, ou seja, o espaço fora do bloco entre a borda do "
+"bloco e o próximo bloco"
+
+#. AI-generated
+#: js/editor_blocks.js:17204
+msgid "Block Padding"
+msgstr "Preenchimento do Bloco"
+
+#. AI-generated
+#: js/editor_blocks.js:17205
+msgid ""
+"Sets the block padding, i.e. the space inside the block between the column "
+"container and the block border"
+msgstr ""
+"Define o preenchimento do bloco, ou seja, o espaço dentro do bloco entre o "
+"contêiner da coluna e a borda do bloco"
+
+#. AI-generated
+#: js/editor_blocks.js:17209
+msgid "Min Block Height"
+msgstr "Altura Mínima do Bloco"
+
+#. AI-generated
+#: js/editor_blocks.js:17210
+msgid "Adjusts the minimum allowable height of the block"
+msgstr "Ajusta a altura mínima permitida do bloco"
+
+#. AI-generated
+#: js/editor_blocks.js:17214 js/editor_blocks.js:17254
+#: js/editor_blocks.js:17987 js/editor_blocks.js:17995
+#: js/editor_blocks.js:18003 js/editor_blocks.js:28917
+#: js/editor_blocks.js:28924 js/editor_blocks.js:28931
+#: js/editor_blocks.js:29652
+msgid "Content Vertical Align"
+msgstr "Alinhamento Vertical do Conteúdo"
+
+#. AI-generated
+#: js/editor_blocks.js:17215
+msgid ""
+"Sets the placement of the column container to top, center or bottom. "
+"Available when the min. block height is set to higher than default."
+msgstr ""
+"Define a posição do contêiner da coluna para topo, centro "
+"ou底下的文本被截断了，我将继续翻译并确保所有内容都包含在内，并且格式正确无误。以下是完整的翻译结果，以JSON对象的形式返回，确保符合要求的格式和规则："
+
+#. AI-generated
+#: js/editor_blocks.js:17219
+msgid "Max Content Width"
+msgstr "Largura Máxima do Conteúdo"
+
+#. AI-generated
+#: js/editor_blocks.js:17220
+msgid ""
+"Adjusts the maximum allowable width of the block. The settings will depend "
+"on the block width you set on the toolbar."
+msgstr ""
+"Ajusta a largura máxima permitida do bloco. As configurações dependerão da "
+"largura do bloco que você definir na barra de ferramentas."
+
+#. AI-generated
+#: js/editor_blocks.js:17224 js/editor_blocks.js:18061
+#: js/editor_blocks.js:18069 js/editor_blocks.js:18077
+#: js/editor_blocks.js:28955 js/editor_blocks.js:28962
+#: js/editor_blocks.js:28969 js/editor_blocks.js:29703
+#: js/editor_blocks.js:29710 js/editor_blocks.js:29717
+msgid "Content Horizontal Align"
+msgstr "Alinhamento Horizontal do Conteúdo"
+
+#. AI-generated
+#: js/editor_blocks.js:17225
+msgid ""
+"Sets the placement of the column container to left, center or right. Not "
+"available when block width is set to full width."
+msgstr ""
+"Define o posicionamento do contêiner da coluna para esquerda, centro ou "
+"direita. Não disponível quando a largura do bloco é definida como largura "
+"total."
+
+#. AI-generated
+#: js/editor_blocks.js:17229 js/editor_blocks.js:18410
+msgid "Column Spacing & More"
+msgstr "Espaçamento de Coluna e Mais"
+
+#. AI-generated
+#: js/editor_blocks.js:17230
+msgid ""
+"Sets column paddings, the space inside the block between the block elements "
+"and the column container border"
+msgstr ""
+"Define os preenchimentos das colunas, o espaço dentro do bloco entre os "
+"elementos do bloco e a borda do contêiner da coluna"
+
+#. AI-generated
+#: js/editor_blocks.js:17235
+msgid ""
+"Sets the column padding, the space inside the block between the block "
+"elements and the column container border"
+msgstr ""
+"Define o preenchimento da coluna, o espaço dentro do bloco entre os "
+"elementos do bloco e a borda do contêiner da coluna"
+
+#. AI-generated
+#: js/editor_blocks.js:17239
+msgid "Column Gap"
+msgstr "Espaçamento entre Colunas"
+
+#. AI-generated
+#: js/editor_blocks.js:17240
+msgid "Sets the distance between two or more columns"
+msgstr "Define a distância entre duas ou mais colunas"
+
+#. AI-generated
+#: js/editor_blocks.js:17244 js/editor_blocks.js:28479
+msgid "Column Vertical Align"
+msgstr "Alinhamento Vertical da Coluna"
+
+#. AI-generated
+#: js/editor_blocks.js:17245
+msgid ""
+"Sets the placement of the column container to top, center, bottom or "
+"stretch. Available when column heights are different."
+msgstr ""
+"Define a posição do contêiner da coluna para topo, centro,底端或拉伸。当列高度不同时可用。"
+
+#. AI-generated
+#: js/editor_blocks.js:17249
+msgid "Min Column Height"
+msgstr "Altura Mínima da Coluna"
+
+#. AI-generated
+#: js/editor_blocks.js:17250
+msgid "Adjusts the minimum allowable height of the column container"
+msgstr "Ajusta a altura mínima permitida do contêiner da coluna"
+
+#. AI-generated
+#: js/editor_blocks.js:17255
+msgid ""
+"Sets the placement of the block elements to top, center, bottom or stretch. "
+"Available when column heights are different or when min. column height is "
+"set to higher than default."
+msgstr ""
+"Define a posição dos elementos de bloco para topo, "
+"centro,底端或拉伸。当列高度不同或最小列高度设置为高于默认值时可用。"
+
+#. AI-generated
+#: js/editor_blocks.js:17259 js/editor_blocks.js:21933
+msgid "Close adjacent on open"
+msgstr "Fechar adjacentes ao abrir"
+
+#. AI-generated
+#: js/editor_blocks.js:17260
+msgid "Automatically closes adjacent accordion panels when clicked"
+msgstr "Fecha automaticamente painéis adjacentes quando clicado"
+
+#. AI-generated
+#: js/editor_blocks.js:17264
+msgid "Closed state Background Color"
+msgstr "Cor de Fundo do Estado Fechado"
+
+#. AI-generated
+#: js/editor_blocks.js:17265
+msgid "Sets color of the panel when closed"
+msgstr "Define a cor do painel quando fechado"
+
+#. AI-generated
+#: js/editor_blocks.js:17269
+msgid "Accordion Padding"
+msgstr "Preenchimento do Acionador"
+
+#. AI-generated
+#: js/editor_blocks.js:17270
+msgid ""
+"Sets the accordion padding, i.e. the space inside the block between the "
+"panel elements and the panel border"
+msgstr ""
+"Define o preenchimento do acordeão, ou seja, o espaço dentro do bloco entre "
+"os elementos do painel e a borda do painel"
+
+#. AI-generated
+#: js/editor_blocks.js:17274
+msgid "Accordion Title Spacing"
+msgstr "Espaçamento do Título do Acordeão"
+
+#. AI-generated
+#: js/editor_blocks.js:17279 js/editor_blocks.js:22094
+#: js/editor_blocks.js:22739
+msgid "Border"
+msgstr "Borda"
+
+#. AI-generated
+#: js/editor_blocks.js:17280
+msgid ""
+"Adjusts the thickness and color of the border of a closed panel for the "
+"Lined to Colored layout"
+msgstr ""
+"Ajusta a espessura e a cor da borda de um painel fechado para o layout Linha"
+" para Colorido"
+
+#. AI-generated
+#: js/editor_blocks.js:17284
+msgid "Border Size"
+msgstr "Tamanho da Borda"
+
+#. AI-generated
+#: js/editor_blocks.js:17285
+msgid ""
+"Adjusts the thickness of the border of a closed panel for the Lined to "
+"Colored layout"
+msgstr ""
+"Ajusta a espessura da borda de um painel fechado para o layout Linha para "
+"Colorido"
+
+#. AI-generated
+#: js/editor_blocks.js:17289
+msgid "Image Column Width"
+msgstr "Largura da Coluna da Imagem"
+
+#. AI-generated
+#: js/editor_blocks.js:17290
+msgid "Adjusts the width of the image"
+msgstr "Ajusta a largura da imagem"
+
+#. AI-generated
+#: js/editor_blocks.js:17294
+msgid "Container Width"
+msgstr "Largura do Contêiner"
+
+#. AI-generated
+#: js/editor_blocks.js:17295
+msgid "Adjusts the width of the text and button container"
+msgstr "Ajusta a largura do contêiner de texto e botão"
+
+#. AI-generated
+#: js/editor_blocks.js:17299
+msgid "Container Offset"
+msgstr "Deslocamento do Contêiner"
+
+#. AI-generated
+#: js/editor_blocks.js:17300
+msgid ""
+"Adjusts the relative arrangement of the image and the text and button "
+"contianer"
+msgstr ""
+"Ajusta a disposição relativa da imagem e do contêiner de texto e botão"
+
+#. AI-generated
+#: js/editor_blocks.js:17304
+msgid "Display as a grid"
+msgstr "Exibir como grade"
+
+#. AI-generated
+#: js/editor_blocks.js:17305
+msgid "Displays the list in an evenly-spaced grid arrangement"
+msgstr "Exibe a lista em uma arranjo de grade uniformemente espaçada"
+
+#. AI-generated
+#: js/editor_blocks.js:17309 js/editor_blocks.js:29351
+msgid "List Gap"
+msgstr "Espaçamento da Lista"
+
+#. AI-generated
+#: js/editor_blocks.js:17310
+msgid "Adjusts the space between different list lines"
+msgstr "Ajusta o espaço entre diferentes linhas da lista"
+
+#. AI-generated
+#: js/editor_blocks.js:17314 js/editor_blocks.js:18797
+#: js/editor_blocks.js:18869 js/editor_blocks.js:21493
+#: js/editor_blocks.js:26279 js/editor_blocks.js:26325
+#: js/editor_blocks.js:27928 js/editor_blocks.js:28415
+#: js/editor_blocks.js:28908 js/editor_blocks.js:30234
+#: js/editor_blocks.js:30250 js/editor_blocks.js:30265
+msgid "Height"
+msgstr "Altura"
+
+#. AI-generated
+#: js/editor_blocks.js:17315
+msgid "Adjusts the height of the image box"
+msgstr "Ajusta a altura da caixa da imagem"
+
+#. AI-generated
+#: js/editor_blocks.js:17319 js/editor_blocks.js:22873
+msgid "Dismissible"
+msgstr "Descartável"
+
+#. AI-generated
+#: js/editor_blocks.js:17320
+msgid "Provides option to close the notification"
+msgstr "Fornece a opção de fechar a notificação"
+
+#. AI-generated
+#: js/editor_blocks.js:17324 js/editor_blocks.js:23804
+msgid "Content Order"
+msgstr "Ordem do Conteúdo"
+
+#. AI-generated
+#: js/editor_blocks.js:17325
+msgid ""
+"Sets the order of the items displayed (category, title, meta, excerpt) for "
+"each post"
+msgstr ""
+"Define a ordem dos itens exibidos (categoria, título, meta, resumo) para "
+"cada post"
+
+#. AI-generated
+#: js/editor_blocks.js:17329
+msgid "Meta Separator"
+msgstr "Separador de Meta"
+
+#. AI-generated
+#: js/editor_blocks.js:17330
+msgid "Sets the separators between meta items (dot, space, comma, dash, pipe)"
+msgstr ""
+"Define os separadores entre os itens de meta (ponto, espaço, vírgula, hífen,"
+" pipe)"
+
+#. AI-generated
+#: js/editor_blocks.js:17334
+msgid "Vertical Margin"
+msgstr "Margem Vertical"
+
+#. AI-generated
+#: js/editor_blocks.js:17335
+msgid ""
+"Adjusts the space between the divider and the vertically adjacent blocks"
+msgstr "Ajusta o espaço entre o divisor e os blocos verticalmente adjacentes"
+
+#. AI-generated
+#: js/editor_blocks.js:17339
+msgid "Image Align"
+msgstr "Alinhamento da Imagem"
+
+#. AI-generated
+#: js/editor_blocks.js:17344 js/editor_blocks.js:17449
+msgid "Title Align"
+msgstr "Alinhamento do Título"
+
+#. AI-generated
+#: js/editor_blocks.js:17345 js/editor_blocks.js:17450
+msgid "Adjusts the placement of the title to align left, center or right"
+msgstr "Ajusta a posição do título para alinhar à esquerda, centro ou direita"
+
+#. AI-generated
+#: js/editor_blocks.js:17349
+msgid "Price Align"
+msgstr "Alinhamento do Preço"
+
+#. AI-generated
+#: js/editor_blocks.js:17350
+msgid "Adjusts the placement of the price to align left, center or right"
+msgstr ""
+"Ajusta a posição do preço para alinhamento à esquerda, centro ou direita"
+
+#. AI-generated
+#: js/editor_blocks.js:17354
+msgid "Sub Price Align"
+msgstr "Alinhamento do Subpreço"
+
+#. AI-generated
+#: js/editor_blocks.js:17355 js/editor_blocks.js:17445
+msgid "Adjusts the placement of the subtitle to align left, center or right"
+msgstr ""
+"Ajusta a posição do subtítulo para alinhamento à esquerda, centro ou direita"
+
+#. AI-generated
+#: js/editor_blocks.js:17359
+msgid "Button Align"
+msgstr "Alinhamento do Botão"
+
+#. AI-generated
+#: js/editor_blocks.js:17360
+msgid "Adjusts the placement of the button to align left, center or right"
+msgstr ""
+"Ajusta a posição do botão para alinhamento à esquerda, centro ou direita"
+
+#. AI-generated
+#: js/editor_blocks.js:17364 js/editor_blocks.js:17454
+msgid "Description Align"
+msgstr "Alinhamento da Descrição"
+
+#. AI-generated
+#: js/editor_blocks.js:17365 js/editor_blocks.js:17455
+msgid ""
+"Adjusts the placement of the description to align left, center or right"
+msgstr ""
+"Ajusta a posição da descrição para alinhamento à esquerda, centro ou direita"
+
+#. AI-generated
+#: js/editor_blocks.js:17369
+msgid "Image Spacing"
+msgstr "Espaçamento da Imagem"
+
+#. AI-generated
+#: js/editor_blocks.js:17374 js/editor_blocks.js:17424
+msgid "Title Spacing"
+msgstr "Espaçamento do Título"
+
+#. AI-generated
+#: js/editor_blocks.js:17379
+msgid "Price Spacing"
+msgstr "Espaçamento do Preço"
+
+#. AI-generated
+#: js/editor_blocks.js:17380
+msgid "Adjusts the space below the price"
+msgstr "Ajusta o espaço abaixo do preço"
+
+#. AI-generated
+#: js/editor_blocks.js:17384
+msgid "Sub Price Spacing"
+msgstr "Espaçamento do Preço"
+
+#. AI-generated
+#: js/editor_blocks.js:17385 js/editor_blocks.js:17420
+msgid "Adjusts the space below the subtitle"
+msgstr "Ajusta o espaço abaixo do subtítulo"
+
+#. AI-generated
+#: js/editor_blocks.js:17389
+msgid "Button Spacing"
+msgstr "Espaçamento do Botão"
+
+#. AI-generated
+#: js/editor_blocks.js:17390
+msgid "Adjusts the space below the button"
+msgstr "Ajusta o espaço abaixo do botão"
+
+#. AI-generated
+#: js/editor_blocks.js:17399
+msgid "Overlay Color"
+msgstr "Cor de Superposição"
+
+#. AI-generated
+#: js/editor_blocks.js:17400
+msgid "Sets the overlay color of all image boxes"
+msgstr "Define a cor de superposição de todas as caixas de imagem"
+
+#. AI-generated
+#: js/editor_blocks.js:17404
+msgid "Overlay Hover Color"
+msgstr "Cor de Superposição ao Passar o Mouse"
+
+#. AI-generated
+#: js/editor_blocks.js:17405
+msgid "Triggers change in overlay color when you mouse over"
+msgstr "Ativa a mudança de cor de superposição ao passar o mouse"
+
+#. AI-generated
+#: js/editor_blocks.js:17409
+msgid "Image Hover Effect"
+msgstr "Efeito ao Passar o Mouse na Imagem"
+
+#. AI-generated
+#: js/editor_blocks.js:17410
+msgid "Sets an effect that animates the image"
+msgstr "Define um efeito que anima a imagem"
+
+#. AI-generated
+#: js/editor_blocks.js:17414
+msgid "Box Hover Effect"
+msgstr "Efeito de Passeio do Box"
+
+#. AI-generated
+#: js/editor_blocks.js:17415
+msgid "Sets an effect that animates the container of the image"
+msgstr "Define um efeito que anima o contêiner da imagem"
+
+#. AI-generated
+#: js/editor_blocks.js:17419
+msgid "Subtitle Spacing"
+msgstr "Espaçamento do Subtítulo"
+
+#. AI-generated
+#: js/editor_blocks.js:17429
+msgid "Line Spacing"
+msgstr "Espaçamento da Linha"
+
+#. AI-generated
+#: js/editor_blocks.js:17430
+msgid "Adjusts the space below the line"
+msgstr "Ajusta o espaço abaixo da linha"
+
+#. AI-generated
+#: js/editor_blocks.js:17439
+msgid "Arrow Spacing"
+msgstr "Espaçamento da Seta"
+
+#. AI-generated
+#: js/editor_blocks.js:17440
+msgid "Adjusts the space below the arrow"
+msgstr "Ajusta o espaço abaixo da seta"
+
+#. AI-generated
+#: js/editor_blocks.js:17444
+msgid "Subtitle Align"
+msgstr "Alinhamento do Subtítulo"
+
+#. AI-generated
+#: js/editor_blocks.js:17459
+msgid "Arrow Align"
+msgstr "Alinhamento da Seta"
+
+#. AI-generated
+#: js/editor_blocks.js:17460
+msgid "Adjusts the placement of the arrow to align left, center or right"
+msgstr "Ajusta a posição da seta para alinhar à esquerda, centro ou direita"
+
+#. AI-generated
+#: js/editor_blocks.js:17464
+msgid "Video popup width"
+msgstr "Largura da janela pop-up de vídeo"
+
+#. AI-generated
+#: js/editor_blocks.js:17465
+msgid "Adjusts the width of the video popup container"
+msgstr "Ajusta a largura do contêiner da janela pop-up de vídeo"
+
+#. AI-generated
+#: js/editor_blocks.js:17469
+msgid "Video popup height"
+msgstr "Altura da janela pop-up de vídeo"
+
+#. AI-generated
+#: js/editor_blocks.js:17470
+msgid "Adjusts the height of the video popup container"
+msgstr "Ajusta a altura do contêiner da janela pop-up de vídeo"
+
+#. AI-generated
+#: js/editor_blocks.js:17484
+msgid "Row gap"
+msgstr "Espaçamento entre linhas"
+
+#. AI-generated
+#: js/editor_blocks.js:17485
+msgid "Adjusts the vertical row gap between columns"
+msgstr "Ajusta o espaçamento vertical entre colunas"
+
+#. AI-generated
+#: js/editor_blocks.js:17489
+msgid "No paddings"
+msgstr "Sem preenchimentos"
+
+#. AI-generated
+#: js/editor_blocks.js:17490
+msgid "Removes all outer paddings of the block"
+msgstr "Remove todos os preenchimentos externos do bloco"
+
+#. AI-generated
+#: js/editor_blocks.js:17494
+msgid "Column widths"
+msgstr "Larguras das colunas"
+
+#. AI-generated
+#: js/editor_blocks.js:17495
+msgid "Adjust the individual widths of each column"
+msgstr "Ajuste as larguras individuais de cada coluna"
+
+#. AI-generated
+#: js/editor_blocks.js:17499
+msgid "Column arrangement"
+msgstr "Arranjo das colunas"
+
+#. AI-generated
+#: js/editor_blocks.js:17500
+msgid "Rearrange and move columns around by dragging each handle"
+msgstr "Reorganize e mova as colunas arrastando cada alça"
+
+#. AI-generated
+#: js/editor_blocks.js:17537
+msgid "Stop showing tooltips"
+msgstr "Parar de exibir dicas de ferramenta"
+
+#. AI-generated
+#: js/editor_blocks.js:17549
+msgid "Help"
+msgstr "Ajuda"
+
+#. AI-generated
+#: js/editor_blocks.js:17785 js/editor_blocks.js:20857
+#: js/editor_blocks.js:21404 js/editor_blocks.js:21930
+#: js/editor_blocks.js:22724 js/editor_blocks.js:23775
+#: js/editor_blocks.js:26193 js/editor_blocks.js:26639
+#: js/editor_blocks.js:27845 js/editor_blocks.js:28372
+#: js/editor_blocks.js:28901 js/editor_blocks.js:29327
+#: js/editor_blocks.js:29645 js/editor_blocks.js:30231
+msgid "General"
+msgstr "Geral"
+
+#. AI-generated
+#: js/editor_blocks.js:17788
+msgid "Block"
+msgstr "Bloquear"
+
+#. AI-generated
+#: js/editor_blocks.js:17792
+msgctxt "HTML Tag"
+msgid "Div"
+msgstr "Div"
+
+#. AI-generated
+#: js/editor_blocks.js:17793
+msgctxt "HTML Tag"
+msgid "Blockquote"
+msgstr "Blockquote"
+
+#. AI-generated
+#: js/editor_blocks.js:17795
+msgctxt "HTML Tag"
+msgid "Section"
+msgstr "Section"
+
+#. AI-generated
+#: js/editor_blocks.js:17796
+msgctxt "HTML Tag"
+msgid "Article"
+msgstr "Artigo"
+
+#. AI-generated
+#: js/editor_blocks.js:17798
+msgctxt "HTML Tag"
+msgid "Aside"
+msgstr "Aside"
+
+#. AI-generated
+#: js/editor_blocks.js:17799
+msgctxt "HTML Tag"
+msgid "Main"
+msgstr "Principal"
+
+#. AI-generated
+#: js/editor_blocks.js:17801
+msgctxt "HTML Tag"
+msgid "Header"
+msgstr "Cabeçalho"
+
+#. AI-generated
+#: js/editor_blocks.js:17802
+msgctxt "HTML Tag"
+msgid "Footer"
+msgstr "Rodapé"
+
+#. AI-generated
+#: js/editor_blocks.js:17804
+msgctxt "HTML Tag"
+msgid "Nav"
+msgstr "Navegação"
+
+#. AI-generated
+#: js/editor_blocks.js:17805
+msgctxt "HTML Tag"
+msgid "Address"
+msgstr "Endereço"
+
+#. AI-generated
+#: js/editor_blocks.js:17807
+msgctxt "HTML Tag"
+msgid "Hgroup"
+msgstr "Hgroup"
+
+#. AI-generated
+#: js/editor_blocks.js:17938 js/editor_blocks.js:17955
+#: js/editor_blocks.js:17971
+msgid "Min. Block Height"
+msgstr "Altura Mín. do Bloco"
+
+#. AI-generated
+#: js/editor_blocks.js:18011 js/editor_blocks.js:18029
+#: js/editor_blocks.js:18045
+msgid "Max. Content Width"
+msgstr "Largura Máx. do Conteúdo"
+
+#. AI-generated
+#: js/editor_blocks.js:18171 js/editor_blocks.js:18200
+#: js/editor_blocks.js:18228
+msgid "Block Paddings"
+msgstr "Preenchimentos do Bloco"
+
+#. AI-generated
+#: js/editor_blocks.js:18497
+msgid "Responsive"
+msgstr "Responsivo"
+
+#. AI-generated
+#: js/editor_blocks.js:18500
+msgid "Hide on Desktop"
+msgstr "Ocultar no Desktop"
+
+#. AI-generated
+#: js/editor_blocks.js:18506
+msgid "Hide on Tablet"
+msgstr "Ocultar no Tablet"
+
+#. AI-generated
+#: js/editor_blocks.js:18512
+msgid "Hide on Mobile"
+msgstr "Ocultar no Mobile"
+
+#. AI-generated
+#: js/editor_blocks.js:18644
+msgid "Block Background"
+msgstr "Plano de Fundo do Bloco"
+
+#. AI-generated
+#: js/editor_blocks.js:18654 js/editor_blocks.js:28404
+msgid "No Paddings"
+msgstr "Sem Preenchimentos"
+
+#. AI-generated
+#: js/editor_blocks.js:18669
+msgid "Align center"
+msgstr "Alinhar ao centro"
+
+#. AI-generated
+#: js/editor_blocks.js:18676
+msgid "Wide width"
+msgstr "Largura ampla"
+
+#. AI-generated
+#: js/editor_blocks.js:18683
+msgid "Full width"
+msgstr "Largura total"
+
+#. AI-generated
+#: js/editor_blocks.js:18696
+msgid "Change Alignment"
+msgstr "Alterar Alinhamento"
+
+#. AI-generated
+#: js/editor_blocks.js:18773
+msgid "Top Separator"
+msgstr "Separador Superior"
+
+#. AI-generated
+#: js/editor_blocks.js:18804 js/editor_blocks.js:18876
+#: js/editor_blocks.js:21456 js/editor_blocks.js:21467
+#: js/editor_blocks.js:21478 js/editor_blocks.js:26263
+#: js/editor_blocks.js:26309 js/editor_blocks.js:27918
+msgid "Width"
+msgstr "Largura"
+
+#. AI-generated
+#: js/editor_blocks.js:18816 js/editor_blocks.js:18888
+msgid "Flip Horizontally"
+msgstr "Inverter Horizontalmente"
+
+#. AI-generated
+#: js/editor_blocks.js:18822 js/editor_blocks.js:18894
+msgid "Flip Vertically"
+msgstr "Inverter Verticalmente"
+
+#. AI-generated
+#: js/editor_blocks.js:18842 js/editor_blocks.js:18914
+#: js/editor_blocks.js:20226 js/editor_blocks.js:20233
+msgid "Say Hello to Gorgeous Separators 👋"
+msgstr "Olá aos Separadores Esplêndidos 👋"
+
+#. AI-generated
+#: js/editor_blocks.js:18843 js/editor_blocks.js:18915
+msgid ""
+"Add a second & third layer to this separator and make it look even sweeter. "
+"This feature is only available on Stackable Premium"
+msgstr ""
+"Adicione uma segunda e terceira camada a este separador e deixe-o ainda mais"
+" bonito. Esta funcionalidade está disponível apenas no Stackable Premium"
+
+#. AI-generated
+#: js/editor_blocks.js:18845
+msgid "Bottom Separator"
+msgstr "Separador Inferior"
+
+#. AI-generated
+#: js/editor_blocks.js:19062 js/editor_blocks.js:19308
+#: js/editor_blocks.js:28049
+msgid "Block Title"
+msgstr "Título do Bloco"
+
+#. AI-generated
+#: js/editor_blocks.js:19068 js/editor_blocks.js:19234
+#: js/editor_blocks.js:19288 js/editor_blocks.js:19397
+#: js/editor_blocks.js:21692 js/editor_blocks.js:22170
+#: js/editor_blocks.js:23044 js/editor_blocks.js:23186
+#: js/editor_blocks.js:24600 js/editor_blocks.js:24963
+#: js/editor_blocks.js:25770 js/editor_blocks.js:26404
+msgid "Title for This Block"
+msgstr "Título para Este Bloco"
+
+#. AI-generated
+#: js/editor_blocks.js:19084 js/editor_blocks.js:22062
+#: js/editor_blocks.js:22958 js/editor_blocks.js:26217
+#: js/editor_blocks.js:26729 js/editor_blocks.js:27978
+msgid "Title Color"
+msgstr "Cor do Título"
+
+#. AI-generated
+#: js/editor_blocks.js:19086 js/editor_blocks.js:19102
+#: js/editor_blocks.js:19118 js/editor_blocks.js:19166
+#: js/editor_blocks.js:19182 js/editor_blocks.js:19198
+msgid "Max Width"
+msgstr "Largura Máxima"
+
+#. AI-generated
+#: js/editor_blocks.js:19134 js/editor_blocks.js:19214
+msgid "Horizontal Align"
+msgstr "Alinhamento Horizontal"
+
+#. AI-generated
+#: js/editor_blocks.js:19145 js/editor_blocks.js:19225
+msgid "Text Align"
+msgstr "Alinhamento de Texto"
+
+#. AI-generated
+#: js/editor_blocks.js:19148 js/editor_blocks.js:19319
+msgid "Block Description"
+msgstr "Descrição do Bloco"
+
+#. AI-generated
+#: js/editor_blocks.js:19164 js/editor_blocks.js:22982
+msgid "Description Color"
+msgstr "Cor da Descrição"
+
+#. AI-generated
+#: js/editor_blocks.js:19439
+msgid "Designs"
+msgstr "Delineações"
+
+#. AI-generated
+#: js/editor_blocks.js:19441
+msgid "You will not lose your block content when changing designs."
+msgstr "Você não perderá o conteúdo do bloco ao mudar as delineações."
+
+#. AI-generated
+#: js/editor_blocks.js:19522
+msgid "Custom CSS"
+msgstr "CSS Personalizado"
+
+#. AI-generated
+#: js/editor_blocks.js:19524
+msgid "Say Hello to Custom CSS 👋"
+msgstr "Olá ao CSS Personalizado 👋"
+
+#. AI-generated
+#: js/editor_blocks.js:19525
+msgid ""
+"Further tweak this block by adding guided custom CSS rules. This feature is "
+"only available on Stackable Premium"
+msgstr ""
+"Ajuste ainda mais este bloco adicionando regras de CSS personalizadas "
+"guiadas. Esta funcionalidade está disponível apenas no Stackable Premium"
+
+#. AI-generated
+#: js/editor_blocks.js:19654 js/editor_blocks.js:19665
+#: js/editor_blocks.js:29918
+msgid "Stackable"
+msgstr "Stackable"
+
+#. AI-generated
+#: js/editor_blocks.js:20223 js/editor_blocks.js:20230
+msgid "Layer"
+msgstr "Camada"
+
+#. AI-generated
+#: js/editor_blocks.js:20227
+msgid ""
+"Add a second layer to this separator and make it look even sweeter. This "
+"feature is only available on Stackable Premium"
+msgstr ""
+"Adicione uma segunda camada a este separador e deixe-o ainda mais bonito. "
+"Esta funcionalidade está disponível apenas no Stackable Premium"
+
+#. AI-generated
+#: js/editor_blocks.js:20234
+msgid ""
+"Add a third layer to this separator and make it look even sweeter. This "
+"feature is only available on Stackable Premium"
+msgstr ""
+"Adicione uma terceira camada a este separador e deixe-o ainda mais bonito. "
+"Esta funcionalidade está disponível apenas no Stackable Premium"
+
+#. AI-generated
+#: js/editor_blocks.js:20475
+msgid "Round Thin"
+msgstr "Redondo Magro"
+
+#. AI-generated
+#: js/editor_blocks.js:20476
+msgid "Round"
+msgstr "Redondo"
+
+#. AI-generated
+#: js/editor_blocks.js:20477
+msgid "Round Thick"
+msgstr "Redondo Grosso"
+
+#. AI-generated
+#: js/editor_blocks.js:20478
+msgid "Round Fat"
+msgstr "Redondo Largo"
+
+#. AI-generated
+#: js/editor_blocks.js:20479
+msgid "Square Thin"
+msgstr "Quadrado Magro"
+
+#. AI-generated
+#: js/editor_blocks.js:20481
+msgid "Square Simple"
+msgstr "Quadrado Simples"
+
+#. AI-generated
+#: js/editor_blocks.js:20482
+msgid "Square Modern"
+msgstr "Quadrado Moderno"
+
+#. AI-generated
+#: js/editor_blocks.js:20483
+msgid "Square Fat"
+msgstr "Quadrado Grosso"
+
+#. AI-generated
+#: js/editor_blocks.js:20830
+msgid "Centered Quote"
+msgstr "Citação Centralizada"
+
+#. AI-generated
+#: js/editor_blocks.js:20835
+msgid "Huge"
+msgstr "Grande"
+
+#. AI-generated
+#: js/editor_blocks.js:20863 js/editor_blocks.js:21429
+#: js/editor_blocks.js:21955 js/editor_blocks.js:22767
+#: js/editor_blocks.js:23884 js/editor_blocks.js:28979
+#: js/editor_blocks.js:29727
+msgid "Container"
+msgstr "Contêiner"
+
+#. AI-generated
+#: js/editor_blocks.js:20868 js/editor_blocks.js:20869
+#: js/editor_blocks.js:21432 js/editor_blocks.js:21433
+#: js/editor_blocks.js:21959 js/editor_blocks.js:21960
+#: js/editor_blocks.js:22772 js/editor_blocks.js:22773
+#: js/editor_blocks.js:23889 js/editor_blocks.js:23890
+#: js/editor_blocks.js:28984 js/editor_blocks.js:28985
+#: js/editor_blocks.js:29732 js/editor_blocks.js:29733
+msgid "Background"
+msgstr "Plano de Fundo"
+
+#. AI-generated
+#: js/editor_blocks.js:20921 js/editor_blocks.js:22825
+#: js/editor_blocks.js:23950 js/editor_blocks.js:26662
+#: js/editor_blocks.js:27870 js/editor_blocks.js:29037
+#: js/editor_blocks.js:29785
+msgid "Paddings"
+msgstr "Preenchimentos"
+
+#. AI-generated
+#: js/editor_blocks.js:20925
+msgid "Quotation Mark"
+msgstr "Sinal de Citação"
+
+#. AI-generated
+#: js/editor_blocks.js:20965
+msgid "Horizontal Position"
+msgstr "Posição Horizontal"
+
+#. AI-generated
+#: js/editor_blocks.js:20975
+msgid "Vertical Position"
+msgstr "Posição Vertical"
+
+#. AI-generated
+#: js/editor_blocks.js:20981 js/editor_blocks.js:27900
+#: js/editor_blocks.js:27938
+msgid "Text"
+msgstr "Texto"
+
+#. AI-generated
+#: js/editor_blocks.js:21149 js/editor_blocks.js:21309
+msgid "Normal Play Button"
+msgstr "Botão de Play Vertical"
+
+#. AI-generated
+#: js/editor_blocks.js:21149 js/editor_blocks.js:21311
+msgid "Play Button with Circle"
+msgstr "Botão de Play com Círculo"
+
+#. AI-generated
+#: js/editor_blocks.js:21149 js/editor_blocks.js:21312
+msgid "Outline Play Button"
+msgstr "Botão de Play com Contorno"
+
+#. AI-generated
+#: js/editor_blocks.js:21407
+msgid "Popup Option #1: Upload Video"
+msgstr "Opção de Popup #1: Carregar Vídeo"
+
+#. AI-generated
+#: js/editor_blocks.js:21419
+msgid "Popup Option #2: Video URL"
+msgstr "Opção de Popup #2: URL do Vídeo"
+
+#. AI-generated
+#: js/editor_blocks.js:21420
+msgid "Paste a Youtube / Vimeo URL"
+msgstr "Cole uma URL do Youtube / Vimeo"
+
+#. AI-generated
+#: js/editor_blocks.js:21526
+msgid "Play Button"
+msgstr "Botão de Play"
+
+#. AI-generated
+#: js/editor_blocks.js:21530
+msgid "Button Style"
+msgstr "Estilo do Botão"
+
+#. AI-generated
+#: js/editor_blocks.js:21901
+msgid "Lined to Colored"
+msgstr "Linha para Colorido"
+
+#. AI-generated
+#: js/editor_blocks.js:21906
+msgid "Colored"
+msgstr "Colorido"
+
+#. AI-generated
+#: js/editor_blocks.js:21940
+msgid "Open at the start"
+msgstr "Abrir no início"
+
+#. AI-generated
+#: js/editor_blocks.js:21946
+msgid "Reverse arrow"
+msgstr "Seta invertida"
+
+#. AI-generated
+#: js/editor_blocks.js:22013
+msgid "Closed State Background Color"
+msgstr "Cor de Fundo do Estado Fechado"
+
+#. AI-generated
+#: js/editor_blocks.js:22019
+msgid "Padding"
+msgstr "Preenchimento"
+
+#. AI-generated
+#: js/editor_blocks.js:22680
+msgid "Success"
+msgstr "Sucesso"
+
+#. AI-generated
+#: js/editor_blocks.js:22682
+msgid "Error"
+msgstr "Erro"
+
+#. AI-generated
+#: js/editor_blocks.js:22683
+msgid "Warning"
+msgstr "Aviso"
+
+#. AI-generated
+#: js/editor_blocks.js:22693
+msgid "Bordered"
+msgstr "Com Borda"
+
+#. AI-generated
+#: js/editor_blocks.js:22702
+msgid "Large Icon"
+msgstr "Ícone Grande"
+
+#. AI-generated
+#: js/editor_blocks.js:22727
+msgid "Notification Type"
+msgstr "Tipo de Notificação"
+
+#. AI-generated
+#: js/editor_blocks.js:22746
+msgid "Border Thickness"
+msgstr "Espessura da Borda"
+
+#. AI-generated
+#: js/editor_blocks.js:22855 js/editor_blocks.js:22967
+#: js/editor_blocks.js:27195
+msgid "Description"
+msgstr "Descrição"
+
+#. AI-generated
+#: js/editor_blocks.js:22866 js/editor_blocks.js:22991
+msgid "Button"
+msgstr "Botão"
+
+#. AI-generated
+#: js/editor_blocks.js:22917
+msgid "Icon Location"
+msgstr "Localização do Ícone"
+
+#. AI-generated
+#: js/editor_blocks.js:23586
+msgid "Post Type"
+msgstr "Tipo de Post"
+
+#. AI-generated
+#: js/editor_blocks.js:23594
+msgid "Filter by Taxonomy"
+msgstr "Filtrar por Taxonomia"
+
+#. AI-generated
+#: js/editor_blocks.js:23601
+msgid "Taxonomy Filter Type"
+msgstr "Tipo de Filtro de Taxonomia"
+
+#. AI-generated
+#: js/editor_blocks.js:23603
+msgid "Included In"
+msgstr "Incluído Em"
+
+#. AI-generated
+#: js/editor_blocks.js:23605
+msgid "Not In"
+msgstr "Não Está Em"
+
+#. AI-generated
+#: js/editor_blocks.js:23717
+msgid "List"
+msgstr "Lista"
+
+#. AI-generated
+#: js/editor_blocks.js:23718 js/editor_blocks.js:23723
+msgid "Portfolio"
+msgstr "Portfólio"
+
+#. AI-generated
+#: js/editor_blocks.js:23728 js/editor_blocks.js:23738
+msgid "Vertical Card"
+msgstr "Cartão Vertical"
+
+#. AI-generated
+#: js/editor_blocks.js:23733
+msgid "Horizontal Card"
+msgstr "Cartão Horizontal"
+
+#. AI-generated
+#: js/editor_blocks.js:23742
+msgid "Image Card"
+msgstr "Cartão de Imagem"
+
+#. AI-generated
+#: js/editor_blocks.js:23773 js/editor_blocks.js:24002
+#: js/editor_blocks.js:24171
+msgid "Meta"
+msgstr "Meta"
+
+#. AI-generated
+#: js/editor_blocks.js:23773 js/editor_blocks.js:23991
+#: js/editor_blocks.js:24137
+msgid "Excerpt"
+msgstr "Excerto"
+
+#. AI-generated
+#: js/editor_blocks.js:23836
+msgid "Posts Settings"
+msgstr "Configurações de Posts"
+
+#. AI-generated
+#: js/editor_blocks.js:23839
+msgid "Number of items"
+msgstr "Número de itens"
+
+#. AI-generated
+#: js/editor_blocks.js:23849
+msgid "Order by"
+msgstr "Ordenar por"
+
+#. AI-generated
+#: js/editor_blocks.js:23851
+msgid "Newest to Oldest"
+msgstr "Mais recente para mais antigo"
+
+#. AI-generated
+#: js/editor_blocks.js:23854
+msgid "Oldest to Newest"
+msgstr "Mais antigo para mais recente"
+
+#. AI-generated
+#: js/editor_blocks.js:23856
+msgid "A → Z"
+msgstr "A → Z"
+
+#. AI-generated
+#: js/editor_blocks.js:23857
+msgid "Z → A"
+msgstr "Z → A"
+
+#. AI-generated
+#: js/editor_blocks.js:23860
+msgid "Last Modified to Oldest"
+msgstr "Última modificação para a mais antiga"
+
+#. AI-generated
+#: js/editor_blocks.js:23863
+msgid "Oldest Modified to Last"
+msgstr "Mais antiga modificação para a última"
+
+#. AI-generated
+#: js/editor_blocks.js:23866
+msgid "Menu Order"
+msgstr "Ordem do menu"
+
+#. AI-generated
+#: js/editor_blocks.js:23868
+msgid "Random"
+msgstr "Aleatório"
+
+#. AI-generated
+#: js/editor_blocks.js:24013
+msgid "Read More"
+msgstr "Leia mais"
+
+#. AI-generated
+#: js/editor_blocks.js:24024
+msgid "Load More"
+msgstr "Carregar Mais"
+
+#. AI-generated
+#: js/editor_blocks.js:24031
+msgid "Featured Image"
+msgstr "Imagem Destaque"
+
+#. AI-generated
+#: js/editor_blocks.js:24062
+msgid "Image Height"
+msgstr "Altura da Imagem"
+
+#. AI-generated
+#: js/editor_blocks.js:24083
+msgid "Highlighted"
+msgstr "Destacado"
+
+#. AI-generated
+#: js/editor_blocks.js:24095 js/editor_blocks.js:24128
+#: js/editor_blocks.js:24254
+msgid "Hover Color"
+msgstr "Cor do Passeio"
+
+#. AI-generated
+#: js/editor_blocks.js:24146
+msgid "Excerpt Length"
+msgstr "Comprimento do Excerto"
+
+#. AI-generated
+#: js/editor_blocks.js:24180
+msgid "Show Author"
+msgstr "Mostrar Autor"
+
+#. AI-generated
+#: js/editor_blocks.js:24186
+msgid "Show Date"
+msgstr "Mostrar Data"
+
+#. AI-generated
+#: js/editor_blocks.js:24192
+msgid "Show Comments"
+msgstr "Mostrar Comentários"
+
+#. AI-generated
+#: js/editor_blocks.js:24207
+msgid "Separator"
+msgstr "Separador"
+
+#. AI-generated
+#: js/editor_blocks.js:24208
+msgid "Default (Dot)"
+msgstr "Padrão (Ponto)"
+
+#. AI-generated
+#: js/editor_blocks.js:24209
+msgid "Space"
+msgstr "Espaço"
+
+#. AI-generated
+#: js/editor_blocks.js:24211
+msgid "Comma"
+msgstr "Vírgula"
+
+#. AI-generated
+#: js/editor_blocks.js:24212
+msgid "Dash"
+msgstr "Hífen"
+
+#. AI-generated
+#: js/editor_blocks.js:24214
+msgid "Pipe"
+msgstr "Pipe"
+
+#. AI-generated
+#: js/editor_blocks.js:24228
+msgid "Read More Link"
+msgstr "Link Leia Mais"
+
+#. AI-generated
+#: js/editor_blocks.js:24237
+msgid "Customize Read More Link"
+msgstr "Personalizar Link Leia Mais"
+
+#. AI-generated
+#: js/editor_blocks.js:24263
+msgid "Load More Button"
+msgstr "Botão Carregar Mais"
+
+#. AI-generated
+#: js/editor_blocks.js:24267
+msgid "Say Hello to More Options 👋"
+msgstr "Conheça mais opções 👋"
+
+#. AI-generated
+#: js/editor_blocks.js:24268
+msgid ""
+"Get a load more button, more post options and Custom Post Types. This "
+"feature is only available on Stackable Premium"
+msgstr ""
+"Obtenha um botão Carregar Mais, mais opções de postagens e Tipos de Postagem"
+" Personalizados. Esta funcionalidade está disponível apenas no Stackable "
+"Premium"
+
+#. AI-generated
+#: js/editor_blocks.js:24315
+msgid "featured"
+msgstr "destaque"
+
+#. AI-generated
+#: js/editor_blocks.js:24320
+msgid "(Untitled)"
+msgstr "(Sem título)"
+
+#. AI-generated
+#: js/editor_blocks.js:24337
+msgid "Continue reading"
+msgstr "Continuar lendo"
+
+#. AI-generated
+#: js/editor_blocks.js:24378
+msgid "Posts"
+msgstr "Postagens"
+
+#. AI-generated
+#: js/editor_blocks.js:24379
+msgid "No posts found."
+msgstr "Nenhuma postagem encontrada."
+
+#. AI-generated
+#: js/editor_blocks.js:24968
+msgid "Subtitle for this block"
+msgstr "Subtítulo para este bloco"
+
+#. AI-generated
+#: js/editor_blocks.js:26226 js/editor_blocks.js:26371
+#: js/editor_blocks.js:27889 js/editor_blocks.js:27994
+#: js/editor_blocks.js:28058
+msgid "Subtitle"
+msgstr "Subtítulo"
+
+#. AI-generated
+#: js/editor_blocks.js:26241 js/editor_blocks.js:28018
+msgid "Subtitle Color"
+msgstr "Cor do Subtítulo"
+
+#. AI-generated
+#: js/editor_blocks.js:26250 js/editor_blocks.js:26349
+msgid "Top Line"
+msgstr "Linha Superior"
+
+#. AI-generated
+#: js/editor_blocks.js:26261 js/editor_blocks.js:26307
+msgid "Line Color"
+msgstr "Cor da Linha"
+
+#. AI-generated
+#: js/editor_blocks.js:26296 js/editor_blocks.js:26382
+msgid "Bottom Line"
+msgstr "Linha Final"
+
+#. AI-generated
+#: js/editor_blocks.js:26642
+msgid "Number of Icons / Columns"
+msgstr "Número de Ícones / Colunas"
+
+#. AI-generated
+#: js/editor_blocks.js:26712
+msgid "Title on Top"
+msgstr "Título em Cima"
+
+#. AI-generated
+#: js/editor_blocks.js:27816 js/editor_blocks.js:27820
+msgid "Side Title"
+msgstr "Título Lateral"
+
+#. AI-generated
+#: js/editor_blocks.js:27858
+msgid "Reverse Title"
+msgstr "Título Invertido"
+
+#. AI-generated
+#: js/editor_blocks.js:27906
+msgid "Column Rule"
+msgstr "Separador de Coluna"
+
+#. AI-generated
+#: js/editor_blocks.js:27980
+msgid "Vertical Align"
+msgstr "Alinhamento Vertical"
+
+#. AI-generated
+#: js/editor_blocks.js:28003
+msgid "Subtitle on Top"
+msgstr "Subtítulo em Cima"
+
+#. AI-generated
+#: js/editor_blocks.js:28298
+msgid "Grid"
+msgstr "Grade"
+
+#. AI-generated
+#: js/editor_blocks.js:28302 js/editor_blocks.js:28307
+msgid "Uneven"
+msgstr "Irregular"
+
+#. AI-generated
+#: js/editor_blocks.js:28311
+msgid "Tiled"
+msgstr "Mosaico"
+
+#. AI-generated
+#: js/editor_blocks.js:28355
+msgid "Layouts"
+msgstr "Layouts"
+
+#. AI-generated
+#: js/editor_blocks.js:28420 js/editor_blocks.js:28913
+msgid "Half-screen height"
+msgstr "Metade da altura da tela"
+
+#. AI-generated
+#: js/editor_blocks.js:28423 js/editor_blocks.js:28915
+msgid "Full-screen height"
+msgstr "Altura total da tela"
+
+#. AI-generated
+#: js/editor_blocks.js:28425
+msgid "Custom height"
+msgstr "Altura personalizada"
+
+#. AI-generated
+#: js/editor_blocks.js:28427 js/editor_blocks.js:28443
+#: js/editor_blocks.js:28459
+msgid "Custom Height"
+msgstr "Altura Personalizada"
+
+#. AI-generated
+#: js/editor_blocks.js:28485
+msgid "Say Hello to More Column Options 👋"
+msgstr "Conheça Mais Opções de Colunas 👋"
+
+#. AI-generated
+#: js/editor_blocks.js:28486
+msgid ""
+"Swap columns and adjust column gaps. This feature is only available on "
+"Stackable Premium"
+msgstr ""
+"Troque colunas e ajuste os espaços entre elas. Esta funcionalidade está "
+"disponível apenas no Stackable Premium"
+
+#. AI-generated
+#: js/editor_blocks.js:28488 js/editor_blocks.js:29041
+#: js/editor_blocks.js:29789
+msgid "Text Colors"
+msgstr "Cores do Texto"
+
+#. AI-generated
+#: js/editor_blocks.js:28493 js/editor_blocks.js:29046
+#: js/editor_blocks.js:29794
+msgid "Heading Color"
+msgstr "Cor do Título"
+
+#. AI-generated
+#: js/editor_blocks.js:28501 js/editor_blocks.js:29054
+#: js/editor_blocks.js:29802
+msgid "Link Color"
+msgstr "Cor do Link"
+
+#. AI-generated
+#: js/editor_blocks.js:28505 js/editor_blocks.js:29058
+#: js/editor_blocks.js:29806
+msgid "Link Hover Color"
+msgstr "Cor do Link ao Passar o Mouse"
+
+#. AI-generated
+#: js/editor_blocks.js:28506 js/editor_blocks.js:29059
+#: js/editor_blocks.js:29807
+msgid "The colors above might not apply to some nested blocks."
+msgstr "As cores acima podem não se aplicar a alguns blocos aninhados."
+
+#. AI-generated
+#: js/editor_blocks.js:28509
+msgid "Say Hello to More Responsive Options 👋"
+msgstr "Conheça Mais Opções Responsivas 👋"
+
+#. AI-generated
+#: js/editor_blocks.js:28510
+msgid ""
+"Adjust the arrangement of your columns when collapsed on mobile. This "
+"feature is only available on Stackable Premium"
+msgstr ""
+"Ajuste a disposição das suas colunas quando elas forem reduzidas no mobile. "
+"Esta funcionalidade está disponível apenas no Stackable Premium"
+
+#. AI-generated
+#: js/editor_blocks.js:28909
+msgid "Short"
+msgstr "Curto"
+
+#. AI-generated
+#: js/editor_blocks.js:28912
+msgid "Tall"
+msgstr "Alto"
+
+#. AI-generated
+#: js/editor_blocks.js:28949 js/editor_blocks.js:29655
+#: js/editor_blocks.js:29671 js/editor_blocks.js:29687
+msgid "Content Width"
+msgstr "Largura do Conteúdo"
+
+#. AI-generated
+#: js/editor_blocks.js:29338
+msgid "Display as a grid (left to right & evenly spaced)"
+msgstr ""
+"Exibir como grade (da esquerda para a direita e uniformemente espaçados)"
+
+#. AI-generated
+#: js/editor_blocks.js:29363
+msgid ""
+"You can click on each icon in the Icon List block to change them "
+"individually."
+msgstr ""
+"Você pode clicar em cada ícone no bloco de Lista de Ícones para alterá-los "
+"individualmente."
+
+#. AI-generated
+#: js/editor_blocks.js:29402
+msgid "List Text"
+msgstr "Texto da Lista"
+
+#. AI-generated
+#: js/editor_blocks.js:29448
+msgid "Text for this block"
+msgstr "Texto para este bloco"
+
+#. AI-generated
+#: js/editor_blocks.js:29913
+msgid "Advanced Column"
+msgstr "Coluna Avançada"
+
+#. AI-generated
+#: js/editor_blocks.js:29914
+msgid ""
+"A single column within an advanced columns block. Get advanced options on "
+"how you want your column to look."
+msgstr ""
+"Uma coluna dentro de um bloco de colunas avançadas. Obtenha opções avançadas"
+" sobre como você quer que sua coluna pareça."
+
+#. AI-generated
+#: js/editor_blocks.js:29918
+msgid "Advanced Columns"
+msgstr "Colunas Avançadas"
+
+#. AI-generated
+#: js/editor_blocks.js:29918
+msgid "section rows"
+msgstr "seções de linhas"
+
+#. AI-generated
+#: js/editor_blocks.js:30030
+msgid "Show more"
+msgstr "Mostrar mais"
+
+#. AI-generated
+#: js/editor_blocks.js:30035
+msgid "Show less"
+msgstr "Mostrar menos"
+
+#. AI-generated
+#: js/gutenberg-script.js:29
+msgid "Updating language"
+msgstr "Atualizando idioma"
+
+#. AI-generated
+#: js/gutenberg-script.js:41 js/gutenberg-script.js:211
+msgid "Edit for language"
+msgstr "Editar para idioma"
+
+#. AI-generated
+#: js/gutenberg-script.js:130
+msgid "Select Language"
+msgstr "Selecione o Idioma"

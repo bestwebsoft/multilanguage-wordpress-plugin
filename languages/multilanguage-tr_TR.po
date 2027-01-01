@@ -1,0 +1,6441 @@
+# Copyright (C) 2026 BestWebSoft
+# This file is distributed under the GPLv3 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Multilanguage by BestWebSoft 1.5.3\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/src\n"
+"POT-Creation-Date: 2026-12-25T23:57:08+00:00\n"
+"PO-Revision-Date: 2026-12-25T23:57:08+00:00\n"
+"Last-Translator: Automatically generated\n"
+"Language-Team: none\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: WP-CLI 3.0.1\n"
+
+#. Plugin Name of the plugin
+#: multilanguage.php:3
+msgid "Multilanguage by BestWebSoft"
+msgstr "Multilanguage by BestWebSoft"
+
+#. Plugin URI of the plugin
+#: multilanguage.php:4
+msgid "https://bestwebsoft.com/products/wordpress/plugins/multilanguage/"
+msgstr "https://bestwebsoft.com/products/wordpress/plugins/multilanguage/"
+
+#. Description of the plugin
+#. AI-generated
+#: multilanguage.php:5 bws_menu/product_list.php:158
+msgid ""
+"Translate WordPress website content to other languages manually. Create "
+"multilingual pages, posts, widgets, menus, etc."
+msgstr ""
+"WordPress web sitesi içeriğini el ile diğer dillere çevirin. Çok dilli "
+"sayfalar, gönderiler,젯 위젯, 메뉴 등을 만드세요."
+
+#. Author of the plugin
+#: multilanguage.php:6
+msgid "BestWebSoft"
+msgstr "BestWebSoft"
+
+#. Author URI of the plugin
+#: multilanguage.php:10
+msgid "https://bestwebsoft.com/"
+msgstr "https://bestwebsoft.com/"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:95 bws_menu/bws_functions.php:298
+msgid "requires"
+msgstr "gerekir"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:97
+msgid ""
+"or higher, that is why it has been deactivated! Please upgrade WordPress and"
+" try again."
+msgstr "veya daha 높은 버전이 필요하기 때문에 비활성화되었습니다! WordPress를 업그레이드하고 다시 시도하세요."
+
+#. AI-generated
+#: bws_menu/bws_functions.php:98
+msgid "Back to the WordPress"
+msgstr "WordPress로 돌아가기"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:100
+msgid "Plugins page"
+msgstr "플러그인 페이지"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:124
+msgid "Like the plugin?"
+msgstr "플러그인을 좋아하세요?"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:125
+#, php-format
+msgid "%s reviews"
+msgstr "%s 리뷰"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:126
+msgid "Rate it"
+msgstr "평점을 매겨주세요"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:135
+msgid "Need help?"
+msgstr "도움이 필요하신가요?"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:136 bws_menu/bws_functions.php:1264
+#: bws_menu/class-bws-settings.php:1216
+msgid "Visit Help Center"
+msgstr "헬프 센터 방문"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:139
+msgid "Want to support the plugin?"
+msgstr "Eklentiye destek olmak istiyor musunuz?"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:140 bws_menu/bws_menu.php:708
+msgid "Donate"
+msgstr "Bir bağış yapın"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:170
+msgid "WARNING: Illegal use notification"
+msgstr "UYARI: Yasa dışı kullanım bildirimi"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:170
+msgid ""
+"You can use one license of the Pro plugin for one domain only. Please check "
+"and edit your license or domain if necessary using your personal Client "
+"Area. We strongly recommend you to solve the problem within 24 hours, "
+"otherwise the Pro plugin will be deactivated."
+msgstr ""
+"Pro eklentisinin bir lisansını yalnızca bir домене için kullanabilirsiniz. "
+"Lütfen kişisel Müşteri Alanınız aracılığıyla lisansınızı veya домену kontrol"
+" edin ve gerekirse düzenleyin. Sorunu 24 saat içinde çözmeyi güçlükle "
+"öneririz, aksi takdirde Pro eklentisi pasifleştirilecektir."
+
+#. AI-generated
+#: bws_menu/bws_functions.php:170 bws_menu/bws_functions.php:262
+#: bws_menu/bws_menu.php:805 bws_menu/class-bws-settings.php:194
+#: js/editor_blocks.js:3908 js/editor_blocks.js:7880 js/editor_blocks.js:7885
+#: js/editor_blocks.js:7890 js/editor_blocks.js:7895 js/editor_blocks.js:7900
+#: js/editor_blocks.js:7905 js/editor_blocks.js:12322
+#: js/editor_blocks.js:12323
+msgid "Learn More"
+msgstr "Daha Fazla Bilgi"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:189
+msgid ""
+"Notice: Your Pro Trial license has expired. To continue using the plugin, "
+"you should buy a Pro license"
+msgstr ""
+"Uyarı: Pro deneme lisansınız sona erdi. Eklentiyi kullanmaya devam etmek "
+"için bir Pro lisansı satın almalısınız"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:191
+msgid ""
+"Your license has expired. To continue getting top-priority support and "
+"plugin updates, you should extend it."
+msgstr ""
+"Lisansınız sona erdi. Destek ve eklenti güncellemelerini almak için onu "
+"uzatmalısınız."
+
+#. AI-generated
+#: bws_menu/bws_functions.php:191 bws_menu/bws_functions.php:282
+#: js/editor_blocks.js:17553
+msgid "Learn more"
+msgstr "Daha fazla bilgi"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:211
+#, php-format
+msgid "Notice: You are using the Pro Trial license of %s plugin."
+msgstr "Uyarı: %s eklentisinin Pro deneme lisansını kullanıyorsunuz."
+
+#. AI-generated
+#: bws_menu/bws_functions.php:213
+msgid "Notice: You are using the Pro Trial license of plugin."
+msgstr "Uyarı: Eklentinin Pro deneme lisansını kullanıyorsunuz."
+
+#. AI-generated
+#: bws_menu/bws_functions.php:216
+msgid "The Pro Trial license will expire on"
+msgstr "Pro deneme lisansı sona erecek"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:253 bws_menu/bws_functions.php:278
+#: bws_menu/bws_functions.php:328 bws_menu/bws_functions.php:338
+#: bws_menu/bws_functions.php:596 bws_menu/bws_functions.php:629
+msgid "Close notice"
+msgstr "Bildirimi kapat"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:258
+msgid "It’s time to upgrade your"
+msgstr "Yükseltme zamanı!"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:258
+msgid "to"
+msgstr "için"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:258
+msgid "version!"
+msgstr "sürüm!"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:259
+msgid "Extend standard plugin functionality with new great options."
+msgstr "Yeni seçeneklerle standart eklenti işlevselliğini genişletin."
+
+#. AI-generated
+#: bws_menu/bws_functions.php:282
+#, php-format
+msgid ""
+"Your license key for %1$s expires on %2$s and you won't be granted TOP-"
+"PRIORITY SUPPORT or UPDATES."
+msgstr ""
+"%1$s için lisans anahtarınız %2$s tarihinde sona erecek ve ÖNEMLI DESTEK "
+"veya GÜNCELLEME'ye sahip olmayacaksınız."
+
+#. AI-generated
+#: bws_menu/bws_functions.php:300
+msgid ""
+"or higher! We do not guarantee that our plugin will work correctly. Please "
+"upgrade to WordPress latest version."
+msgstr ""
+"veya daha yüksek! Eklentinin doğru çalışması garantilenmez. Lütfen WordPress"
+" en son sürümüne yükseltin."
+
+#. AI-generated
+#: bws_menu/bws_functions.php:318
+#, php-format
+msgid "Thank you for installing %s plugin!"
+msgstr "%s eklentisini yüklediğiniz için teşekkür ederiz!"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:320
+msgid "Let's get started"
+msgstr "Başlayalım"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:321 bws_menu/bws_functions.php:354
+#: bws_menu/bws_menu.php:714 bws_menu/bws_menu.php:716
+#: includes/class-mltlngg-settings.php:31 js/editor_blocks.js:3724
+msgid "Settings"
+msgstr "Ayarlar"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:323 bws_menu/bws_menu.php:417
+#: bws_menu/class-bws-settings.php:929 bws_menu/class-bws-settings.php:1219
+#: bws_menu/class-bws-settings.php:1232 bws_menu/deprecated.php:262
+msgid "or"
+msgstr "veya"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:324 bws_menu/bws_functions.php:356
+#: includes/table.php:547
+msgid "Add New"
+msgstr "Yeni Ekle"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:343
+msgid "Thank you for installing plugins by BestWebSoft!"
+msgstr "BestWebSoft eklentilerini yüklediğiniz için teşekkür ederiz!"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:345
+msgid "More Details"
+msgstr "Daha Fazla Detay"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:346
+msgid "Less Details"
+msgstr "Daha Az Detay"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:377
+msgid "Deprecated function(-s) is used on the site here:"
+msgstr "Bu site üzerinde bu işlev(-ler) kullanılıyor:"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:395
+msgid ""
+"This function(-s) will be removed over time. Please update the product(-s)."
+msgstr ""
+"Bu işlev(-ler) zaman içinde kaldırılacak. Lütfen ürün(-ler)i güncelleyin."
+
+#. AI-generated
+#: bws_menu/bws_functions.php:591
+#, php-format
+msgid "Thank you for choosing %s plugin!"
+msgstr "%s eklentisini seçtiğiniz için teşekkür ederiz!"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:592
+msgid ""
+"If you have a feature, suggestion or idea you'd like to see in the plugin, "
+"we'd love to hear about it!"
+msgstr ""
+"Eklentide görmek istediğiniz bir özellik, öneri veya fikriniz varsa, bize "
+"iletmekten mutluluk duyarız!"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:593
+msgid "Suggest a Feature"
+msgstr "Özellik Öner"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:634
+msgid "Affiliate Program"
+msgstr "Takviye Programı"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:635
+#, php-format
+msgid "Get %s"
+msgstr "%s al"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:636
+msgid "from each BestWebSoft plugin and theme sale you refer"
+msgstr "Talep ettiğiniz her BestWebSoft eklenti ve tema satışından elde edin"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:640
+msgid "Join affiliate program"
+msgstr "Takviye programına katıl"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:644
+msgid "Promote and sell products"
+msgstr "Ürünleri tanıt ve sat"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:648
+msgid "Get commission!"
+msgstr "Komisyon kazan!"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:653
+msgid "Start Now"
+msgstr "Şimdi Başla"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:670 bws_menu/class-bws-settings.php:658
+#: bws_menu/class-bws-settings.php:663 bws_menu/class-bws-settings.php:734
+#: bws_menu/class-bws-settings.php:739
+msgid "Notice"
+msgstr "Uyarı"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:670
+msgid "The plugin's settings have been changed."
+msgstr "Eklentinin ayarları değiştirildi."
+
+#. AI-generated
+#: bws_menu/bws_functions.php:671 bws_menu/class-bws-settings.php:240
+#: bws_menu/class-bws-settings.php:268
+msgid "Save Changes"
+msgstr "Değişiklikleri Kaydet"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:693
+msgid ""
+"You can always look at premium options by checking the \"Pro Options\" in "
+"the \"Misc\" tab."
+msgstr ""
+"Premium seçeneklere bakmak için \"Misc\" sekmesindeki \"Pro Options\"i "
+"kontrol edebilirsiniz."
+
+#. AI-generated
+#: bws_menu/bws_functions.php:895
+msgid "Add BWS Shortcode"
+msgstr "BWS Kısaltma Kodu Ekle"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:896
+msgid "Add BWS Plugins Shortcode"
+msgstr "BWS Eklentiler Kısaltma Kodu Ekle"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:918
+msgid "Add shortcode"
+msgstr "Kısaltma kodu ekle"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:918
+msgid "Add BestWebSoft plugins' shortcodes using this button."
+msgstr ""
+"Bu düğmeyi kullanarak BestWebSoft eklentilerinin kısaltma kodlarını "
+"ekleyebilirsiniz."
+
+#. AI-generated
+#: bws_menu/bws_functions.php:1034 includes/class-mltlngg-settings.php:146
+#: includes/class-mltlngg-settings.php:332 includes/table.php:489
+msgid "Close"
+msgstr "Kapat"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:1127
+msgid "Are you sure you want to restore default settings?"
+msgstr "Varsayılan ayarları geri yüklemek istediğinize emin misiniz?"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:1130
+msgid "Yes, restore all settings"
+msgstr "Evet, tüm ayarları geri yükle"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:1131
+msgid "No, go back to the settings page"
+msgstr "Hayır, ayarlar sayfasına dön"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:1195
+msgid "Plugin"
+msgstr "Eklenti"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:1204
+msgid "Shortcode settings"
+msgstr "Kısayol kodu ayarları"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:1214
+msgid "The shortcode will be inserted"
+msgstr "Kısayol kodu eklenecek"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:1269
+msgid "FAQ"
+msgstr "SSS"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:1275
+msgid "For more information:"
+msgstr "Daha fazla bilgi için:"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:1276 bws_menu/bws_menu.php:518
+#: bws_menu/class-bws-settings.php:890
+msgid "Documentation"
+msgstr "Belgeler"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:1277 bws_menu/bws_menu.php:520
+#: bws_menu/class-bws-settings.php:892
+msgid "Video Instructions"
+msgstr "Video Talimatları"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:1278
+msgid "Submit a Request"
+msgstr "Bir Talep Gönderin"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:125 bws_menu/class-bws-settings.php:994
+msgid "Wrong license key"
+msgstr "Yanlış lisans anahtarı"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:147 bws_menu/class-bws-settings.php:1020
+#: bws_menu/class-bws-settings.php:1097 bws_menu/class-bws-settings.php:1136
+msgid ""
+"Something went wrong. Please try again later. If the error appears again, "
+"please contact us"
+msgstr ""
+"Bir şeyler yanlış gitti. Lütfen daha sonra tekrar deneyin. Hata tekrar "
+"görünürse, lütfen bize ulaşın"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:147 bws_menu/class-bws-settings.php:1020
+#: bws_menu/class-bws-settings.php:1097 bws_menu/class-bws-settings.php:1136
+msgid "We are sorry for inconvenience."
+msgstr "Taranmayan rahatsızlık için üzgünüz."
+
+#. AI-generated
+#: bws_menu/bws_menu.php:154 bws_menu/class-bws-settings.php:1026
+#: bws_menu/class-bws-settings.php:1142
+msgid "Wrong license key."
+msgstr "Yanlış lisans anahtarı."
+
+#. AI-generated
+#: bws_menu/bws_menu.php:156
+msgid ""
+"This license key is bound to another site. Change it via personal Client "
+"Area."
+msgstr ""
+"Bu lisans anahtarı başka bir siteye bağlı. Kişisel Müşteri Alanı "
+"aracılığıyla değiştirmelisiniz."
+
+#. AI-generated
+#: bws_menu/bws_menu.php:156
+msgid "Log in"
+msgstr "Giriş yap"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:158 bws_menu/bws_menu.php:425
+#: bws_menu/deprecated.php:174
+msgid ""
+"Unfortunately, you have exceeded the number of available tries per day."
+msgstr "Maalesef, günlük mevcut deneme limitinizi aştınız."
+
+#. AI-generated
+#: bws_menu/bws_menu.php:160
+#, php-format
+msgid ""
+"Unfortunately, Your license has expired. To continue getting top-priority "
+"support and plugin updates, you should extend it in your %s"
+msgstr ""
+"Maalesef, lisansınız sona erdi. Üst öncelikli destek ve eklenti "
+"güncellemelerini almak için %s'te uzatmalısınız."
+
+#. AI-generated
+#: bws_menu/bws_menu.php:162 bws_menu/class-bws-settings.php:1150
+msgid ""
+"Unfortunately, the Pro licence was already installed to this domain. The Pro"
+" Trial license can be installed only once."
+msgstr ""
+"Maalesef, Pro lisansı bu etki alanına zaten yüklendi. Pro deneme lisansı "
+"sadece bir kez yüklenebilir."
+
+#. AI-generated
+#: bws_menu/bws_menu.php:168 bws_menu/class-bws-settings.php:1041
+msgid "The license key is valid."
+msgstr "Lisans anahtarı geçerli."
+
+#. AI-generated
+#: bws_menu/bws_menu.php:170 bws_menu/class-bws-settings.php:1045
+msgid "Your license will expire on"
+msgstr "Lisansınızın sona erme tarihi"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:173
+msgid "Congratulations! Pro Membership license is activated successfully."
+msgstr "Tebrikler! Pro Üyelik lisansı başarıyla etkinleştirildi."
+
+#. AI-generated
+#: bws_menu/bws_menu.php:180 bws_menu/class-bws-settings.php:1160
+msgid ""
+"Something went wrong. Try again later or upload the plugin manually. We are "
+"sorry for inconvenience."
+msgstr ""
+"Bir şeyler yanlış gitti. Daha sonra tekrar deneyin veya eklentiyi el ile "
+"yükleyin. Gizlendirmek için üzgünüz."
+
+#. AI-generated
+#: bws_menu/bws_menu.php:191
+msgid "Please enter your license key."
+msgstr "Lütfen lisans anahtarınızı girin."
+
+#. AI-generated
+#: bws_menu/bws_menu.php:203
+msgid "Not set"
+msgstr "Belirtilmemiş"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:206
+msgid "On"
+msgstr "Açık"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:206
+msgid "Off"
+msgstr "Kapalı"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:207 bws_menu/bws_menu.php:208
+#: bws_menu/bws_menu.php:209 bws_menu/bws_menu.php:210
+#: bws_menu/bws_menu.php:211 bws_menu/bws_menu.php:212
+#: bws_menu/bws_menu.php:221
+msgid "N/A"
+msgstr "Uygun Değil"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:212
+msgid "Mb"
+msgstr "Mb"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:213 bws_menu/bws_menu.php:214
+#: bws_menu/bws_menu.php:215 bws_menu/bws_menu.php:219
+msgid "Yes"
+msgstr "Evet"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:213 bws_menu/bws_menu.php:214
+#: bws_menu/bws_menu.php:215 bws_menu/bws_menu.php:219
+msgid "No"
+msgstr "Hayır"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:226
+msgid "WordPress Environment"
+msgstr "WordPress Ortamı"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:228
+msgid "Home URL"
+msgstr "Ana URL"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:229
+msgid "Website URL"
+msgstr "Web Sitesi URL"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:230
+msgid "WP Version"
+msgstr "WP Sürüm"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:231
+msgid "WP Multisite"
+msgstr "WP Çoklu Site"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:232
+msgid "WP Memory Limit"
+msgstr "WP Bellek Sınırı"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:233
+msgid "Active Theme"
+msgstr "Aktif Tema"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:233 bws_menu/bws_menu.php:278
+#: bws_menu/bws_menu.php:281
+#, php-format
+msgid "by %s"
+msgstr "%s tarafından"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:237
+msgid "Server Environment"
+msgstr "Sunucu Ortamı"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:239
+msgid "Operating System"
+msgstr "İşletim Sistemi"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:240
+msgid "Server"
+msgstr "Sunucu"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:241
+msgid "PHP Version"
+msgstr "PHP Sürümü"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:242
+msgid "PHP Allow URL fopen"
+msgstr "PHP Allow URL fopen"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:243
+msgid "PHP Memory Limit"
+msgstr "PHP Bellek Sınırı"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:244
+msgid "Memory Usage"
+msgstr "Bellek Kullanımı"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:245
+msgid "PHP Max Upload Size"
+msgstr "PHP Maksimum Yükleme Boyutu"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:246
+msgid "PHP Max Post Size"
+msgstr "PHP Maksimum Gönderim Boyutu"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:247
+msgid "PHP Max Script Execute Time"
+msgstr "PHP Maksimum Betik Çalışma Süresi"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:248
+msgid "PHP Exif support"
+msgstr "PHP EXIF Destek"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:249
+msgid "PHP IPTC support"
+msgstr "PHP IPTC Destek"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:250
+msgid "PHP XML support"
+msgstr "PHP XML Destek"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:256
+msgid "Database"
+msgstr "Veritabanı"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:258
+msgid "WP DB version"
+msgstr "WP DB sürümü"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:259
+msgid "MySQL version"
+msgstr "MySQL sürümü"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:260
+msgid "SQL Mode"
+msgstr "SQL Kipi"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:264
+msgid "Active Plugins"
+msgstr "Etkin Eklentiler"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:269
+msgid "Inactive Plugins"
+msgstr "Etkin Olmayan Eklentiler"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:290
+msgid "Please enter a valid email address."
+msgstr "Lütfen geçerli bir e-posta adresi girin."
+
+#. AI-generated
+#: bws_menu/bws_menu.php:292
+#, php-format
+msgid "Email with system info is sent to %s."
+msgstr "Sistem bilgisi ile e-posta %s adresine gönderildi."
+
+#. AI-generated
+#: bws_menu/bws_menu.php:296
+msgid "Thank you for contacting us."
+msgstr "Bizi ziyaret ettiğiniz için teşekkür ederiz."
+
+#. AI-generated
+#: bws_menu/bws_menu.php:320
+msgid "Sorry, email message could not be delivered."
+msgstr "Üzgünüz, e-posta mesajı teslim edilemedi."
+
+#. AI-generated
+#: bws_menu/bws_menu.php:345 bws_menu/bws_menu.php:376
+#: bws_menu/bws_menu.php:470 bws_menu/deprecated.php:29
+msgid "Plugins"
+msgstr "Eklentiler"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:355 bws_menu/bws_menu.php:387
+#: bws_menu/bws_menu.php:790 bws_menu/deprecated.php:30
+msgid "Themes"
+msgstr "Temalar"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:364 bws_menu/bws_menu.php:398
+#: bws_menu/bws_menu.php:826
+msgid "System status"
+msgstr "Sistem durumu"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:405
+msgid "Support"
+msgstr "Destek"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:406
+msgid "Manage purchased licenses & subscriptions"
+msgstr "Satın alınan lisansları ve abonelikleri yönet"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:415
+#, php-format
+msgid "Get Access to %s+ Premium Plugins"
+msgstr "Premium Eklentilere %s+ Erişimine Sahip Olun"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:417
+msgid "Subscribe to Pro Membership"
+msgstr "Pro Üyelik'e Abone Olun"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:427 bws_menu/bws_menu.php:450
+#: bws_menu/class-bws-settings.php:946 bws_menu/deprecated.php:135
+msgid "Check license key"
+msgstr "Lisans anahtarını kontrol edin"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:436
+msgid "Enter your license key"
+msgstr "Lisans anahtarınızı girin"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:448 bws_menu/bws_menu.php:722
+#: bws_menu/bws_menu.php:731 bws_menu/class-bws-settings.php:919
+#: bws_menu/deprecated.php:172 bws_menu/deprecated.php:180
+#: bws_menu/deprecated.php:270 bws_menu/deprecated.php:283
+msgid "Activate"
+msgstr "Aktif Et"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:471
+msgid "Upload Plugin"
+msgstr "Eklenti Yükle"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:476
+#, php-format
+msgid ""
+"The plugin generated %d characters of <strong>unexpected output</strong> "
+"during activation. If you notice &#8220;headers already sent&#8221; "
+"messages, problems with syndication feeds or other issues, try deactivating "
+"or removing this plugin."
+msgstr ""
+"Eklenti, etkinleştirilirken %d karakterlik <strong>beklenmeyen "
+"çıktı</strong> üretti. Eğer &#8220;headers already sent&#8221; (başlıklar "
+"zaten gönderildi) mesajları, sentezleme beslemeleriyle ilgili sorunlar veya "
+"diğer sorunlarla karşılaşıyorsanız, bu eklentiyi devre dışı bırakmayı veya "
+"kaldırmayı deneyin."
+
+#. AI-generated
+#: bws_menu/bws_menu.php:478
+msgid ""
+"Plugin could not be activated because it triggered a <strong>fatal "
+"error</strong>."
+msgstr ""
+"Eklenti etkinleştirilemedi çünkü <strong>öldürücü bir hata</strong> "
+"tetikledi."
+
+#. AI-generated
+#: bws_menu/bws_menu.php:483
+msgid "Plugin <strong>activated</strong>."
+msgstr "Eklenti <strong>etkinleştirildi</strong>."
+
+#. AI-generated
+#: bws_menu/bws_menu.php:500
+msgid "Download Pro Plugin"
+msgstr "Pro Eklentisini İndir"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:502 bws_menu/class-bws-settings.php:873
+msgid "Your Pro plugin is ready"
+msgstr "Pro eklentiniz hazır"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:504 bws_menu/class-bws-settings.php:875
+msgid "Your plugin has been zipped, and now is ready to download."
+msgstr "Eklentiniz zip olarak sıkıştırıldı ve şimdi indirme için hazır."
+
+#. AI-generated
+#: bws_menu/bws_menu.php:507 bws_menu/class-bws-settings.php:878
+msgid "Download Now"
+msgstr "Şimdi İndir"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:511 bws_menu/class-bws-settings.php:882
+msgid "Need help installing the plugin?"
+msgstr "Eklentiyi kurmada yardıma mı ihtiyacınız var?"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:513 bws_menu/class-bws-settings.php:884
+msgid ""
+"How to install WordPress plugin from your admin Dashboard (ZIP archive)"
+msgstr ""
+"WordPress eklentisini admin panelinizden (ZIP arşivi) nasıl kurulacağını "
+"öğrenin"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:516 bws_menu/class-bws-settings.php:888
+msgid "Get Started"
+msgstr "Başla"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:522 bws_menu/class-bws-settings.php:894
+msgid "Knowledge Base"
+msgstr "Bilgi Bankası"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:525
+msgid "Licenses & Domains"
+msgstr "Lisanslar & Domains"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:530
+msgid "Client Area"
+msgstr "Müşteri Alanı"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:534
+msgid "Return to BestWebSoft Panel"
+msgstr "BestWebSoft Paneline Geri Dön"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:550 bws_menu/bws_menu.php:588
+#: bws_menu/bws_menu.php:764 includes/class-mltlngg-settings.php:299
+#: includes/table.php:587
+msgid "All"
+msgstr "Hepsi"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:559 bws_menu/bws_menu.php:813
+msgid "Installed"
+msgstr "Yüklenmiş"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:568
+msgid "Not Installed"
+msgstr "Yüklenmemiş"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:575
+msgid "Filter results"
+msgstr "Sonuçları Filtrele"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:578 bws_menu/bws_menu.php:754
+#: js/editor_blocks.js:23772 js/editor_blocks.js:23969
+#: js/editor_blocks.js:24069
+msgid "Category"
+msgstr "Kategori"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:674
+msgid "Not installed"
+msgstr "Yüklenmemiş"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:678
+msgid "Renew to get updates"
+msgstr "Güncellemek için yenile"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:681
+#, php-format
+msgid "Update to v %s"
+msgstr "v %s'ye güncelle"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:696 bws_menu/bws_menu.php:725
+msgid "Get Pro"
+msgstr "Pro sürümünü edin"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:702 bws_menu/class-bws-settings.php:207
+#: bws_menu/class-bws-settings.php:1229 includes/table.php:533
+msgid "Upgrade to Pro"
+msgstr "Pro sürümüne yükselt"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:722 bws_menu/bws_menu.php:731
+msgid "Activate this plugin"
+msgstr "Bu eklentiyi etkinleştir"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:736
+msgid "Install this plugin"
+msgstr "Bu eklentiyi yükle"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:736
+msgid "Install Now"
+msgstr "Şimdi yükle"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:749
+msgid "Nothing found. Try another criteria."
+msgstr "Hiçbir şey bulunamadı. Başka bir kriter deneyin."
+
+#. AI-generated
+#: bws_menu/bws_menu.php:802
+#, php-format
+msgid "By %s"
+msgstr "%s tarafından"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:811
+msgid "Already Installed"
+msgstr "Zaten Yüklü"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:823
+msgid "Browse More WordPress Themes"
+msgstr "Daha Fazla WordPress Teması Keşfet"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:844
+msgid "Send to support"
+msgstr "Destek'e Gönder"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:851
+msgid "Send to custom email &#187;"
+msgstr "Özelleştirilmiş e-postaya gönder &#187;"
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:179 js/editor_blocks.js:22685
+msgid "Information"
+msgstr "Bilgi"
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:194
+msgid "Inactive"
+msgstr "Etkin Değil"
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:202
+msgid "Expired"
+msgstr "Süresi Doldu"
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:205
+#, php-format
+msgid "%s day(-s) left"
+msgstr "%s gün kaldı"
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:211
+#, php-format
+msgid "Expired on %s"
+msgstr "%s tarihinde süresi doldu"
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:211
+msgid "Renew Now"
+msgstr "Şimdi Yenile"
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:213 includes/table.php:594
+msgid "Active"
+msgstr "Etkin"
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:219
+msgid "License"
+msgstr "Lisans"
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:222
+msgid "Status"
+msgstr "Durum"
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:226
+msgid "Version"
+msgstr "Sürüm"
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:373
+msgid "All plugin settings were restored."
+msgstr "Tüm eklenti ayarları geri yüklendi."
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:544 includes/class-mltlngg-settings.php:33
+msgid "Custom Code"
+msgstr "Özelleştirilmiş Kod"
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:550
+msgid ""
+"The ability to add custom code is available in the Pro version. If the Pro "
+"version is not available please contact us via Help Center"
+msgstr ""
+"Özelleştirilmiş kod eklemek için Pro sürümü gereklidir. Pro sürümü mevcut "
+"değilse, Yardım Merkezi aracılığıyla bizimle iletişime geçin."
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:561
+msgid "You do not have sufficient permissions to edit plugins for this site."
+msgstr "Bu site için eklentileri düzenleme yetkiniz yok."
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:567
+msgid "These styles will be added to the header on all pages of your site."
+msgstr "Bu stiller, sitenizin tüm sayfalarının başlığına eklenilecek."
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:571
+#, php-format
+msgid ""
+"This PHP code will be hooked to the %s Action and will be printed on front "
+"end only."
+msgstr "Bu PHP kodu %s Eylemine bağlanacak ve sadece ön yüzte yazdırılacak."
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:575
+msgid "These code will be added to the header on all pages of your site."
+msgstr "Bu kod, sitenizin tüm sayfalarına başlık bölümüne eklenecektir."
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:587
+msgid "Browsing"
+msgstr "Gözat"
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:601
+#, php-format
+msgid "Activate custom %s code."
+msgstr "Özelleştirilmiş %s kodunu etkinleştir."
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:612
+#, php-format
+msgid "Learn more about %s"
+msgstr "%s hakkında daha fazla bilgi edinin"
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:626
+msgid "Erase all custom code"
+msgstr "Tüm özelleştirilmiş kodu sil"
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:626
+msgid "Are you sure you want to delete all custom code?"
+msgstr "Tüm özelleştirilmiş kodu silmek istediğinize emin misiniz?"
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:647
+msgid "Miscellaneous Settings"
+msgstr "Çeşitli Ayarlar"
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:658 bws_menu/class-bws-settings.php:734
+#, php-format
+msgid ""
+"It is prohibited to change %1$s settings on this site in the %2$s network "
+"settings."
+msgstr ""
+"%2$s ağ ayarlarında bu site için %1$s ayarlarını değiştirmek yasaktır."
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:663 bws_menu/class-bws-settings.php:739
+#, php-format
+msgid ""
+"It is prohibited to view %1$s settings on this site in the %2$s network "
+"settings."
+msgstr ""
+"%2$s ağ ayarlarında bu site için %1$s ayarlarını görüntülemek yasaktır."
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:674
+msgid "Pro Options"
+msgstr "Pro Seçenekleri"
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:684
+msgid "Enable to display plugin Pro options."
+msgstr "Uygulama Pro seçeneklerini görüntülemek için etkinleştirin."
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:690
+msgid "Track Usage"
+msgstr "Kullanımı Takip Et"
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:700
+msgid ""
+"Enable to allow tracking plugin usage anonymously in order to make it "
+"better."
+msgstr ""
+"Uygulamayı daha iyi hale getirmek için kimlik bilgileri olmadan "
+"kullanımların takibinin yapılmasına izin vermek için etkinleştirin."
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:705
+msgid "Default Settings"
+msgstr "Varsayılan Ayarlar"
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:707
+msgid "Restore Settings"
+msgstr "Ayarları Varsayılana Döndür"
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:708
+msgid "This will restore plugin settings to defaults."
+msgstr ""
+"Bu, uygulama ayarlarının varsayılan değerlere dönmeyeceğini sağlayacaktır."
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:723
+msgid "Import / Export"
+msgstr "İçe Aktar / Dışa Aktar"
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:857 includes/class-mltlngg-settings.php:34
+msgid "License Key"
+msgstr "Lisans Anahtarı"
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:922
+#, php-format
+msgid "Enter your license key to activate %s and get premium plugin features."
+msgstr ""
+"Lisans anahtarınızı girerek %s'yi etkinleştirin ve öncelikli uygulama "
+"özelliklerine erişin."
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:925 bws_menu/class-bws-settings.php:1146
+#: bws_menu/deprecated.php:277
+msgid ""
+"Unfortunately, you have exceeded the number of available tries per day. "
+"Please, upload the plugin manually."
+msgstr ""
+"Maalesef, günlük mevcut deneme limitinizi aştınız. Lütfen uygulamayı el ile "
+"yükleyin."
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:929 bws_menu/deprecated.php:262
+#, php-format
+msgid "Start Your Free %s-Day Trial Now"
+msgstr "Ücretsiz %s-Gün Deneme Sürenizi Şimdi Başlatın"
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:948
+msgid ""
+"If necessary, you can check if the license key is correct or reenter it in "
+"the field below."
+msgstr ""
+"Gerekirse, lisans anahtarının doğru olup olmadığını kontrol edebilir veya "
+"aşağıdaki alanda yeniden girip tekrar deneyebilirsiniz."
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:959
+msgid "Manage License Settings"
+msgstr "Lisans Ayarlarını Yönet"
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:961
+msgid "Login to Client Area"
+msgstr "Müşteri Alanına Giriş Yapın"
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:963
+msgid ""
+"Manage active licenses, download BWS products, and view your payment history"
+" using BestWebSoft Client Area."
+msgstr ""
+"BestWebSoft Müşteri Alanı kullanarak etkin lisansları yönetin, BWS ürünleri "
+"indirin ve ödeme geçmişi görün."
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:987
+msgid "Security check"
+msgstr "Güvenlik kontrolü"
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:1028 bws_menu/class-bws-settings.php:1144
+msgid "This license key is bound to another site."
+msgstr "Bu lisans anahtarı başka bir siteye bağlandı."
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:1030
+msgid ""
+"This license key is valid, but Your license has expired. If you want to "
+"update our plugin in future, you should extend the license."
+msgstr ""
+"Bu lisans anahtarı geçerli, ancak lisansınız sona erdi. Gelecekte uygulamayı"
+" güncellemek isterseniz, lisansınızı uzatmalısınız."
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:1032
+msgid "Unfortunately, you have exceeded the number of available tries."
+msgstr "Maalesef, mevcut deneme hakkınızın üstüne geçtiniz."
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:1034
+msgid ""
+"Unfortunately, the Pro Trial licence was already installed to this domain. "
+"The Pro Trial license can be installed only once."
+msgstr ""
+"Maalesef, Pro Deneme lisansı bu etki alanına zaten kuruldu. Pro Deneme "
+"lisansı sadece bir kez kurulabilir."
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:1039
+msgid "The Pro Trial license key is valid."
+msgstr "Pro deneme lisans anahtarı geçerlidir."
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:1052 bws_menu/deprecated.php:157
+#, php-format
+msgid ""
+"In order to continue using the plugin it is necessary to buy a %s license."
+msgstr ""
+"%s lisansını satın almak için plugini kullanmaya devam etmek gereklidir."
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:1148
+#, php-format
+msgid ""
+"Unfortunately, Your license has expired. To continue getting top-priority "
+"support and plugin updates, you should extend it in your %s."
+msgstr ""
+"Maalesef, lisansınız sona erdi. Destek ve plugin güncellemelerini almak için"
+" %s'te uzatmanız gerekmektedir."
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:1197
+msgid "Please, enter Your license key"
+msgstr "Lütfen lisans anahtaranızı girin"
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:1212
+msgid "Need Help?"
+msgstr "Yardım mı İstersiniz?"
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:1214
+msgid "Read the Instruction"
+msgstr "Kılavuzu Okuyun"
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:1219
+msgid "Watch the Video"
+msgstr "Videoyu İzleyin"
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:1233
+msgid "Start Your Free Trial"
+msgstr "Ücretsiz Deneme Başlatın"
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:1271
+msgid "Request a Feature"
+msgstr "Bir Özellik Talep Edin"
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:1277
+#, php-format
+msgid "How can we improve %s?"
+msgstr "%s'yi nasıl geliştirebiliriz?"
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:1279
+msgid "We look forward to hear your ideas."
+msgstr "Fikirlerinizi duymaktan heyecanlandık."
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:1281
+msgid "Describe your idea"
+msgstr "Fikrinizi tanımlayın"
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:1284 bws_menu/deactivation-form.php:124
+msgid "Send website data and allow to contact me back"
+msgstr "Web sitesi verilerini gönder ve bana geri dönüş yapma izni ver"
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:1289
+msgid "Submit"
+msgstr "Gönder"
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:1290 bws_menu/deactivation-form.php:131
+msgid "Processing"
+msgstr "İşleniyor"
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:1291
+msgid "Thank you!"
+msgstr "Teşekkür ederiz!"
+
+#. AI-generated
+#: bws_menu/deactivation-form.php:26
+msgid "Need help? We are ready to answer your questions."
+msgstr "Yardım mı ihtiyacınız var? Sorularınızı cevaplamaya hazırız."
+
+#. AI-generated
+#: bws_menu/deactivation-form.php:26
+msgid "Contact Support"
+msgstr "Destekle İletişime Geçin"
+
+#. AI-generated
+#: bws_menu/deactivation-form.php:31
+msgid "The plugin is not working"
+msgstr "Eklenti çalışmıyor"
+
+#. AI-generated
+#: bws_menu/deactivation-form.php:33
+msgid "Kindly share what didn't work so we can fix it in future updates..."
+msgstr ""
+"Ne çalışmadığını paylaşın ki gelecek güncellemelerde düzeltebilelim..."
+
+#. AI-generated
+#: bws_menu/deactivation-form.php:37
+msgid "The plugin didn't work as expected"
+msgstr "Eklenti beklenen şekilde çalışmıyor"
+
+#. AI-generated
+#: bws_menu/deactivation-form.php:39
+msgid "What did you expect?"
+msgstr "Ne beklediniz?"
+
+#. AI-generated
+#: bws_menu/deactivation-form.php:43
+msgid "The plugin suddenly stopped working"
+msgstr "Eklenti birdenbire çalışmayı durdurdu"
+
+#. AI-generated
+#: bws_menu/deactivation-form.php:50
+msgid "The plugin broke my site"
+msgstr "Eklenti sitemi bozdu"
+
+#. AI-generated
+#: bws_menu/deactivation-form.php:57
+msgid "I couldn't understand how to get it work"
+msgstr "Nasıl kullanacağını anlamadım"
+
+#. AI-generated
+#: bws_menu/deactivation-form.php:64
+msgid "I found a better plugin"
+msgstr "Daha iyi bir eklenti buldum"
+
+#. AI-generated
+#: bws_menu/deactivation-form.php:66
+msgid "What's the plugin name?"
+msgstr "Eklentinin adı nedir?"
+
+#. AI-generated
+#: bws_menu/deactivation-form.php:70
+msgid ""
+"The plugin is great, but I need specific feature that you don't support"
+msgstr "Eklenti harika, ancak desteklediğiniz bir özellik gerekiyor"
+
+#. AI-generated
+#: bws_menu/deactivation-form.php:72
+msgid "What feature?"
+msgstr "Hangi özellik?"
+
+#. AI-generated
+#: bws_menu/deactivation-form.php:76
+msgid "I no longer need the plugin"
+msgstr "Artık eklentiyi ihtiyacım yok"
+
+#. AI-generated
+#: bws_menu/deactivation-form.php:82
+msgid "It's a temporary deactivation, I'm just debugging an issue"
+msgstr "Bu geçici bir pasifleştirme, sadece bir sorunu hata ayıklıyorum"
+
+#. AI-generated
+#: bws_menu/deactivation-form.php:88
+msgid "Other"
+msgstr "Diğer"
+
+#. AI-generated
+#: bws_menu/deactivation-form.php:97
+msgid "Quick Feedback"
+msgstr "Hızlı Geribildirim"
+
+#. AI-generated
+#: bws_menu/deactivation-form.php:99
+msgid "If you have a moment, please let us know why you are deactivating"
+msgstr ""
+"Eğer vakit ayırabilirseniz, lütfen neden pasifleştirmeye karar verdiniz "
+"hakkında bilgi verin"
+
+#. AI-generated
+#: bws_menu/deactivation-form.php:129
+msgid "Submit and Deactivate"
+msgstr "Gönder ve Pasifleştir"
+
+#. AI-generated
+#: bws_menu/deactivation-form.php:130
+msgid "Skip and Deactivate"
+msgstr "Atla ve Pasifleştir"
+
+#. AI-generated
+#: bws_menu/deactivation-form.php:276
+msgid "Please tell us the reason so we can improve it."
+msgstr "Lütfen nedeni belirtin böylece geliştirebiliriz."
+
+#. AI-generated
+#: bws_menu/deprecated.php:31
+msgid "System Status"
+msgstr "Sistem Durumu"
+
+#. AI-generated
+#: bws_menu/deprecated.php:131
+msgid ""
+"If necessary, you can check if the license key is correct or reenter it in "
+"the field below. You can find your license key on your personal page - "
+"Client Area - on our website"
+msgstr ""
+"Eğer gerekliyse, lütfen aşağıdaki alanda lisans anahtarınızın doğru olup "
+"olmadığını kontrol edin veya yeniden girin. Lisans anahtaranızı kişisel "
+"sayfanızda - Müşteri Alanı - web sitemizde bulabilirsiniz"
+
+#. AI-generated
+#: bws_menu/deprecated.php:131
+msgid ""
+"(your username is the email address specified during the purchase). If "
+"necessary, please submit \"Lost your password?\" request."
+msgstr ""
+"(kullanıcı adınız satın alma sırasında belirtilen e-posta adresidir). "
+"Gerekliyse, lütfen \"Parolanızı mi unuttunuz?\" talebi gönderin."
+
+#. AI-generated
+#: bws_menu/deprecated.php:157
+msgid "After that, you can activate it by entering your license key."
+msgstr "Bunun ardından, lisans anahtarınızı girerek etkinleyebilirsiniz."
+
+#. AI-generated
+#: bws_menu/deprecated.php:160 bws_menu/deprecated.php:255
+msgid "License key can be found in the"
+msgstr "Lisans anahtarı şu yerde bulunabilir:"
+
+#. AI-generated
+#: bws_menu/deprecated.php:162 bws_menu/deprecated.php:257
+msgid "(your username is the email address specified during the purchase)."
+msgstr ""
+"(kullanıcı adınız, satın alma sırasında belirtilen e-posta adresidir)."
+
+#. AI-generated
+#: bws_menu/deprecated.php:189
+msgid ""
+"Congratulations! The Pro license of the plugin is activated successfully."
+msgstr "Tebrikler! Eklentinin Pro lisansı başarıyla etkinleştirildi."
+
+#. AI-generated
+#: bws_menu/deprecated.php:191 bws_menu/deprecated.php:235
+msgid "Please, go to"
+msgstr "Lütfen gidin"
+
+#. AI-generated
+#: bws_menu/deprecated.php:191 bws_menu/deprecated.php:235
+msgid "the setting page"
+msgstr "ayarlara"
+
+#. AI-generated
+#: bws_menu/deprecated.php:209
+msgid "Restore all plugin settings to defaults"
+msgstr "Tüm eklenti ayarlarını varsayılan değerlere geri yükle"
+
+#. AI-generated
+#: bws_menu/deprecated.php:211
+msgid "Restore settings"
+msgstr "Ayarları geri yükle"
+
+#. AI-generated
+#: bws_menu/deprecated.php:233
+msgid ""
+"Congratulations! Pro version of the plugin is  installed and activated "
+"successfully."
+msgstr ""
+"Tebrikler! Eklentinin Pro sürümü başarıyla kuruldu ve etkinleştirildi."
+
+#. AI-generated
+#: bws_menu/deprecated.php:244
+msgid "Show Pro features"
+msgstr "Pro özelliklerini göster"
+
+#. AI-generated
+#: bws_menu/deprecated.php:251
+msgid "Enter your license key to install and activate"
+msgstr "Lisans anahtarınızı girin ve etkinleştirin"
+
+#. AI-generated
+#: bws_menu/deprecated.php:253
+msgid "version of the plugin."
+msgstr "eklenti sürümü."
+
+#. AI-generated
+#: bws_menu/product_list.php:13
+msgid "Admin Tools"
+msgstr "Yönetim Araçları"
+
+#. AI-generated
+#: bws_menu/product_list.php:14
+msgid "Content"
+msgstr "İçerik"
+
+#. AI-generated
+#: bws_menu/product_list.php:15
+msgid "eCommerce"
+msgstr "eCommerce"
+
+#. AI-generated
+#: bws_menu/product_list.php:16
+msgid "Marketing"
+msgstr "Pazarlama"
+
+#. AI-generated
+#: bws_menu/product_list.php:17
+msgid "Navigation"
+msgstr "Navigasyon"
+
+#. AI-generated
+#: bws_menu/product_list.php:18 includes/class-mltlngg-settings.php:273
+msgid "Recommended"
+msgstr "Önerilen"
+
+#. AI-generated
+#: bws_menu/product_list.php:19
+msgid "Security"
+msgstr "Güvenlik"
+
+#. AI-generated
+#: bws_menu/product_list.php:20
+msgid "SEO"
+msgstr "SEO"
+
+#. AI-generated
+#: bws_menu/product_list.php:27
+msgid ""
+"Detects adblocks and displays a non-closable popup banner asking users to "
+"turn off their adblocker."
+msgstr ""
+"Reklam engelleyicileri tespit eder ve kullanıcıların reklam "
+"engelleyicilerini kapatmalarını isteyen kapatılamaz bir popup penceresi "
+"görüntüler."
+
+#. AI-generated
+#: bws_menu/product_list.php:39
+msgid "Give a birth for your bike rental and booking WordPress website."
+msgstr "Bisiklet kiralama ve rezervasyon WordPress web siteminizi başlatın."
+
+#. AI-generated
+#: bws_menu/product_list.php:51
+msgid "Best secure captcha plugin to protect your WordPress forms."
+msgstr "WordPress formlarınızı korumak için en güvenli captcha eklentisi."
+
+#. AI-generated
+#: bws_menu/product_list.php:61
+msgid ""
+"Allow customers to reach you using secure contact form plugin any website "
+"must have."
+msgstr ""
+"Güvenli iletişim formu eklentisini kullanarak müşterilerinizin size "
+"ulaşmasını sağlayın. Her website bu eklentiyi sahip olmalı."
+
+#. AI-generated
+#: bws_menu/product_list.php:71
+msgid ""
+"Add custom post types and taxonomies to WordPress website search results."
+msgstr ""
+"WordPress web sitemizin arama sonuçlarına özel gönderi tiplerini ve "
+"taksonomilerini ekleyin."
+
+#. AI-generated
+#: bws_menu/product_list.php:81
+msgid ""
+"Get latest error log messages to diagnose website problems. Define and fix "
+"issues faster."
+msgstr ""
+"Web sitenizin sorunlarını tanılamak için en son hata günlüğü mesajlarına "
+"erişin. Sorunları daha hızlı tanımlayın ve çözün."
+
+#. AI-generated
+#: bws_menu/product_list.php:88
+msgid ""
+"Add beautiful galleries, albums & images to your WordPress website in a few "
+"clicks."
+msgstr ""
+"WordPress web siteminize güzel galeriler, albümler ve resimleri birkaç "
+"tıklamayla ekleyin."
+
+#. AI-generated
+#: bws_menu/product_list.php:98
+msgid ""
+"Stronger security solution which protects your WordPress website from hacks "
+"and unauthorized login attempts."
+msgstr ""
+"WordPress web sitenizi kırılardan ve yetkisiz giriş denemelerinden korumak "
+"için daha güçlü bir güvenlik çözümü."
+
+#. AI-generated
+#: bws_menu/product_list.php:108
+msgid "Protect WordPress website forms from spam entries with reCaptcha."
+msgstr ""
+"reCaptcha ile WordPress web sitenizin formlarını spam girdilerinden koruyun."
+
+#. AI-generated
+#: bws_menu/product_list.php:118
+msgid ""
+"Generate and add XML sitemap to WordPress website. Help search engines index"
+" your blog."
+msgstr ""
+"WordPress web siteminize XML sitemap oluşturun ve ekleyin. Arama "
+"motorlarının blogunuzu dizine almasına yardımcı olun."
+
+#. AI-generated
+#: bws_menu/product_list.php:128
+msgid ""
+"Protect WordPress website – allow and deny access for certain IP addresses, "
+"hostnames, etc."
+msgstr ""
+"WordPress web sitesini koruyun – belirli IP adresleri, ana bilgisayar "
+"isimleri vb. için erişimi izin verin veya reddedin."
+
+#. AI-generated
+#: bws_menu/product_list.php:138
+msgid ""
+"Protect WordPress website against brute force attacks. Limit rate of login "
+"attempts."
+msgstr ""
+"WordPress web sitesini zorla giriş saldırıları karşısında koruyun. Giriş "
+"deneme hızını sınırlayın."
+
+#. AI-generated
+#: bws_menu/product_list.php:148
+msgid ""
+"Add LinkedIn Share and Follow buttons to WordPress posts, pages and widgets."
+" 5 plugins included – profile, insider, etc."
+msgstr ""
+"WordPress gönderilerine, sayfalarına ve젯에 LinkedIn paylaşım ve takip "
+"düğmeleri ekleyin. 5 eklenti dahil – profil, insider vb."
+
+#. AI-generated
+#: bws_menu/product_list.php:168
+msgid ""
+"Add customizable pagination to WordPress website. Split long content to "
+"multiple pages for better navigation."
+msgstr ""
+"WordPress web sitesine özelleştirilebilir bir sayfalama ekleyin. Uzun "
+"içerikleri daha iyi navigasyon için birden çok sayfaya bölmek için."
+
+#. AI-generated
+#: bws_menu/product_list.php:178
+msgid ""
+"Generate PDF files and print WordPress posts/pages. Customize document "
+"header/footer styles and appearance."
+msgstr ""
+"WordPress gönderilerini/sayfalarını PDF dosyaları olarak oluşturun ve "
+"yazdırın. Belge başlığı/alt başlığı stillerini ve görünümünü özelleştirin."
+
+#. AI-generated
+#: bws_menu/product_list.php:188
+msgid ""
+"Add extra fields to default WordPress user profile. The easiest way to "
+"create and manage additional custom values."
+msgstr ""
+"Varsayılan WordPress kullanıcı profiline ekstra alanlar ekleyin. Ekstra özel"
+" değerleri oluşturmak ve yönetmek için en kolay yoldur."
+
+#. AI-generated
+#: bws_menu/product_list.php:198
+msgid ""
+"Add customizable quotes and tips blocks to WordPress posts, pages and "
+"widgets."
+msgstr ""
+"WordPress gönderilerine, sayfalarına ve젯lere özelleştirilebilir alıntılar ve"
+" ipuçları blokları ekleyin."
+
+#. AI-generated
+#: bws_menu/product_list.php:205
+msgid ""
+"Automatically check and update WordPress website core with all installed "
+"plugins and themes to the latest versions."
+msgstr ""
+"WordPress web sitesinin çekirdeğini, tüm yüklü eklentileri ve temaslarını en"
+" son sürümlere otomatik olarak kontrol edin ve güncelleyin."
+
+#. AI-generated
+#: bws_menu/product_list.php:215
+msgid ""
+"Powerful user role management plugin for WordPress website. Create, edit, "
+"copy, and delete user roles."
+msgstr ""
+"WordPress web sitesi için güçlü kullanıcı rolü yönetimi eklentisi. Kullanıcı"
+" rollerini oluşturun, düzenleyin, kopyalayın ve silin."
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:32
+msgid "Misc"
+msgstr "Çeşitli"
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:54
+msgid "Drop-down list (flag + title)"
+msgstr "Açılır liste (bayrak + başlık)"
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:55
+msgid "Drop-down list (title)"
+msgstr "Açılır liste (başlık)"
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:56
+msgid "Drop-down list (flag)"
+msgstr "Açılır liste (bayrak)"
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:57
+msgid "List (flag + title)"
+msgstr "Liste (bayrak + başlık)"
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:58
+msgid "List (title)"
+msgstr "Liste (başlık)"
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:59
+msgid "List (short title)"
+msgstr "Liste (kısa başlık)"
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:60 includes/table.php:58
+msgid "Flag"
+msgstr "Bayrak"
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:61
+msgid "Google Auto Translate (drop-down only)"
+msgstr "Google Otomatik Çeviri (sadece açılır liste)"
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:62
+msgid "Google Auto Translate (horizontal)"
+msgstr "Google Otomatik Çeviri (yatay)"
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:63
+msgid "Google Auto Translate (vertical)"
+msgstr "Google Otomatik Çeviri (dikey)"
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:110 includes/table.php:426
+msgid "Settings saved."
+msgstr "Ayarlar kaydedildi."
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:122
+msgid "Multilanguage Settings"
+msgstr "Çok Dilli Ayarlar"
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:127
+msgid "Google Auto Translate"
+msgstr "Google Otomatik Çeviri"
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:129
+msgid ""
+"Enable to activate webpages auto translate. When google auto translate is "
+"enabled, a Google language switcher is displayed on the page allowing "
+"visitors to translate the page content automatically."
+msgstr ""
+"Web sayfalarını otomatik çevirmek için etkinleştirin. Google otomatik "
+"çevirisi etkinleştirildiğinde, ziyaretçilere sayfa içeriğini otomatik olarak"
+" çevirmelerine izin veren bir Google dil değiştirici sayfada görüntülenir."
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:133
+msgid "Default Language Switcher Type (for shortcode only)"
+msgstr "Varsayılan Dil Değiştirici Türü (sadece kısa kod için)"
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:150
+msgid "Switch Language Automatically"
+msgstr "Dili Otomatik Değiştir"
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:152
+msgid ""
+"Enable to identify user IP and switch website language automatically based "
+"on the location."
+msgstr ""
+"Kullanıcının IP adresini belirlemek ve konumuna göre web sitesi dilini "
+"otomatik olarak değiştirmek için etkinleştirin."
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:156
+msgid "Slug Position in the URL"
+msgstr "URL'deki Yol Pozisyonu"
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:181
+msgid "Before"
+msgstr "Önce"
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:197
+msgid "After"
+msgstr "Sonra"
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:208
+msgid "Permalink Translation"
+msgstr "Yalın Bağlantı Çevirisi"
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:210
+msgid ""
+"Enable to translate pages, posts, and custom posts slugs in different "
+"languages."
+msgstr ""
+"Sayfalar, gönderiler ve özel gönderi slüglarını farklı dillerde çevirmek "
+"için etkinleştirin."
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:220
+msgid "Default Language Slug"
+msgstr "Varsayılan Dil Slugi"
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:222
+msgid "Enable to show default language slug in the URL."
+msgstr "URL'de varsayılan dil slugunu göstermek için etkinleştirin."
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:226
+msgid "WordPress Language"
+msgstr "WordPress Dili"
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:228
+msgid ""
+"Enable to switch WordPress language automatically when the language is "
+"changed in the front-end. Installed WordPress language packs are required. "
+"To install a new language simply go to the Settings > General and choose it "
+"in the Site Language option."
+msgstr ""
+"Dil front-end'te değiştirildiğinde WordPress dilini otomatik olarak "
+"değiştirmek için etkinleştirin. kurulu WordPress dil paketleri gereklidir. "
+"Yeni bir dili yüklemek için Ayarlar > Genel'e gidin ve Site Dili seçeneğinde"
+" onu seçin."
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:232
+msgid "Open Graph Markup"
+msgstr "Open Graph İşaretleme"
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:238
+#, php-format
+msgid "Enable to add the ability to translate %s."
+msgstr "Bu özelliği çevirmek için etkinleştirin %s."
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:239
+msgid "open graph meta tags"
+msgstr "açık graf meta etiketleri"
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:242
+#, php-format
+msgid ""
+"This option automatically adds metadata for each language in the %s section."
+" Facebook and other social networks use this data when your pages are "
+"shared."
+msgstr ""
+"Bu seçenek her dil için otomatik olarak %s bölümünde meta veri ekler. "
+"Facebook ve diğer sosyal ağlar sayfanız paylaşıldığında bu veriyi kullanır."
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:250
+msgid "Hreflang Attribute"
+msgstr "Hreflang Özniteliği"
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:252
+#, php-format
+msgid ""
+"Enable to add hreflang attribute used by search engines and display the "
+"correct language or regional URL in search results. This option inserts "
+"automatically the respective link for each language within the %s section."
+msgstr ""
+"Arama motorları tarafından kullanılan ve arama sonuçlarında doğru dil veya "
+"bölgesel URL'yi gösteren hreflang özniteliğini eklemek için etkinleştirin. "
+"Bu seçenek her dil için uygun bağlantıları otomatik olarak %s bölümüne "
+"ekler."
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:256
+msgid "Translate Menu"
+msgstr "Menüyü Çevir"
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:258
+#, php-format
+msgid ""
+"Enable to translation for the created menu on the page %s (only Pages, "
+"Posts, Categories, only if a translation has been made for the corresponding"
+" objects)"
+msgstr ""
+"Oluşturulan menüyü sayfa %s üzerinde çevirmek için etkinleştirin (yalnızca "
+"Sayfalar, Gönderiler, Kategoriler, karşılık gelen nesnelere çeviri "
+"yapılmışsa)"
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:258
+msgid "Menus"
+msgstr "Menüler"
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:263
+msgid "Translation Saving Mode for Classic Editor"
+msgstr "Klasik Editör İçin Çeviri Kaydetme Modu"
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:268 js/editor_blocks.js:5347
+#: js/editor_blocks.js:6023 js/editor_blocks.js:6035 js/editor_blocks.js:6047
+msgid "Auto"
+msgstr "Otomatik"
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:268
+msgid ""
+"If this option is selected, there may be a problem with custom post types."
+msgstr ""
+"Bu seçenek seçildiğinde, özel gönderi tipleriyle ilgili bir sorun olabilir."
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:273
+msgid "Manual (Save Changes button)"
+msgstr "Manuel (Değişiklikleri Kaydet düğmesi)"
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:276
+msgid ""
+"Enable Manual mode if you have some problems with translations saving using "
+"Auto mode."
+msgstr ""
+"Otomatik mod kullanırken çeviri kaydetmeyle ilgili bazı sorunlar varsa, "
+"Manüel modu etkinleştirin."
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:281
+msgid "Default Search by"
+msgstr "Varsayılan Arama"
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:285
+msgid "Current language"
+msgstr "Mevcut dil"
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:289
+msgid "All active languages"
+msgstr "Tüm etkin diller"
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:295
+msgid "Enable translate for"
+msgstr "Çeviriyi etkinleştir"
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:336
+msgid "Import Database"
+msgstr "Veritabanını içe aktar"
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:340
+#, php-format
+msgid ""
+"This option is common to all subdomains.%sWe recommend you do not change "
+"this option without the consent of the administrator of your network."
+msgstr ""
+"Bu seçenek tüm alt alan adları için ortaktır.%sYöneticinizin onayı olmadan "
+"bu seçeneği değiştirmemenizi öneririz."
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:342
+#, php-format
+msgid "Please upload the files manually using the following link %s."
+msgstr "Lütfen aşağıdaki bağlantı kullanarak dosyaları el ile yükleyin %s."
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:347
+msgid "Import Now"
+msgstr "Şimdi İçe Aktar"
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:350
+msgid ""
+"Receive an information about each IP address, and to which country it "
+"belongs to."
+msgstr ""
+"Her IP adresi hakkında bilgi almak ve bu IP'nin hangi ülkeye ait olduğunu "
+"öğrenmek için."
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:353
+msgid "Follow this instruction to download or update the country table"
+msgstr "Ülke tablosunu indirmek veya güncellemek için bu talimatları izleyin"
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:353
+msgid "How to import or update the Country Table"
+msgstr "Ülke Tablosunu Nasıl İçe Aktarabilir veya Güncelleyebilirsiniz"
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:388
+msgid "Language Switcher"
+msgstr "Dil Değiştirici"
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:391
+msgid "Add \"Multilanguage Switcher\" to a widget."
+msgstr "\"Çoklu Dil Değiştirici\" widget'e ekleyin."
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:391
+msgid "Navigate to Widgets"
+msgstr "Widgetlara gidin"
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:392
+msgid "Add \"Multilanguage Switcher\" to a menu."
+msgstr "\"Çoklu Dil Değiştirici\" menüye ekleyin."
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:392
+msgid "Navigate to Menus"
+msgstr "Menülere gidin"
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:393
+msgid ""
+"Add a language switcher to your posts, pages or custom post types by using "
+"the following shortcode:"
+msgstr ""
+"Aşağıdaki kısa kodu kullanarak gönderilerinize, sayfalarınıza veya özel "
+"gönderi türlerinize dil değiştirici ekleyin:"
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:395
+msgid ""
+"Add a language switcher to PHP template files by using the following code"
+msgstr ""
+"Aşağıdaki kodu kullanarak PHP şablon dosyalarına dil değiştirici ekleyin"
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:411
+msgid "Please enable JavaScript in your browser."
+msgstr "Lütfen tarayıcınızda JavaScript'i etkinleştirin."
+
+#. AI-generated
+#: includes/table.php:24
+msgid "language"
+msgstr "dil"
+
+#. AI-generated
+#: includes/table.php:25
+msgid "languages"
+msgstr "diller"
+
+#. AI-generated
+#: includes/table.php:56 includes/table.php:441 js/editor_blocks.js:9195
+#: js/editor_blocks.js:22040 js/editor_blocks.js:22047
+#: js/editor_blocks.js:22844 js/editor_blocks.js:22938
+#: js/editor_blocks.js:23772 js/editor_blocks.js:23980
+#: js/editor_blocks.js:24104 js/editor_blocks.js:25318
+#: js/editor_blocks.js:25323 js/editor_blocks.js:25328
+#: js/editor_blocks.js:26199 js/editor_blocks.js:26360
+#: js/editor_blocks.js:26677 js/editor_blocks.js:26703
+#: js/editor_blocks.js:26784 js/editor_blocks.js:26917
+#: js/editor_blocks.js:26922 js/editor_blocks.js:26927
+#: js/editor_blocks.js:27179 js/editor_blocks.js:27878
+#: js/editor_blocks.js:27957
+msgid "Title"
+msgstr "Başlık"
+
+#. AI-generated
+#: includes/table.php:57 includes/table.php:493
+msgid "URL Slug"
+msgstr "URL Yolağı"
+
+#. AI-generated
+#: includes/table.php:59 includes/table.php:479
+msgid "Order"
+msgstr "Sıra"
+
+#. AI-generated
+#: includes/table.php:88 includes/table.php:447 includes/table.php:457
+#: js/editor_blocks.js:2359 js/editor_blocks.js:5304 js/editor_blocks.js:5334
+#: js/editor_blocks.js:5346 js/editor_blocks.js:5507 js/editor_blocks.js:5518
+#: js/editor_blocks.js:5896 js/editor_blocks.js:5926 js/editor_blocks.js:5956
+#: js/editor_blocks.js:5986 js/editor_blocks.js:5998 js/editor_blocks.js:6010
+#: js/editor_blocks.js:6022 js/editor_blocks.js:6034 js/editor_blocks.js:6046
+#: js/editor_blocks.js:17790 js/editor_blocks.js:23806
+msgid "Default"
+msgstr "Varsayılan"
+
+#. AI-generated
+#: includes/table.php:93 js/editor_blocks.js:5018
+msgid "Edit"
+msgstr "Düzenle"
+
+#. AI-generated
+#: includes/table.php:100 includes/table.php:114 includes/table.php:125
+msgid "Enable"
+msgstr "Etkinleştir"
+
+#. AI-generated
+#: includes/table.php:102 includes/table.php:115 includes/table.php:120
+msgid "Disable"
+msgstr "Devre Dışı Bırak"
+
+#. AI-generated
+#: includes/table.php:104 includes/table.php:116 includes/table.php:121
+#: includes/table.php:126 js/editor_blocks.js:15855
+msgid "Delete"
+msgstr "Sil"
+
+#. AI-generated
+#: includes/table.php:271 includes/table.php:546
+msgid "Languages"
+msgstr "Diller"
+
+#. AI-generated
+#: includes/table.php:317
+msgid "Language added"
+msgstr "Dil eklendi"
+
+#. AI-generated
+#: includes/table.php:319
+msgid "Incorrect language data."
+msgstr "Yanlış dil verisi."
+
+#. AI-generated
+#: includes/table.php:388
+#, php-format
+msgid "Error: File size > %s."
+msgstr "Hata: Dosya boyutu > %s."
+
+#. AI-generated
+#: includes/table.php:390
+msgid "Error: Invalid file type."
+msgstr "Hata: Geçersiz dosya türü."
+
+#. AI-generated
+#: includes/table.php:402
+msgid "Error: Failed to move file."
+msgstr "Hata: Dosya taşınamadı."
+
+#. AI-generated
+#: includes/table.php:405
+#, php-format
+msgid "Error: Image width and height should not exceed %s."
+msgstr "Hata: Görüntü genişliği ve yüksekliği %s değerini aşmamalıdır."
+
+#. AI-generated
+#: includes/table.php:409
+msgid "Uploading Error: Check image properties."
+msgstr "Yükleme Hatası: Görüntü özelliklerini kontrol edin."
+
+#. AI-generated
+#: includes/table.php:430
+msgid "Edit Language"
+msgstr "Dili Düzenle"
+
+#. AI-generated
+#: includes/table.php:449
+msgid "Enable to use it as a default language."
+msgstr "Varsayılan dil olarak kullanmak için etkinleştirin."
+
+#. AI-generated
+#: includes/table.php:453
+msgid "Flag Image"
+msgstr "Bayrak Resmi"
+
+#. AI-generated
+#: includes/table.php:460 js/editor_blocks.js:5352 js/editor_blocks.js:6028
+#: js/editor_blocks.js:6040 js/editor_blocks.js:6052
+msgid "Custom"
+msgstr "Özel"
+
+#. AI-generated
+#: includes/table.php:467
+msgid "Current flag"
+msgstr "Mevcut bayrak"
+
+#. AI-generated
+#: includes/table.php:475
+#, php-format
+msgid ""
+"Upload image of %1$s maximum dimensions in JPG, JPEG or PNG formats (maximum"
+" file size - %2$s)."
+msgstr ""
+"JPG, JPEG veya PNG biçimlerinde %1$s maksimum boyutlu bir resim yükle "
+"(maksimum dosya boyutu - %2$s)."
+
+#. AI-generated
+#: includes/table.php:519
+msgid "Site Title"
+msgstr "Site Başlığı"
+
+#. AI-generated
+#: includes/table.php:525
+msgid "Tagline"
+msgstr "Başlık"
+
+#. AI-generated
+#: includes/table.php:540
+msgid "Save changes"
+msgstr "Değişiklikleri Kaydet"
+
+#. AI-generated
+#: includes/table.php:557
+msgid "You have the same order for two or more languages."
+msgstr "İki veya daha fazla dil için aynı sıraya sahipsiniz."
+
+#. AI-generated
+#: includes/table.php:601 js/editor_blocks.js:11225
+msgid "Disabled"
+msgstr "Devre Dışı"
+
+#. AI-generated
+#: includes/table.php:647
+msgctxt "plural"
+msgid "enabled"
+msgstr "etkinleştirilmiş"
+
+#. AI-generated
+#: includes/table.php:647
+msgctxt "singular"
+msgid "enabled"
+msgstr "etkinleştirildi"
+
+#. AI-generated
+#: includes/table.php:664
+msgctxt "plural"
+msgid "disabled"
+msgstr "devre dışı"
+
+#. AI-generated
+#: includes/table.php:664
+msgctxt "singular"
+msgid "disabled"
+msgstr "devre dışı"
+
+#. AI-generated
+#: includes/table.php:680
+msgctxt "plural"
+msgid "deleted"
+msgstr "silindi"
+
+#. AI-generated
+#: includes/table.php:680
+msgctxt "singular"
+msgid "deleted"
+msgstr "silindi"
+
+#. AI-generated
+#: includes/table.php:684
+msgid "Unknown action"
+msgstr "Bilinmeyen eylem"
+
+#. AI-generated
+#: includes/table.php:708
+msgid "Choose a language"
+msgstr "Bir dil seçin"
+
+#. AI-generated
+#: includes/table.php:712
+msgid "Choose language from list below"
+msgstr "Aşağıdaki listeden bir dil seçin"
+
+#. AI-generated
+#: includes/table.php:730
+#, php-format
+msgid ""
+"In order to add a language that is not in the list use %1$s the instruction."
+" %2$s"
+msgstr "%1$s talimatını kullanarak listede olmayan bir dili ekleyin. %2$s"
+
+#. AI-generated
+#: includes/table.php:738 js/gutenberg-script.js:150
+msgid "Add Language"
+msgstr "Dil Ekle"
+
+#. AI-generated
+#: js/editor_blocks.js:899 js/editor_blocks.js:13382 js/editor_blocks.js:24602
+#: js/editor_blocks.js:24982 js/editor_blocks.js:25390
+#: js/editor_blocks.js:25395 js/editor_blocks.js:25400
+#: js/editor_blocks.js:25780 js/editor_blocks.js:27199
+msgid "Button text"
+msgstr "Buton metni"
+
+#. AI-generated
+#: js/editor_blocks.js:1288
+msgid "Facebook"
+msgstr "Facebook"
+
+#. AI-generated
+#: js/editor_blocks.js:1292
+msgid "Twitter"
+msgstr "Twitter"
+
+#. AI-generated
+#: js/editor_blocks.js:1296
+msgid "Instagram"
+msgstr "Instagram"
+
+#. AI-generated
+#: js/editor_blocks.js:1300
+msgid "Pinterest"
+msgstr "Pinterest"
+
+#. AI-generated
+#: js/editor_blocks.js:1304
+msgid "LinkedIn"
+msgstr "LinkedIn"
+
+#. AI-generated
+#: js/editor_blocks.js:1308
+msgid "YouTube"
+msgstr "YouTube"
+
+#. AI-generated
+#: js/editor_blocks.js:1312
+msgid "Email"
+msgstr "E-posta"
+
+#. AI-generated
+#: js/editor_blocks.js:1714
+msgid ""
+"Description for this block. You can use this space for describing your "
+"block."
+msgstr ""
+"Bu bloğun açıklaması. Bu alanı bloğunuzu tanımlamak için kullanabilirsiniz."
+
+#. AI-generated
+#: js/editor_blocks.js:1714
+msgid ""
+"Description for this block. Use this space for describing your block. Any "
+"text will do."
+msgstr ""
+"Bu bloğun açıklaması. Bu alanı bloğunuzu tanımlamak için kullanın. Herhangi "
+"bir metin yeterlidir."
+
+#. AI-generated
+#: js/editor_blocks.js:2074
+msgid "URL"
+msgstr "URL"
+
+#. AI-generated
+#: js/editor_blocks.js:2077
+msgid "Opens in new tab"
+msgstr "Yeni sekmede açılır"
+
+#. AI-generated
+#: js/editor_blocks.js:2079 js/editor_blocks.js:6390
+msgid "Nofollow link"
+msgstr "Nofollow bağlantısı"
+
+#. AI-generated
+#: js/editor_blocks.js:2111
+msgid "Search or type url"
+msgstr "Arama veya URL yazın"
+
+#. AI-generated
+#: js/editor_blocks.js:2157
+msgid "(current %s: %s)"
+msgstr "(mevcut %s: %s)"
+
+#. AI-generated
+#: js/editor_blocks.js:2173 js/editor_blocks.js:15906
+msgid "Untitled Color"
+msgstr "Başlık Yok Renk"
+
+#. AI-generated
+#: js/editor_blocks.js:2206 js/editor_blocks.js:5525 js/editor_blocks.js:6462
+#: js/editor_blocks.js:6866
+msgid "None"
+msgstr "Hiçbiri"
+
+#. AI-generated
+#: js/editor_blocks.js:2208 js/editor_blocks.js:5509 js/editor_blocks.js:6524
+#: js/editor_blocks.js:15067 js/editor_blocks.js:28417
+#: js/editor_blocks.js:28910
+msgid "Normal"
+msgstr "Normal"
+
+#. AI-generated
+#: js/editor_blocks.js:2209
+msgid "Multiply"
+msgstr "Çarpım"
+
+#. AI-generated
+#: js/editor_blocks.js:2211
+msgid "Screen"
+msgstr "Ekran"
+
+#. AI-generated
+#: js/editor_blocks.js:2212
+msgid "Overlay"
+msgstr "Kaplamalı"
+
+#. AI-generated
+#: js/editor_blocks.js:2214
+msgid "Darken"
+msgstr "Karanlıklaştırmak"
+
+#. AI-generated
+#: js/editor_blocks.js:2215
+msgid "Lighten"
+msgstr "Aydınlatmak"
+
+#. AI-generated
+#: js/editor_blocks.js:2217
+msgid "Color Dodge"
+msgstr "Renk Dodge"
+
+#. AI-generated
+#: js/editor_blocks.js:2218
+msgid "Color Burn"
+msgstr "Renk Yanma"
+
+#. AI-generated
+#: js/editor_blocks.js:2220
+msgid "Hard Light"
+msgstr "Sert Işık"
+
+#. AI-generated
+#: js/editor_blocks.js:2221
+msgid "Soft Light"
+msgstr "Yumuşak Işık"
+
+#. AI-generated
+#: js/editor_blocks.js:2223
+msgid "Difference"
+msgstr "Fark"
+
+#. AI-generated
+#: js/editor_blocks.js:2224
+msgid "Exclusion"
+msgstr "Dışlama"
+
+#. AI-generated
+#: js/editor_blocks.js:2226
+msgid "Hue"
+msgstr "Ton"
+
+#. AI-generated
+#: js/editor_blocks.js:2227
+msgid "Saturation"
+msgstr "Doğrultuculuk"
+
+#. AI-generated
+#: js/editor_blocks.js:2229 js/editor_blocks.js:18789
+#: js/editor_blocks.js:18861 js/editor_blocks.js:20945
+#: js/editor_blocks.js:21549 js/editor_blocks.js:22092
+#: js/editor_blocks.js:22116 js/editor_blocks.js:24091
+#: js/editor_blocks.js:27916 js/editor_blocks.js:29412
+msgid "Color"
+msgstr "Renk"
+
+#. AI-generated
+#: js/editor_blocks.js:2230
+msgid "Luminosity"
+msgstr "Parlaklık"
+
+#. AI-generated
+#: js/editor_blocks.js:2232
+msgid "Initial"
+msgstr "Başlangıç"
+
+#. AI-generated
+#: js/editor_blocks.js:2233
+msgid "Inherit"
+msgstr "Miras Al"
+
+#. AI-generated
+#: js/editor_blocks.js:2235
+msgid "Unset"
+msgstr "Kaldır"
+
+#. AI-generated
+#: js/editor_blocks.js:2240
+msgid "Mix Blend Mode"
+msgstr "Karışım Karşılıyor Modu"
+
+#. AI-generated
+#: js/editor_blocks.js:2241
+msgid "Not supported in all browsers."
+msgstr "Tüm tarayıcılarda desteklenmemektedir."
+
+#. AI-generated
+#: js/editor_blocks.js:2295
+msgid "preview"
+msgstr "ön izleme"
+
+#. AI-generated
+#: js/editor_blocks.js:2327
+msgid "Describe the purpose of the image"
+msgstr "Görüntünün amacını tanımlayın"
+
+#. AI-generated
+#: js/editor_blocks.js:2327
+msgid "Leave empty if the image is purely decorative."
+msgstr "Görüntünün sadece dekoratif olması durumunda boş bırakın."
+
+#. AI-generated
+#: js/editor_blocks.js:2329
+msgid "Alt Text (Alternative Text)"
+msgstr "Alternatif Metin (Alt Text)"
+
+#. AI-generated
+#: js/editor_blocks.js:2363 js/editor_blocks.js:20480
+msgid "Square"
+msgstr "Kare"
+
+#. AI-generated
+#: js/editor_blocks.js:2367
+msgid "Circle"
+msgstr "Daire"
+
+#. AI-generated
+#: js/editor_blocks.js:2371
+msgid "Blob %s"
+msgstr "Blob %s"
+
+#. AI-generated
+#: js/editor_blocks.js:2377 js/editor_blocks.js:16848
+msgid "Shape"
+msgstr "Şekil"
+
+#. AI-generated
+#: js/editor_blocks.js:2385
+msgid "Flip Shape Horizontally"
+msgstr "Şekli Yatay Yönünde Ters Çevir"
+
+#. AI-generated
+#: js/editor_blocks.js:2389
+msgid "Flip Shape Vertically"
+msgstr "Şekli Dikey Yönünde Ters Çevir"
+
+#. AI-generated
+#: js/editor_blocks.js:2393
+msgid "Stretch Shape Mask"
+msgstr "Şekil Maskeyi Genişlet"
+
+#. AI-generated
+#: js/editor_blocks.js:2461 js/editor_blocks.js:5085 js/editor_blocks.js:5296
+#: js/editor_blocks.js:6021 js/editor_blocks.js:6033 js/editor_blocks.js:6045
+#: js/editor_blocks.js:17124 js/editor_blocks.js:24040
+msgid "Image Size"
+msgstr "Resim Boyutu"
+
+#. AI-generated
+#: js/editor_blocks.js:2536 js/editor_blocks.js:17234
+msgid "Column Paddings"
+msgstr "Sütun Kenar Boşlukları"
+
+#. AI-generated
+#: js/editor_blocks.js:2629
+msgid "Desktop"
+msgstr "Masaüstü"
+
+#. AI-generated
+#: js/editor_blocks.js:2630
+msgid "Tablet"
+msgstr "Tablet"
+
+#. AI-generated
+#: js/editor_blocks.js:2631
+msgid "Mobile"
+msgstr "Mobil"
+
+#. AI-generated
+#: js/editor_blocks.js:2831 js/editor_blocks.js:3480 js/editor_blocks.js:4525
+#: js/editor_blocks.js:4993 js/editor_blocks.js:5003 js/editor_blocks.js:8901
+#: js/editor_blocks.js:15875 js/editor_blocks.js:15885
+msgid "Reset"
+msgstr "Sıfırla"
+
+#. AI-generated
+#: js/editor_blocks.js:3128 js/editor_blocks.js:4750
+msgid "No matches found"
+msgstr "Eşleşen sonuç bulunamadı"
+
+#. AI-generated
+#: js/editor_blocks.js:3271 js/editor_blocks.js:9210
+msgid "Align Left"
+msgstr "Soluna Hizala"
+
+#. AI-generated
+#: js/editor_blocks.js:3275 js/editor_blocks.js:3284 js/editor_blocks.js:3298
+#: js/editor_blocks.js:9212
+msgid "Align Center"
+msgstr "Ortaya Hizala"
+
+#. AI-generated
+#: js/editor_blocks.js:3277 js/editor_blocks.js:9214
+msgid "Align Right"
+msgstr "Sağına Hizala"
+
+#. AI-generated
+#: js/editor_blocks.js:3280 js/editor_blocks.js:3294
+msgid "Align Top"
+msgstr "Üste Hizala"
+
+#. AI-generated
+#: js/editor_blocks.js:3288 js/editor_blocks.js:3300
+msgid "Align Bottom"
+msgstr "Alta Hizala"
+
+#. AI-generated
+#: js/editor_blocks.js:3290
+msgid "Stretch"
+msgstr "Yükseklik"
+
+#. AI-generated
+#: js/editor_blocks.js:3385
+msgid "Font Size"
+msgstr "Yazı Boyutu"
+
+#. AI-generated
+#: js/editor_blocks.js:3407
+msgid "System Fonts"
+msgstr "Sistem Yazı tipleri"
+
+#. AI-generated
+#: js/editor_blocks.js:3409
+msgid "Sans-Serif"
+msgstr "Sans-Serif"
+
+#. AI-generated
+#: js/editor_blocks.js:3412
+msgid "Serif"
+msgstr "Serif"
+
+#. AI-generated
+#: js/editor_blocks.js:3415
+msgid "Serif Alternative"
+msgstr "Serif Alternatif"
+
+#. AI-generated
+#: js/editor_blocks.js:3417
+msgid "Monospace"
+msgstr "Monospace"
+
+#. AI-generated
+#: js/editor_blocks.js:3418
+msgid "Google Fonts"
+msgstr "Google Yazı tipleri"
+
+#. AI-generated
+#: js/editor_blocks.js:3430 js/editor_blocks.js:5470
+msgid "Font Family"
+msgstr "Yazı Tipi Ailesi"
+
+#. AI-generated
+#: js/editor_blocks.js:3508
+msgid "Column Arrangement"
+msgstr "Sütun Düzeni"
+
+#. AI-generated
+#: js/editor_blocks.js:3717
+msgid "Simple"
+msgstr "Basit"
+
+#. AI-generated
+#: js/editor_blocks.js:3717 js/editor_blocks.js:4106
+msgid "Advanced"
+msgstr "Gelişmiş"
+
+#. AI-generated
+#: js/editor_blocks.js:3750 js/editor_blocks.js:7615 js/editor_blocks.js:17018
+msgid "Spacing"
+msgstr "Boşluk"
+
+#. AI-generated
+#: js/editor_blocks.js:3893
+msgid "Premium features"
+msgstr "Ücretli özellikler"
+
+#. AI-generated
+#: js/editor_blocks.js:3898 js/editor_blocks.js:3899
+msgid "Upgrade to Premium"
+msgstr "Ücretli sürümüne yükseltin"
+
+#. AI-generated
+#: js/editor_blocks.js:3902 js/editor_blocks.js:3903
+msgid "Try Premium Demo"
+msgstr "Ücretli demo sürümünü deneyin"
+
+#. AI-generated
+#: js/editor_blocks.js:3976
+msgid "Go Premium"
+msgstr "Ücretli sürümüne geçin"
+
+#. AI-generated
+#: js/editor_blocks.js:4007
+msgid "No designs found"
+msgstr "Hiçbir tasarım bulunamadı"
+
+#. AI-generated
+#: js/editor_blocks.js:4096 js/editor_blocks.js:4283 js/editor_blocks.js:28321
+#: js/editor_blocks.js:29626
+msgid "Layout"
+msgstr "Düzen"
+
+#. AI-generated
+#: js/editor_blocks.js:4097
+msgid "Layout Tab"
+msgstr "Düzen sekmesi"
+
+#. AI-generated
+#: js/editor_blocks.js:4101 js/editor_blocks.js:4259
+msgid "Style"
+msgstr "Stil"
+
+#. AI-generated
+#: js/editor_blocks.js:4102
+msgid "Style Tab"
+msgstr "Stil Sekmesi"
+
+#. AI-generated
+#: js/editor_blocks.js:4107
+msgid "Advanced Tab"
+msgstr "Gelişmiş Sekmesi"
+
+#. AI-generated
+#: js/editor_blocks.js:4208 js/editor_blocks.js:4244
+msgid "Edit Style"
+msgstr "Stili Düzenle"
+
+#. AI-generated
+#: js/editor_blocks.js:4251
+msgid "Unlink Style"
+msgstr "Stilden Bağlantıyı Kaldır"
+
+#. AI-generated
+#: js/editor_blocks.js:4411 js/editor_blocks.js:4415 js/editor_blocks.js:4419
+#: js/editor_blocks.js:4423 js/editor_blocks.js:4427 js/editor_blocks.js:4431
+#: js/editor_blocks.js:4435 js/editor_blocks.js:4439 js/editor_blocks.js:4443
+#: js/editor_blocks.js:4447 js/editor_blocks.js:4451 js/editor_blocks.js:4455
+#: js/editor_blocks.js:9169 js/editor_blocks.js:9173 js/editor_blocks.js:9177
+#: js/editor_blocks.js:9181 js/editor_blocks.js:9185 js/editor_blocks.js:9189
+#: js/editor_blocks.js:20223 js/editor_blocks.js:20230
+#: js/editor_blocks.js:23723 js/editor_blocks.js:23738
+#: js/editor_blocks.js:27816 js/editor_blocks.js:27820
+#: js/editor_blocks.js:28307 js/editor_blocks.js:28867
+#: js/editor_blocks.js:28872
+msgctxt "Nth Title"
+msgid "%s %d"
+msgstr "%s %d"
+
+#. AI-generated
+#: js/editor_blocks.js:4411 js/editor_blocks.js:4415 js/editor_blocks.js:4419
+#: js/editor_blocks.js:4423
+msgid "Wave"
+msgstr "Dalga"
+
+#. AI-generated
+#: js/editor_blocks.js:4413
+msgid "Straight"
+msgstr "Düz"
+
+#. AI-generated
+#: js/editor_blocks.js:4427 js/editor_blocks.js:4431
+msgid "Slant"
+msgstr "Çevik"
+
+#. AI-generated
+#: js/editor_blocks.js:4435 js/editor_blocks.js:4439 js/editor_blocks.js:4443
+msgid "Curve"
+msgstr "Kriv"
+
+#. AI-generated
+#: js/editor_blocks.js:4447 js/editor_blocks.js:4451 js/editor_blocks.js:4455
+msgid "Rounded"
+msgstr "Yuvarlak"
+
+#. AI-generated
+#: js/editor_blocks.js:4528 js/editor_blocks.js:6585 js/editor_blocks.js:7060
+#: js/editor_blocks.js:20934 js/editor_blocks.js:22833
+#: js/editor_blocks.js:22897 js/editor_blocks.js:26666
+#: js/editor_blocks.js:26684 js/editor_blocks.js:29355
+#: js/editor_blocks.js:29358
+msgid "Icon"
+msgstr "Simge"
+
+#. AI-generated
+#: js/editor_blocks.js:4710
+msgid "Type to search icon"
+msgstr "Arama için yazın simge"
+
+#. AI-generated
+#: js/editor_blocks.js:4717
+msgid "Icon Settings"
+msgstr "Simge Ayarları"
+
+#. AI-generated
+#: js/editor_blocks.js:4737
+msgid "Upload SVG"
+msgstr "SVG Yükle"
+
+#. AI-generated
+#: js/editor_blocks.js:4741
+msgid "Clear icon"
+msgstr "Simgeyi Temizle"
+
+#. AI-generated
+#: js/editor_blocks.js:4753
+msgid "Drop your SVG here"
+msgstr "SVG'nizi buraya bırakın"
+
+#. AI-generated
+#: js/editor_blocks.js:4770 js/editor_blocks.js:9227 js/editor_blocks.js:20997
+#: js/editor_blocks.js:22068 js/editor_blocks.js:22935
+#: js/editor_blocks.js:22964 js/editor_blocks.js:22988
+#: js/editor_blocks.js:23009 js/editor_blocks.js:24101
+#: js/editor_blocks.js:24134 js/editor_blocks.js:24168
+#: js/editor_blocks.js:24225 js/editor_blocks.js:24260
+#: js/editor_blocks.js:26223 js/editor_blocks.js:26247
+#: js/editor_blocks.js:26293 js/editor_blocks.js:26339
+#: js/editor_blocks.js:26700 js/editor_blocks.js:26735
+#: js/editor_blocks.js:27954 js/editor_blocks.js:27991
+#: js/editor_blocks.js:28024
+msgid "Align"
+msgstr "Hizalama"
+
+#. AI-generated
+#: js/editor_blocks.js:4807
+msgid "Selected color"
+msgstr "Seçili renk"
+
+#. AI-generated
+#: js/editor_blocks.js:4840
+msgid "Selected image"
+msgstr "Seçili görüntü"
+
+#. AI-generated
+#: js/editor_blocks.js:5007 js/editor_blocks.js:15859
+#: js/editor_blocks.js:15889
+msgid "Cancel"
+msgstr "İptal"
+
+#. AI-generated
+#: js/editor_blocks.js:5056 js/editor_blocks.js:5285 js/editor_blocks.js:23958
+#: js/editor_blocks.js:28862 js/editor_blocks.js:28867
+#: js/editor_blocks.js:28872
+msgid "Image"
+msgstr "Görüntü"
+
+#. AI-generated
+#: js/editor_blocks.js:5092 js/editor_blocks.js:5104 js/editor_blocks.js:5112
+#: js/editor_blocks.js:24051
+msgid "Image Width"
+msgstr "Görüntü Genişliği"
+
+#. AI-generated
+#: js/editor_blocks.js:5120 js/editor_blocks.js:5125 js/editor_blocks.js:5130
+msgid "Force square image"
+msgstr "Kare görüntü zorla"
+
+#. AI-generated
+#: js/editor_blocks.js:5135 js/editor_blocks.js:6531 js/editor_blocks.js:16823
+#: js/editor_blocks.js:20896 js/editor_blocks.js:21504
+#: js/editor_blocks.js:21983 js/editor_blocks.js:22756
+#: js/editor_blocks.js:22800 js/editor_blocks.js:23782
+#: js/editor_blocks.js:23925 js/editor_blocks.js:29012
+#: js/editor_blocks.js:29760
+msgid "Border Radius"
+msgstr "Kenar Yuvarlaklığı"
+
+#. AI-generated
+#: js/editor_blocks.js:5144 js/editor_blocks.js:7142 js/editor_blocks.js:20907
+#: js/editor_blocks.js:21515 js/editor_blocks.js:21998
+#: js/editor_blocks.js:22811 js/editor_blocks.js:23793
+#: js/editor_blocks.js:23936 js/editor_blocks.js:29023
+#: js/editor_blocks.js:29771
+msgid "Shadow / Outline"
+msgstr "Gölge / Çizgi"
+
+#. AI-generated
+#: js/editor_blocks.js:5153
+msgid "Blend Mode"
+msgstr "Birlesim Modu"
+
+#. AI-generated
+#: js/editor_blocks.js:5303
+msgid "Background Image Position"
+msgstr "Arka Plan Görüntü Konumu"
+
+#. AI-generated
+#: js/editor_blocks.js:5305 js/editor_blocks.js:5897 js/editor_blocks.js:5927
+#: js/editor_blocks.js:5957
+msgid "Top Left"
+msgstr "Üst Sol"
+
+#. AI-generated
+#: js/editor_blocks.js:5308 js/editor_blocks.js:5900 js/editor_blocks.js:5930
+#: js/editor_blocks.js:5960
+msgid "Top Center"
+msgstr "Üst Merkez"
+
+#. AI-generated
+#: js/editor_blocks.js:5311 js/editor_blocks.js:5903 js/editor_blocks.js:5933
+#: js/editor_blocks.js:5963
+msgid "Top Right"
+msgstr "Sağ Üst"
+
+#. AI-generated
+#: js/editor_blocks.js:5314 js/editor_blocks.js:5906 js/editor_blocks.js:5936
+#: js/editor_blocks.js:5966
+msgid "Center Left"
+msgstr "Sol Orta"
+
+#. AI-generated
+#: js/editor_blocks.js:5317 js/editor_blocks.js:5909 js/editor_blocks.js:5939
+#: js/editor_blocks.js:5969
+msgid "Center Center"
+msgstr "Orta Orta"
+
+#. AI-generated
+#: js/editor_blocks.js:5320 js/editor_blocks.js:5912 js/editor_blocks.js:5942
+#: js/editor_blocks.js:5972
+msgid "Center Right"
+msgstr "Sağ Orta"
+
+#. AI-generated
+#: js/editor_blocks.js:5323 js/editor_blocks.js:5915 js/editor_blocks.js:5945
+#: js/editor_blocks.js:5975
+msgid "Bottom Left"
+msgstr "Sol Alt"
+
+#. AI-generated
+#: js/editor_blocks.js:5326 js/editor_blocks.js:5918 js/editor_blocks.js:5948
+#: js/editor_blocks.js:5978
+msgid "Bottom Center"
+msgstr "Orta Alt"
+
+#. AI-generated
+#: js/editor_blocks.js:5328 js/editor_blocks.js:5920 js/editor_blocks.js:5950
+#: js/editor_blocks.js:5980
+msgid "Bottom Right"
+msgstr "Sağ Alt"
+
+#. AI-generated
+#: js/editor_blocks.js:5333
+msgid "Background Image Repeat"
+msgstr "Arka Plan Görüntüsü Yineleme"
+
+#. AI-generated
+#: js/editor_blocks.js:5335 js/editor_blocks.js:5987 js/editor_blocks.js:5999
+#: js/editor_blocks.js:6011
+msgid "No-Repeat"
+msgstr "Yinelenmeyen"
+
+#. AI-generated
+#: js/editor_blocks.js:5337 js/editor_blocks.js:5989 js/editor_blocks.js:6001
+#: js/editor_blocks.js:6013
+msgid "Repeat"
+msgstr "Yinele"
+
+#. AI-generated
+#: js/editor_blocks.js:5338 js/editor_blocks.js:5990 js/editor_blocks.js:6002
+#: js/editor_blocks.js:6014
+msgid "Repeat-X"
+msgstr "Yatay Tekrarla"
+
+#. AI-generated
+#: js/editor_blocks.js:5340 js/editor_blocks.js:5992 js/editor_blocks.js:6004
+#: js/editor_blocks.js:6016
+msgid "Repeat-Y"
+msgstr "Dikey Tekrarla"
+
+#. AI-generated
+#: js/editor_blocks.js:5345
+msgid "Background Image Size"
+msgstr "Arka Plan Görüntü Boyutu"
+
+#. AI-generated
+#: js/editor_blocks.js:5349 js/editor_blocks.js:6025 js/editor_blocks.js:6037
+#: js/editor_blocks.js:6049
+msgid "Cover"
+msgstr "Kapla"
+
+#. AI-generated
+#: js/editor_blocks.js:5350 js/editor_blocks.js:6026 js/editor_blocks.js:6038
+#: js/editor_blocks.js:6050
+msgid "Contain"
+msgstr "İçer"
+
+#. AI-generated
+#: js/editor_blocks.js:5357 js/editor_blocks.js:6057 js/editor_blocks.js:6067
+#: js/editor_blocks.js:6077
+msgid "Custom Size"
+msgstr "Özelleştirilmiş Boyut"
+
+#. AI-generated
+#: js/editor_blocks.js:5475 js/editor_blocks.js:5485 js/editor_blocks.js:5492
+#: js/editor_blocks.js:5584 js/editor_blocks.js:5594 js/editor_blocks.js:5601
+#: js/editor_blocks.js:20951 js/editor_blocks.js:21543
+#: js/editor_blocks.js:22080 js/editor_blocks.js:22103
+msgid "Size"
+msgstr "Boyut"
+
+#. AI-generated
+#: js/editor_blocks.js:5499
+msgid "Weight"
+msgstr "Ağırlık"
+
+#. AI-generated
+#: js/editor_blocks.js:5510
+msgid "Bold"
+msgstr "Kalın"
+
+#. AI-generated
+#: js/editor_blocks.js:5517 js/editor_blocks.js:16908
+msgid "Transform"
+msgstr "Dönüşüm"
+
+#. AI-generated
+#: js/editor_blocks.js:5519
+msgid "Uppercase"
+msgstr "Büyük Harfler"
+
+#. AI-generated
+#: js/editor_blocks.js:5522
+msgid "Lowercase"
+msgstr "Küçük Harfler"
+
+#. AI-generated
+#: js/editor_blocks.js:5524
+msgid "Capitalize"
+msgstr "Baş harfleri büyük"
+
+#. AI-generated
+#: js/editor_blocks.js:5532 js/editor_blocks.js:5546 js/editor_blocks.js:5560
+msgid "Line-Height"
+msgstr "Satır Yüksekliği"
+
+#. AI-generated
+#: js/editor_blocks.js:5574
+msgid "Letter Spacing"
+msgstr "Harf Aralığı"
+
+#. AI-generated
+#: js/editor_blocks.js:5610 js/editor_blocks.js:16888
+msgid "Typography"
+msgstr "Tipografi"
+
+#. AI-generated
+#: js/editor_blocks.js:5777 js/editor_blocks.js:6425 js/editor_blocks.js:7090
+#: js/editor_blocks.js:7112
+msgid "Single"
+msgstr "Tekli"
+
+#. AI-generated
+#: js/editor_blocks.js:5778 js/editor_blocks.js:6426 js/editor_blocks.js:7093
+#: js/editor_blocks.js:7115
+msgid "Gradient"
+msgstr "Gradyan"
+
+#. AI-generated
+#: js/editor_blocks.js:5784 js/editor_blocks.js:5798 js/editor_blocks.js:6432
+#: js/editor_blocks.js:6436 js/editor_blocks.js:6489 js/editor_blocks.js:6494
+msgctxt "Panel title"
+msgid "%s #%d"
+msgstr "%s #%d"
+
+#. AI-generated
+#: js/editor_blocks.js:5788 js/editor_blocks.js:17084
+msgid "Background Color Opacity"
+msgstr "Arka Plan Renk Saydamlığı"
+
+#. AI-generated
+#: js/editor_blocks.js:5802
+msgid "Adv. Gradient Color Settings"
+msgstr "Gelişmiş Gradyan Renk Ayarları"
+
+#. AI-generated
+#: js/editor_blocks.js:5806 js/editor_blocks.js:6440 js/editor_blocks.js:6498
+msgid "Gradient Direction (degrees)"
+msgstr "Gradyan Yönü (derece)"
+
+#. AI-generated
+#: js/editor_blocks.js:5816 js/editor_blocks.js:5826
+msgid "Color %d Location"
+msgstr "%d. Konum Renk"
+
+#. AI-generated
+#: js/editor_blocks.js:5836
+msgid "Background Gradient Blend Mode"
+msgstr "Arka Plan Gradyan Karışım Kipi"
+
+#. AI-generated
+#: js/editor_blocks.js:5841 js/editor_blocks.js:5851 js/editor_blocks.js:5861
+msgid "Background Image or Video"
+msgstr "Arka Plan Görüntüsü veya Video"
+
+#. AI-generated
+#: js/editor_blocks.js:5841 js/editor_blocks.js:5851 js/editor_blocks.js:5861
+msgid "Background Image"
+msgstr "Arka Plan Görüntüsü"
+
+#. AI-generated
+#: js/editor_blocks.js:5842 js/editor_blocks.js:5852 js/editor_blocks.js:5862
+#: js/editor_blocks.js:21408
+msgid "Use .mp4 format for videos"
+msgstr "Video için .mp4 formatını kullanın"
+
+#. AI-generated
+#: js/editor_blocks.js:5871 js/editor_blocks.js:17089
+msgid "Background Media Tint Strength"
+msgstr "Arka Plan Medya Tonlaması Gücü"
+
+#. AI-generated
+#: js/editor_blocks.js:5886 js/editor_blocks.js:17099
+msgid "Fixed Background"
+msgstr "Sabit Arka Plan"
+
+#. AI-generated
+#: js/editor_blocks.js:5891
+msgid "Adv. Background Image Settings"
+msgstr "Gelişmiş Arka Plan Görüntüsü Ayarları"
+
+#. AI-generated
+#: js/editor_blocks.js:5895 js/editor_blocks.js:5925 js/editor_blocks.js:5955
+#: js/editor_blocks.js:17114
+msgid "Image Position"
+msgstr "Görüntü Konumu"
+
+#. AI-generated
+#: js/editor_blocks.js:5985 js/editor_blocks.js:5997 js/editor_blocks.js:6009
+#: js/editor_blocks.js:17119
+msgid "Image Repeat"
+msgstr "Görüntü Yineleme"
+
+#. AI-generated
+#: js/editor_blocks.js:6087 js/editor_blocks.js:17129
+msgid "Image Blend Mode"
+msgstr "Görüntü Karışım Kipi"
+
+#. AI-generated
+#: js/editor_blocks.js:6126
+msgid "Background Color Type"
+msgstr "Arka Plan Renk Tipi"
+
+#. AI-generated
+#: js/editor_blocks.js:6127
+msgid "Background Color"
+msgstr "Arka Plan Renk"
+
+#. AI-generated
+#: js/editor_blocks.js:6381
+msgid "Link / URL"
+msgstr "Bağlantı / URL"
+
+#. AI-generated
+#: js/editor_blocks.js:6386 js/editor_blocks.js:7465
+msgid "Open link in new tab"
+msgstr "Bağlantıyı yeni sekmede aç"
+
+#. AI-generated
+#: js/editor_blocks.js:6394 js/editor_blocks.js:7064 js/editor_blocks.js:18783
+#: js/editor_blocks.js:18855
+msgid "Design"
+msgstr "Dizayn"
+
+#. AI-generated
+#: js/editor_blocks.js:6397 js/editor_blocks.js:20822
+#: js/editor_blocks.js:21893 js/editor_blocks.js:22688
+#: js/editor_blocks.js:23714 js/editor_blocks.js:28858
+#: js/editor_blocks.js:29617
+msgid "Basic"
+msgstr "Temel"
+
+#. AI-generated
+#: js/editor_blocks.js:6401
+msgid "Ghost"
+msgstr "Fantom"
+
+#. AI-generated
+#: js/editor_blocks.js:6405 js/editor_blocks.js:7068 js/editor_blocks.js:20826
+#: js/editor_blocks.js:21897 js/editor_blocks.js:22690
+#: js/editor_blocks.js:27812 js/editor_blocks.js:28301
+#: js/editor_blocks.js:28861 js/editor_blocks.js:29620
+msgid "Plain"
+msgstr "Basit"
+
+#. AI-generated
+#: js/editor_blocks.js:6409
+msgid "Link"
+msgstr "Bağlantı"
+
+#. AI-generated
+#: js/editor_blocks.js:6416
+msgid "Use social colors"
+msgstr "Sosyal renkleri kullan"
+
+#. AI-generated
+#: js/editor_blocks.js:6432 js/editor_blocks.js:6436 js/editor_blocks.js:6489
+#: js/editor_blocks.js:6494
+msgid "Button Color"
+msgstr "Düğme Rengi"
+
+#. AI-generated
+#: js/editor_blocks.js:6450 js/editor_blocks.js:6508 js/editor_blocks.js:15077
+#: js/editor_blocks.js:20991 js/editor_blocks.js:24124
+#: js/editor_blocks.js:24162 js/editor_blocks.js:24205
+#: js/editor_blocks.js:24250 js/editor_blocks.js:27948
+#: js/editor_blocks.js:28497 js/editor_blocks.js:29050
+#: js/editor_blocks.js:29798
+msgid "Text Color"
+msgstr "Metin Rengi"
+
+#. AI-generated
+#: js/editor_blocks.js:6454
+msgid "Change to Normal Button on Hover"
+msgstr "Fare Üzerinde Normal Düğmeye Dönüş"
+
+#. AI-generated
+#: js/editor_blocks.js:6459
+msgid "Hover Effect"
+msgstr "Üstteki Efekt"
+
+#. AI-generated
+#: js/editor_blocks.js:6464
+msgid "Lift"
+msgstr "Yükselt"
+
+#. AI-generated
+#: js/editor_blocks.js:6465
+msgid "Scale"
+msgstr "Ölçekle"
+
+#. AI-generated
+#: js/editor_blocks.js:6467
+msgid "Lift & Scale"
+msgstr "Yükselt & Ölçekle"
+
+#. AI-generated
+#: js/editor_blocks.js:6468
+msgid "Scale More"
+msgstr "Daha Fazla Ölçeklendir"
+
+#. AI-generated
+#: js/editor_blocks.js:6470
+msgid "Lift & Scale More"
+msgstr "Kaldır & Daha Fazla Ölçeklendir"
+
+#. AI-generated
+#: js/editor_blocks.js:6474
+msgid "Hover Opacity"
+msgstr "Hover Opacity"
+
+#. AI-generated
+#: js/editor_blocks.js:6484
+msgid "Hover Colors"
+msgstr "Hover Renkleri"
+
+#. AI-generated
+#: js/editor_blocks.js:6519
+msgid "Button Size"
+msgstr "Buton Boyutu"
+
+#. AI-generated
+#: js/editor_blocks.js:6521
+msgid "Tiny"
+msgstr "Çok Küçük"
+
+#. AI-generated
+#: js/editor_blocks.js:6523
+msgid "Small"
+msgstr "Küçük"
+
+#. AI-generated
+#: js/editor_blocks.js:6526
+msgid "Medium"
+msgstr "Orta"
+
+#. AI-generated
+#: js/editor_blocks.js:6527
+msgid "Large"
+msgstr "Büyük"
+
+#. AI-generated
+#: js/editor_blocks.js:6540
+msgid "Vertical Padding"
+msgstr "Dikey Doldurma"
+
+#. AI-generated
+#: js/editor_blocks.js:6549
+msgid "Horizontal Padding"
+msgstr "Yatay Kenar Boşluğu"
+
+#. AI-generated
+#: js/editor_blocks.js:6559 js/editor_blocks.js:6879
+msgid "Border Width"
+msgstr "Kenarlık Genişliği"
+
+#. AI-generated
+#: js/editor_blocks.js:6567 js/editor_blocks.js:17154
+#: js/editor_blocks.js:18828 js/editor_blocks.js:18900
+msgid "Shadow"
+msgstr "Gölge"
+
+#. AI-generated
+#: js/editor_blocks.js:6576 js/editor_blocks.js:17184
+#: js/editor_blocks.js:17817 js/editor_blocks.js:20957
+#: js/editor_blocks.js:21553
+msgid "Opacity"
+msgstr "Şeffaflık"
+
+#. AI-generated
+#: js/editor_blocks.js:6589
+msgid "Adv. Icon Settings"
+msgstr "Gelişmiş İcon Ayarları"
+
+#. AI-generated
+#: js/editor_blocks.js:6593 js/editor_blocks.js:7160 js/editor_blocks.js:7167
+#: js/editor_blocks.js:7174 js/editor_blocks.js:22887
+#: js/editor_blocks.js:29375
+msgid "Icon Size"
+msgstr "İcon Boyutu"
+
+#. AI-generated
+#: js/editor_blocks.js:6601
+msgid "Icon Position"
+msgstr "İcon Konumu"
+
+#. AI-generated
+#: js/editor_blocks.js:6603 js/editor_blocks.js:8220 js/editor_blocks.js:8544
+msgid "Left"
+msgstr "Sol"
+
+#. AI-generated
+#: js/editor_blocks.js:6605 js/editor_blocks.js:8198 js/editor_blocks.js:8534
+msgid "Right"
+msgstr "Sağ"
+
+#. AI-generated
+#: js/editor_blocks.js:6609
+msgid "Icon Spacing"
+msgstr "İcon Aralığı"
+
+#. AI-generated
+#: js/editor_blocks.js:6865
+msgid "Borders"
+msgstr "Kenarlıklar"
+
+#. AI-generated
+#: js/editor_blocks.js:6868
+msgid "Solid"
+msgstr "Sabit"
+
+#. AI-generated
+#: js/editor_blocks.js:6869
+msgid "Dashed"
+msgstr "Parçalı"
+
+#. AI-generated
+#: js/editor_blocks.js:6871
+msgid "Dotted"
+msgstr "Noktalı"
+
+#. AI-generated
+#: js/editor_blocks.js:6942 js/editor_blocks.js:22744
+msgid "Border Color"
+msgstr "Kenarlık Rengi"
+
+#. AI-generated
+#: js/editor_blocks.js:7072
+msgid "Shaped"
+msgstr "Şekilli"
+
+#. AI-generated
+#: js/editor_blocks.js:7076 js/editor_blocks.js:22698
+msgid "Outlined"
+msgstr "Hatli"
+
+#. AI-generated
+#: js/editor_blocks.js:7082
+msgid "Say Hello to Gorgeous Icons 👋"
+msgstr "Güzel Simgeleye Merhaba 👋"
+
+#. AI-generated
+#: js/editor_blocks.js:7083
+msgid ""
+"Liven up your icons with gradient fills, multiple colors and background "
+"shapes. This feature is only available on Stackable Premium"
+msgstr ""
+"Simgenizi gradyan doldurmalrı, çoklu renkleri ve arka plan şekilleriyle "
+"canlandırın. Bu özellik sadece Stackable Premium'da mevcuttur."
+
+#. AI-generated
+#: js/editor_blocks.js:7085
+msgid "Icon Color Type"
+msgstr "Simge Rengi Türü"
+
+#. AI-generated
+#: js/editor_blocks.js:7098
+msgid "Multicolor"
+msgstr "Çok Renkli"
+
+#. AI-generated
+#: js/editor_blocks.js:7103 js/editor_blocks.js:22895
+#: js/editor_blocks.js:29365
+msgid "Icon Color"
+msgstr "Simge Rengi"
+
+#. AI-generated
+#: js/editor_blocks.js:7107 js/editor_blocks.js:7120
+msgid "Icon Shape / Outline Color"
+msgstr "Simge Şekli / Çevre Renkli"
+
+#. AI-generated
+#: js/editor_blocks.js:7124
+msgid "Icon Shape Border Radius"
+msgstr "Simge Şekli Kenar Yuvarlaklığı"
+
+#. AI-generated
+#: js/editor_blocks.js:7124
+msgid "Outline Border Radius"
+msgstr "Çevre Kenar Yuvarlaklığı"
+
+#. AI-generated
+#: js/editor_blocks.js:7133
+msgid "Icon Shape Padding"
+msgstr "Simge Şekli Aralığı"
+
+#. AI-generated
+#: js/editor_blocks.js:7133
+msgid "Outline Padding"
+msgstr "Çevre Aralığı"
+
+#. AI-generated
+#: js/editor_blocks.js:7151
+msgid "Outline Width"
+msgstr "Çevre Genişliği"
+
+#. AI-generated
+#: js/editor_blocks.js:7181 js/editor_blocks.js:29381
+msgid "Icon Opacity"
+msgstr "Simge Opaklığı"
+
+#. AI-generated
+#: js/editor_blocks.js:7190 js/editor_blocks.js:29392
+msgid "Icon Rotation"
+msgstr "Simge Döndürme"
+
+#. AI-generated
+#: js/editor_blocks.js:7459
+msgctxt "name"
+msgid "%s Link"
+msgstr "%s Bağlantısı"
+
+#. AI-generated
+#: js/editor_blocks.js:7878
+msgid "Say Hello to More Layouts 👋"
+msgstr "Daha Fazla Düzenle Tanışın 👋"
+
+#. AI-generated
+#: js/editor_blocks.js:7879
+msgid ""
+"Get more layouts for this block. This feature is only available on Stackable"
+" Premium."
+msgstr ""
+"Bu blok için daha fazla düzen alın. Bu özellik sadece Stackable Premium'da "
+"mevcuttur."
+
+#. AI-generated
+#: js/editor_blocks.js:7883
+msgid "Say Hello to More Designs 👋"
+msgstr "Daha Fazla Tasarım Tanışın 👋"
+
+#. AI-generated
+#: js/editor_blocks.js:7884
+msgid ""
+"Get more pre-set sections / designs for this block. This feature is only "
+"available on Stackable Premium."
+msgstr ""
+"Bu blok için daha fazla önceden ayarlanmış bölüm / tasarım alın. Bu özellik "
+"sadece Stackable Premium'da mevcuttur."
+
+#. AI-generated
+#: js/editor_blocks.js:7888
+msgid "Say Hello to More Shapes 👋"
+msgstr "Daha Fazla Şekil Tanışın 👋"
+
+#. AI-generated
+#: js/editor_blocks.js:7889
+msgid ""
+"Get more cool shapes for your images. This feature is only available on "
+"Stackable Premium."
+msgstr ""
+"Görselleriniz için daha fazla güzel şekil alın. Bu özellik sadece Stackable "
+"Premium'da mevcuttur."
+
+#. AI-generated
+#: js/editor_blocks.js:7893
+msgid "Say Hello to More Effects 👋"
+msgstr "Daha Fazla Etki Tanışın 👋"
+
+#. AI-generated
+#: js/editor_blocks.js:7894
+msgid ""
+"Get more flashy image & hover effects. This feature is only available on "
+"Stackable Premium."
+msgstr ""
+"Daha fazla parlak görüntü ve hover etkisi alın. Bu özellik sadece Stackable "
+"Premium'da mevcuttur."
+
+#. AI-generated
+#: js/editor_blocks.js:7898
+msgid "Say Hello to Fine-Grained Controls 👋"
+msgstr "Daha Fazla İnce Kontroller Tanışın 👋"
+
+#. AI-generated
+#: js/editor_blocks.js:7899
+msgid ""
+"Get column spacing options, column colors and more. This feature is only "
+"available on Stackable Premium."
+msgstr ""
+"Sütun boşluk seçenekleri, sütun renkleri ve daha fazlasını edinin. Bu "
+"özellik yalnızca Stackable Premium'da mevcuttur."
+
+#. AI-generated
+#: js/editor_blocks.js:7903
+msgid "Say Hello to More Post Controls 👋"
+msgstr "Daha Fazla Gönderi Kontrollerine Hoş Geldin 👋"
+
+#. AI-generated
+#: js/editor_blocks.js:7904
+msgid ""
+"Get a load more button, more post options and Custom Post Types. This "
+"feature is only available on Stackable Premium."
+msgstr ""
+"Daha fazla yükle düğmesi, gönderi seçenekleri ve özel gönderi tiplerini "
+"edinin. Bu özellik yalnızca Stackable Premium'da mevcuttur."
+
+#. AI-generated
+#: js/editor_blocks.js:7917 js/editor_blocks.js:12458
+msgid "You can hide premium hints in the settings"
+msgstr "Ayarlar içinde premium ipuçlarını gizleyebilirsiniz"
+
+#. AI-generated
+#: js/editor_blocks.js:8183 js/editor_blocks.js:8187 js/editor_blocks.js:8529
+msgid "Top"
+msgstr "Üst"
+
+#. AI-generated
+#: js/editor_blocks.js:8185 js/editor_blocks.js:8196 js/editor_blocks.js:8207
+#: js/editor_blocks.js:8218
+msgid "auto"
+msgstr "otomatik"
+
+#. AI-generated
+#: js/editor_blocks.js:8209 js/editor_blocks.js:8539
+msgid "Bottom"
+msgstr "Alt"
+
+#. AI-generated
+#: js/editor_blocks.js:8932
+msgid "Column Widths"
+msgstr "Sütun Genişlikleri"
+
+#. AI-generated
+#: js/editor_blocks.js:9169 js/editor_blocks.js:9173 js/editor_blocks.js:9177
+#: js/editor_blocks.js:9181 js/editor_blocks.js:9185 js/editor_blocks.js:9189
+msgid "Heading"
+msgstr "Başlık"
+
+#. AI-generated
+#: js/editor_blocks.js:9195 js/editor_blocks.js:17788
+msgctxt "component"
+msgid "%s HTML Tag"
+msgstr "%s HTML Etiketi"
+
+#. AI-generated
+#: js/editor_blocks.js:9216
+msgid "Justified"
+msgstr "Yerleşik"
+
+#. AI-generated
+#: js/editor_blocks.js:10547
+msgid "Group into Container"
+msgstr "Konteyner İçine Grupla"
+
+#. AI-generated
+#: js/editor_blocks.js:10551
+msgid "Ungroup from Container"
+msgstr "Konteynerden Grubu Aç"
+
+#. AI-generated
+#: js/editor_blocks.js:10656
+msgid "Stackable Welcome Guide"
+msgstr "Stackable Hoş Geldin Rehberi"
+
+#. AI-generated
+#: js/editor_blocks.js:10661
+msgid ""
+"Hello there 👋 I see you might be new to Stackable, we've made a short "
+"3-minute video so you can make the most out of our unique blocks."
+msgstr ""
+"Merhaba 👋 Yeni biri olduğunuzu görüyorum Stackable'da, benzersiz "
+"bloklarımızı en iyi şekilde kullanabilmek için kısa bir 3 dakikalık video "
+"hazırladık."
+
+#. AI-generated
+#: js/editor_blocks.js:10662
+msgid "Video Tutorial"
+msgstr "Video Kılavuzu"
+
+#. AI-generated
+#: js/editor_blocks.js:10673
+msgid "Close it, I'm good"
+msgstr "Kapatıyorum, iyiyim"
+
+#. AI-generated
+#: js/editor_blocks.js:10835
+msgid "UI Kits"
+msgstr "UI Kiti"
+
+#. AI-generated
+#: js/editor_blocks.js:10836
+msgid "Block Designs"
+msgstr "Blokların Tasarımları"
+
+#. AI-generated
+#: js/editor_blocks.js:10873
+msgid "All Block Designs"
+msgstr "Tüm Blok Tasarımları"
+
+#. AI-generated
+#: js/editor_blocks.js:10888
+msgid "Free Designs"
+msgstr "Ücretsiz Tasarımlar"
+
+#. AI-generated
+#: js/editor_blocks.js:10903
+msgid "Premium Designs"
+msgstr "Önemli Tasarımlar"
+
+#. AI-generated
+#: js/editor_blocks.js:11003
+msgid "E.g. light, dark, red, minimalist..."
+msgstr "Örnek: aydınlık, karanlık, kırmızı, minimalist..."
+
+#. AI-generated
+#: js/editor_blocks.js:11031
+msgid "Refresh Library"
+msgstr "Kütüphaneyi Yenile"
+
+#. AI-generated
+#: js/editor_blocks.js:11039
+msgid "Large preview"
+msgstr "Büyük ön izleme"
+
+#. AI-generated
+#: js/editor_blocks.js:11046
+msgid "Medium preview"
+msgstr "Orta ön izleme"
+
+#. AI-generated
+#: js/editor_blocks.js:11053
+msgid "Small preview"
+msgstr "Küçük ön izleme"
+
+#. AI-generated
+#: js/editor_blocks.js:11225
+msgid "Enabled"
+msgstr "Etkin"
+
+#. AI-generated
+#: js/editor_blocks.js:12408
+msgid "Pick a layout or design"
+msgstr "Bir düzen veya tasarım seçin"
+
+#. AI-generated
+#: js/editor_blocks.js:12443
+msgid "Select a variation to start with."
+msgstr "Başlamak için bir varyasyon seçin."
+
+#. AI-generated
+#: js/editor_blocks.js:12443
+msgid "Or pick from our Design Library."
+msgstr "Veya tasarım kitaplığımızdan seçin."
+
+#. AI-generated
+#: js/editor_blocks.js:12443
+msgid "Select a design from our library to start with."
+msgstr "Başlamak için kitaplığımızdan bir tasarım seçin."
+
+#. AI-generated
+#: js/editor_blocks.js:12454
+msgid "Skip"
+msgstr "Atla"
+
+#. AI-generated
+#: js/editor_blocks.js:14080
+msgid "Check"
+msgstr "Kontrol et"
+
+#. AI-generated
+#: js/editor_blocks.js:14091
+msgid "Plus"
+msgstr "Ekle"
+
+#. AI-generated
+#: js/editor_blocks.js:14102 js/editor_blocks.js:22071
+msgid "Arrow"
+msgstr "Ok"
+
+#. AI-generated
+#: js/editor_blocks.js:14113
+msgid "Cross"
+msgstr "Köşe"
+
+#. AI-generated
+#: js/editor_blocks.js:14124
+msgid "Star"
+msgstr "Yıldız"
+
+#. AI-generated
+#: js/editor_blocks.js:15023
+msgid "Highlight Text"
+msgstr "Metni Vurgula"
+
+#. AI-generated
+#: js/editor_blocks.js:15052
+msgid "Color & Highlight"
+msgstr "Renk & Vurgula"
+
+#. AI-generated
+#: js/editor_blocks.js:15068 js/editor_blocks.js:20839
+msgid "Highlight"
+msgstr "Vurgula"
+
+#. AI-generated
+#: js/editor_blocks.js:15070
+msgid "Low"
+msgstr "Düşük"
+
+#. AI-generated
+#: js/editor_blocks.js:15083
+msgid "Highlight Color"
+msgstr "Vurgu Rengi"
+
+#. AI-generated
+#: js/editor_blocks.js:15819
+msgid "Style name"
+msgstr "Stil Adı"
+
+#. AI-generated
+#: js/editor_blocks.js:15844
+msgid "Delete color"
+msgstr "Rengi Sil"
+
+#. AI-generated
+#: js/editor_blocks.js:15851
+msgid "Delete \"%s\""
+msgstr "\"%s\" rengini sil"
+
+#. AI-generated
+#: js/editor_blocks.js:15851
+msgid ""
+"Any blocks that use this color will become unlinked with this global color. "
+"Delete this color?"
+msgstr ""
+"Bu renge bağlı olan tüm bloklar bu küresel rengi kullanmaktan "
+"çıkarılacaktır. Bu rengi silmek istiyor musunuz?"
+
+#. AI-generated
+#: js/editor_blocks.js:15864
+msgid "Add New Color"
+msgstr "Yeni Renk Ekle"
+
+#. AI-generated
+#: js/editor_blocks.js:15881
+msgid "Reset Color Palette"
+msgstr "Renk Paletini Sıfırla"
+
+#. AI-generated
+#: js/editor_blocks.js:15881
+msgid ""
+"Resetting the global colors will revert all colors to its original color "
+"palette. Any added colors will be deleted and will become unlinked. Proceed?"
+msgstr ""
+"Küresel renkleri sıfırlamak, tüm renkleri orijinal renk paletine geri "
+"döndürecektir. Eklenen tüm renkler silinecek ve bağlantısı kopacaktır. Devam"
+" etmek istiyor musunuz?"
+
+#. AI-generated
+#: js/editor_blocks.js:15983
+msgid "Custom Color %s"
+msgstr "Özel Renk %s"
+
+#. AI-generated
+#: js/editor_blocks.js:16021
+msgid "Global Color Palette"
+msgstr "Genel Renk Paleti"
+
+#. AI-generated
+#: js/editor_blocks.js:16023
+msgid "Change your color palette for all your blocks across your site."
+msgstr "Site üzerindeki tüm bloklar için renk paletinizi değiştirin."
+
+#. AI-generated
+#: js/editor_blocks.js:16026
+msgid "Learn more about Global Colors"
+msgstr "Genel Renkleri Öğrenin"
+
+#. AI-generated
+#: js/editor_blocks.js:16031
+msgid "Use only Stackable colors"
+msgstr "Sadece Stackable renklerini kullanın"
+
+#. AI-generated
+#: js/editor_blocks.js:16266
+msgid "Reset %s Global Typography Style"
+msgstr "%s Genel Tipografi Stilini Sıfırla"
+
+#. AI-generated
+#: js/editor_blocks.js:16266 js/editor_blocks.js:16356
+msgid "Body Text"
+msgstr "Vücut Metni"
+
+#. AI-generated
+#: js/editor_blocks.js:16267
+msgid ""
+"Resetting this typography style will revert all typography to its original "
+"style. Proceed?"
+msgstr ""
+"Bu tipografi stilini sıfırlamak, tüm tipografilerin orijinal stiline "
+"dönmesine neden olacak. Devam etmek istiyor musunuz?"
+
+#. AI-generated
+#: js/editor_blocks.js:16272 js/editor_blocks.js:16339
+#: js/editor_blocks.js:16342 js/editor_blocks.js:16345
+#: js/editor_blocks.js:16348 js/editor_blocks.js:16351
+#: js/editor_blocks.js:16354
+msgid "Heading %d"
+msgstr "Başlık %d"
+
+#. AI-generated
+#: js/editor_blocks.js:16386
+msgid "Global Typography"
+msgstr "Genel Tipografi"
+
+#. AI-generated
+#: js/editor_blocks.js:16388
+msgid ""
+"Change the typography of your headings for all your blocks in your site."
+msgstr "Site内的所有块的标题更改排版。"
+
+#. AI-generated
+#: js/editor_blocks.js:16391
+msgid "Learn more about Global Typography"
+msgstr "了解更多关于全局排版"
+
+#. AI-generated
+#: js/editor_blocks.js:16392
+msgid "Apply Typography Styles to"
+msgstr "应用排版样式到"
+
+#. AI-generated
+#: js/editor_blocks.js:16395
+msgid "Stackable and native blocks only"
+msgstr "仅堆叠块和原生块"
+
+#. AI-generated
+#: js/editor_blocks.js:16396
+msgid "Stackable blocks only"
+msgstr "仅堆叠块"
+
+#. AI-generated
+#: js/editor_blocks.js:16398
+msgid "Stackable and all other blocks"
+msgstr "堆叠块和其他所有块"
+
+#. AI-generated
+#: js/editor_blocks.js:16460
+msgid "Get Premium"
+msgstr "获取高级版"
+
+#. AI-generated
+#: js/editor_blocks.js:16461
+msgid "Achieve More with Premium"
+msgstr "通过高级版实现更多"
+
+#. AI-generated
+#: js/editor_blocks.js:16462
+msgid ""
+"If you're enjoying Stackable blocks, we have a Premium version that lets you"
+" do so much more. Check it out now."
+msgstr "如果您喜欢Stackable块，我们有一个高级版本可以让您做更多的事情。现在就去看看吧。"
+
+#. AI-generated
+#: js/editor_blocks.js:16636
+msgid ""
+"When Stackable blocks are updated, block internal workings may change & "
+"editing existing blocks may result in errors if the changes are not backward"
+" compatible. This area tests multiple outdated blocks on whether they can "
+"migrate properly to newer versions."
+msgstr ""
+"当Stackable块更新时，块的内部工作原理可能会改变，如果更改不向后兼容，编辑现有块可能会导致错误。此区域测试多个过时的块是否可以顺利迁移到新版本。"
+
+#. AI-generated
+#: js/editor_blocks.js:16644
+msgid "Load Tests from Server"
+msgstr "Sunucudan Testleri Yükle"
+
+#. AI-generated
+#: js/editor_blocks.js:16648
+msgid "Run All Tests"
+msgstr "Tüm Testleri Çalıştır"
+
+#. AI-generated
+#: js/editor_blocks.js:16663
+msgid "%d / %d Tests"
+msgstr "%d / %d Test"
+
+#. AI-generated
+#: js/editor_blocks.js:16673
+msgid "Passed"
+msgstr "Geçti"
+
+#. AI-generated
+#: js/editor_blocks.js:16673
+msgid "Failed"
+msgstr "Başarısız"
+
+#. AI-generated
+#: js/editor_blocks.js:16673
+msgid "Skipped"
+msgstr "Atlandı"
+
+#. AI-generated
+#: js/editor_blocks.js:16673
+msgid "v%s"
+msgstr "v%s"
+
+#. AI-generated
+#: js/editor_blocks.js:16677
+msgid "Copy code"
+msgstr "Kodu Kopyala"
+
+#. AI-generated
+#: js/editor_blocks.js:16679
+msgid "Note"
+msgstr "Not"
+
+#. AI-generated
+#: js/editor_blocks.js:16746
+msgid ""
+"Enter some HTML below to see whether it renders correctly as a block. Check "
+"the browser console for block errors."
+msgstr ""
+"Aşağıya bazı HTML girin ve blok olarak doğru şekilde görüntülenip "
+"gösterilmediğini kontrol edin. Blok hataları için tarayıcı konsolunu kontrol"
+" edin."
+
+#. AI-generated
+#: js/editor_blocks.js:16752 js/editor_blocks.js:16753
+msgid "Valid"
+msgstr "Geçerli"
+
+#. AI-generated
+#: js/editor_blocks.js:16755 js/editor_blocks.js:16756
+msgid "Invalid"
+msgstr "Geçersiz"
+
+#. AI-generated
+#: js/editor_blocks.js:16762 js/editor_blocks.js:16765
+msgid "Stackable Debugger"
+msgstr "Stackable Debugger"
+
+#. AI-generated
+#: js/editor_blocks.js:16766
+msgid ""
+"This area contains a number of testing and debugging tools made specifically"
+" for Stackable."
+msgstr ""
+"Bu alan, Stackable için özel olarak yapılan bir dizi test ve hata ayıklama "
+"aracı içerir."
+
+#. AI-generated
+#: js/editor_blocks.js:16768
+msgid "Block Validity Checker"
+msgstr "Blok Geçerlilik Kontrolü"
+
+#. AI-generated
+#: js/editor_blocks.js:16771
+msgid "Block Migration Tests"
+msgstr "Blok Taşıma Testleri"
+
+#. AI-generated
+#: js/editor_blocks.js:16813
+msgid "Full Height"
+msgstr "Tam Yükseklik"
+
+#. AI-generated
+#: js/editor_blocks.js:16814
+msgid "Block height takes up the full height of the screen"
+msgstr "Blok yüksekliği ekranın tam yüksekliğini kaplar"
+
+#. AI-generated
+#: js/editor_blocks.js:16818 js/editor_blocks.js:28938
+msgid "Restrict to Content Width"
+msgstr "İçerik Genişliğine Kısıtla"
+
+#. AI-generated
+#: js/editor_blocks.js:16819
+msgid ""
+"Restricts content to a narrower space when block width is set to full width"
+msgstr ""
+"Blok genişliği tam genişlik olarak ayarlandığında içerik daha dar bir alan "
+"içinde kısıtlanır"
+
+#. AI-generated
+#: js/editor_blocks.js:16824
+msgid "Adjusts the radius of block corners to make them more rounded"
+msgstr "Blok köşelerinin yarıçapını ayarlar ve daha yuvarlak hale getirir"
+
+#. AI-generated
+#: js/editor_blocks.js:16828
+msgid "Shadow/Outline"
+msgstr "Gölge/Kontur"
+
+#. AI-generated
+#: js/editor_blocks.js:16829
+msgid ""
+"Adjusts the intensity of the shadow/outline of the block and the appearance "
+"of the block border"
+msgstr "Blokun gölge/kontur yoğunluğunu ve blok kenarlijn görünümünü ayarlar"
+
+#. AI-generated
+#: js/editor_blocks.js:16833
+msgid "Align (general / all)"
+msgstr "Hizalama (genel / tümü)"
+
+#. AI-generated
+#: js/editor_blocks.js:16834
+msgid ""
+"Adjusts the placement of all content in the block to align left, center or "
+"right"
+msgstr "Bloktaki tüm içeriklerin sola, orta veya sağa hizalanmasını ayarlar"
+
+#. AI-generated
+#: js/editor_blocks.js:16838 js/editor_blocks.js:23778
+#: js/editor_blocks.js:27848 js/editor_blocks.js:28323
+#: js/editor_blocks.js:28375 js/editor_blocks.js:29334
+msgid "Columns"
+msgstr "Sütunlar"
+
+#. AI-generated
+#: js/editor_blocks.js:16839
+msgid "Sets the number of columns"
+msgstr "Sütun sayısını ayarlar"
+
+#. AI-generated
+#: js/editor_blocks.js:16843
+msgid "Column / Container Background"
+msgstr "Sütun / kapsayıcı arka planı"
+
+#. AI-generated
+#: js/editor_blocks.js:16844
+msgid "Background settings for the container or columns."
+msgstr "Kapsayıcı veya sütunların arka plan ayarları."
+
+#. AI-generated
+#: js/editor_blocks.js:16849
+msgid "Change the shape of the image"
+msgstr "Resmin şeklini değiştir"
+
+#. AI-generated
+#: js/editor_blocks.js:16853 js/editor_blocks.js:16858
+msgid "Image size"
+msgstr "Görüntü boyutu"
+
+#. AI-generated
+#: js/editor_blocks.js:16854
+msgid ""
+"Sets the image display size to thumbnail, medium, large or full size. A "
+"smaller image size will also load faster."
+msgstr ""
+"Görüntüyü küçük, orta, büyük veya orijinal boyutta gösterir. Küçük bir "
+"görüntü boyutu aynı zamanda daha hızlı yüklenecektir."
+
+#. AI-generated
+#: js/editor_blocks.js:16859
+msgid "Adjusts the image size / width while preseving the aspect ratio"
+msgstr "Boyutunu / genişliğini ayarlar ve oranını korurken önizleme yapar"
+
+#. AI-generated
+#: js/editor_blocks.js:16863 js/editor_blocks.js:17474
+msgid "Image width"
+msgstr "Görüntü genişliği"
+
+#. AI-generated
+#: js/editor_blocks.js:16864 js/editor_blocks.js:17475
+msgid "Adjusts the image width"
+msgstr "Görüntü genişliğini ayarlar"
+
+#. AI-generated
+#: js/editor_blocks.js:16868 js/editor_blocks.js:17479
+msgid "Image height"
+msgstr "Görüntü yüksekliği"
+
+#. AI-generated
+#: js/editor_blocks.js:16869 js/editor_blocks.js:17480
+msgid "Adjusts the image height"
+msgstr "Görüntü yüksekliğini ayarlar"
+
+#. AI-generated
+#: js/editor_blocks.js:16873
+msgid "Force Square Image"
+msgstr "Kare Görüntüyü Zorla"
+
+#. AI-generated
+#: js/editor_blocks.js:16874
+msgid "Crops image into a square"
+msgstr "Görüntüyü kareye kırpma"
+
+#. AI-generated
+#: js/editor_blocks.js:16878
+msgid "Border radius (of image)"
+msgstr "Kenar Yuvarlama (görüntü için)"
+
+#. AI-generated
+#: js/editor_blocks.js:16879
+msgid "Adjusts the radius of image corners to make them more rounded"
+msgstr "Görüntü köşelerinin yarıçapını ayarlar ve daha yuvarlak hale getirir"
+
+#. AI-generated
+#: js/editor_blocks.js:16883
+msgid "Shadow (of image)"
+msgstr "Görüntünün gölgesi"
+
+#. AI-generated
+#: js/editor_blocks.js:16884
+msgid "Adjusts the intensity of the image shadow"
+msgstr "Görüntünün gölge yoğunluğunu ayarlar"
+
+#. AI-generated
+#: js/editor_blocks.js:16889
+msgid ""
+"Change the font family, size, weight and spacing of the font of this text"
+msgstr ""
+"Bu metnin yazı tipi ailesini, boyutunu, kalınlığını ve aralığını değiştirin"
+
+#. AI-generated
+#: js/editor_blocks.js:16893
+msgid "Font family"
+msgstr "Yazı tipi ailesi"
+
+#. AI-generated
+#: js/editor_blocks.js:16894
+msgid "Sets the font set to be used for the element"
+msgstr "Eleman için kullanılacak yazı tipi setini ayarlar"
+
+#. AI-generated
+#: js/editor_blocks.js:16898
+msgid "Font size"
+msgstr "Yazı tipi boyutu"
+
+#. AI-generated
+#: js/editor_blocks.js:16899
+msgid "Sets the size of text characters"
+msgstr "Metin karakterlerinin boyutunu ayarlar"
+
+#. AI-generated
+#: js/editor_blocks.js:16903
+msgid "Font weight"
+msgstr "Yazı tipi kalınlığı"
+
+#. AI-generated
+#: js/editor_blocks.js:16904
+msgid "Sets the thinness or thickness of text characters"
+msgstr "Metin karakterlerinin ince veya kalın olmasını ayarlar"
+
+#. AI-generated
+#: js/editor_blocks.js:16909
+msgid "Sets the usage of upper or lower case"
+msgstr "Büyük veya küçük harf kullanımını ayarlar"
+
+#. AI-generated
+#: js/editor_blocks.js:16913
+msgid "Line height"
+msgstr "Satır yüksekliği"
+
+#. AI-generated
+#: js/editor_blocks.js:16914
+msgid "Sets the vertical distance between lines of text"
+msgstr "Yazı satırları arasındaki dikey mesafeyi ayarlar"
+
+#. AI-generated
+#: js/editor_blocks.js:16918
+msgid "Letter spacing"
+msgstr "Harf aralığı"
+
+#. AI-generated
+#: js/editor_blocks.js:16919
+msgid "Sets the distance or space between letters"
+msgstr "Harfler arasındaki mesafeyi veya boşluğu ayarlar"
+
+#. AI-generated
+#: js/editor_blocks.js:16923
+msgid "Image alignment"
+msgstr "Görüntü hizalama"
+
+#. AI-generated
+#: js/editor_blocks.js:16924 js/editor_blocks.js:17340
+msgid "Adjusts the placement of the image to align left, center or right"
+msgstr "Görüntünün sola, ortaya veya sağa hizalanmasını ayarlar"
+
+#. AI-generated
+#: js/editor_blocks.js:16928
+msgid "Number alignment"
+msgstr "Sayı hizalama"
+
+#. AI-generated
+#: js/editor_blocks.js:16929
+msgid "Adjusts the placement of the number to align left, center or right"
+msgstr "Sayının sola, ortaya veya sağa hizalanmasını ayarlar"
+
+#. AI-generated
+#: js/editor_blocks.js:16933
+msgid "Icon alignment"
+msgstr "Simge hizalama"
+
+#. AI-generated
+#: js/editor_blocks.js:16934
+msgid "Adjusts the placement of the icon to align left, center or right"
+msgstr "İconun yerleştirilmesini sola, ortaya veya sağa hizalı olarak ayarlar"
+
+#. AI-generated
+#: js/editor_blocks.js:16938
+msgid "Title / subtitle alignment"
+msgstr "Başlık / alt başlık hizalama"
+
+#. AI-generated
+#: js/editor_blocks.js:16939
+msgid ""
+"Adjusts the placement of the title or subtitle to align left, center or "
+"right"
+msgstr ""
+"Başlık veya alt başlığın yerleştirilmesini sola, ortaya veya sağa hizalı "
+"olarak ayarlar"
+
+#. AI-generated
+#: js/editor_blocks.js:16943
+msgid "Name / position alignment"
+msgstr "Ad / pozisyon hizalama"
+
+#. AI-generated
+#: js/editor_blocks.js:16944
+msgid ""
+"Adjusts the placement of the name or position to align left, center or right"
+msgstr ""
+"Ad veya pozisyonun yerleştirilmesini sola, ortaya veya sağa hizalı olarak "
+"ayarlar"
+
+#. AI-generated
+#: js/editor_blocks.js:16948
+msgid "Description / text alignment"
+msgstr "Açıklama / metin hizalama"
+
+#. AI-generated
+#: js/editor_blocks.js:16949
+msgid "Adjusts the placement of the text to align left, center or right"
+msgstr "Metnin yerleştirilmesini sola, ortaya veya sağa hizalı olarak ayarlar"
+
+#. AI-generated
+#: js/editor_blocks.js:16953
+msgid "Button / link alignment"
+msgstr "Düğme / bağlantı hizalama"
+
+#. AI-generated
+#: js/editor_blocks.js:16954
+msgid ""
+"Adjusts the placement of the button or link to align left, center or right"
+msgstr ""
+"Düğme veya bağlantı yerleştirilmesini sola, ortaya veya sağa hizalı olarak "
+"ayarlar"
+
+#. AI-generated
+#: js/editor_blocks.js:16958
+msgid "Button padding"
+msgstr "Düğme aralığı"
+
+#. AI-generated
+#: js/editor_blocks.js:16959
+msgid "Adjusts the space between the button text and button borders"
+msgstr "Düğme metni ile düğme kenarları arasındaki boşluğu ayarlar"
+
+#. AI-generated
+#: js/editor_blocks.js:16963
+msgid "Button vertical padding"
+msgstr "Düğme dikey iç boşluk"
+
+#. AI-generated
+#: js/editor_blocks.js:16964
+msgid ""
+"Adjusts the space between the button text and button's top and bottom "
+"borders"
+msgstr ""
+"Düğme metni ile düğmenin üst ve alt kenarları arasındaki boşluğu ayarlar"
+
+#. AI-generated
+#: js/editor_blocks.js:16968
+msgid "Button horizontal padding"
+msgstr "Düğme yatay iç boşluk"
+
+#. AI-generated
+#: js/editor_blocks.js:16969
+msgid "Adjusts the space between the button text and button's side borders"
+msgstr "Düğme metni ile düğmenin yan kenarları arasındaki boşluğu ayarlar"
+
+#. AI-generated
+#: js/editor_blocks.js:16973
+msgid "Button size"
+msgstr "Düğme boyutu"
+
+#. AI-generated
+#: js/editor_blocks.js:16974
+msgid ""
+"Sets the size of the button. Choose from tiny, small, normal, medium or "
+"large."
+msgstr ""
+"Düğmenin boyutunu ayarlar. Küçük, normal, orta veya büyük seçeneklerinden "
+"birini seçin."
+
+#. AI-generated
+#: js/editor_blocks.js:16978 js/editor_blocks.js:17073
+msgid "Hover effect"
+msgstr "Fare geçerken etkisi"
+
+#. AI-generated
+#: js/editor_blocks.js:16979 js/editor_blocks.js:17074
+msgid "Triggers animation or effects when you mouse over"
+msgstr "Fareyi üzerine getirdiğinizde animasyonu veya etkisini başlatır"
+
+#. AI-generated
+#: js/editor_blocks.js:16983
+msgid "Hover opacity"
+msgstr "Fare geçerken saydamlık"
+
+#. AI-generated
+#: js/editor_blocks.js:16984
+msgid "Adjusts the transparency of the button when you mouse over"
+msgstr "Fareyle üzerine gelindiğinde düğmenin şeffaflığını ayarlar"
+
+#. AI-generated
+#: js/editor_blocks.js:16988
+msgid "Hover colors"
+msgstr "Fareyle üzerine geldiğindeki renkler"
+
+#. AI-generated
+#: js/editor_blocks.js:16989
+msgid "Triggers a change in color when you mouse over"
+msgstr "Fareyle üzerine gelindiğinde renk değişikliği başlatabilir"
+
+#. AI-generated
+#: js/editor_blocks.js:16993
+msgid "Button shadow"
+msgstr "Düğme gölgesi"
+
+#. AI-generated
+#: js/editor_blocks.js:16994
+msgid "Adjusts the intensity of the button shadow"
+msgstr "Düğme gölgesinin yoğunluğunu ayarlar"
+
+#. AI-generated
+#: js/editor_blocks.js:16998
+msgid "Button border radius"
+msgstr "Düğme kenar Yuvarlaklığı"
+
+#. AI-generated
+#: js/editor_blocks.js:16999
+msgid "Adjusts the radius of button corners to make them more rounded"
+msgstr "Düğme köşelerinin yuvarlaklığını ayarlar"
+
+#. AI-generated
+#: js/editor_blocks.js:17003
+msgid "Button color type"
+msgstr "Düğme rengi türü"
+
+#. AI-generated
+#: js/editor_blocks.js:17004
+msgid "Sets the button color type to single or gradient"
+msgstr "Düğme rengi türünü tek renkli veya gradyan olarak ayarlar"
+
+#. AI-generated
+#: js/editor_blocks.js:17008
+msgid "Change to normal button on hover"
+msgstr "Fareyle üzerine geldiğinde normal düğmeye dönüştür"
+
+#. AI-generated
+#: js/editor_blocks.js:17009
+msgid "Triggers change from ghost to normal button when you mouse over"
+msgstr "Fareyle geçtiğinizde hayalet butonu normal butona dönüştürür"
+
+#. AI-generated
+#: js/editor_blocks.js:17013
+msgid "Collapse buttons on"
+msgstr "Butonları daralt"
+
+#. AI-generated
+#: js/editor_blocks.js:17014
+msgid "Sets when buttons will be triggered to arrange vertically"
+msgstr "Butonların dikey olarak Düzenleneceği zamanı ayarlar"
+
+#. AI-generated
+#: js/editor_blocks.js:17019
+msgid "Adjusts the space between block elements"
+msgstr "Blok elemanları arasındaki boşluğu ayarlar"
+
+#. AI-generated
+#: js/editor_blocks.js:17023
+msgid "Block title spacing"
+msgstr "Blok başlığı boşluğu"
+
+#. AI-generated
+#: js/editor_blocks.js:17024
+msgid "Adjusts the space below the block title"
+msgstr "Blok başlığı altındaki boşluğu ayarlar"
+
+#. AI-generated
+#: js/editor_blocks.js:17028
+msgid "Block description spacing"
+msgstr "Blok açıklaması boşluğu"
+
+#. AI-generated
+#: js/editor_blocks.js:17029
+msgid "Adjusts the space below the block description"
+msgstr "Blok açıklamasının altındaki boşluğu ayarlar"
+
+#. AI-generated
+#: js/editor_blocks.js:17033
+msgid "Image spacing"
+msgstr "Resim boşluğu"
+
+#. AI-generated
+#: js/editor_blocks.js:17034 js/editor_blocks.js:17370
+msgid "Adjusts the space below the image"
+msgstr "Resmin altındaki boşluğu ayarlar"
+
+#. AI-generated
+#: js/editor_blocks.js:17038
+msgid "Number spacing"
+msgstr "Sayı aralığı"
+
+#. AI-generated
+#: js/editor_blocks.js:17039
+msgid "Adjusts the space below the number"
+msgstr "Sayının altındaki alanı ayarlar"
+
+#. AI-generated
+#: js/editor_blocks.js:17043
+msgid "Icon spacing"
+msgstr "Simge aralığı"
+
+#. AI-generated
+#: js/editor_blocks.js:17044
+msgid "Adjusts the space below the icon"
+msgstr "Simgenin altındaki alanı ayarlar"
+
+#. AI-generated
+#: js/editor_blocks.js:17048
+msgid "Title spacing"
+msgstr "Başlık aralığı"
+
+#. AI-generated
+#: js/editor_blocks.js:17049 js/editor_blocks.js:17275
+#: js/editor_blocks.js:17375 js/editor_blocks.js:17425
+msgid "Adjusts the space below the title"
+msgstr "Başlığın altındaki alanı ayarlar"
+
+#. AI-generated
+#: js/editor_blocks.js:17053
+msgid "Name / position spacing"
+msgstr "Ad / pozisyon aralığı"
+
+#. AI-generated
+#: js/editor_blocks.js:17054
+msgid "Adjusts the space below the name / position"
+msgstr "Ad / pozisyonun altındaki alanı ayarlar"
+
+#. AI-generated
+#: js/editor_blocks.js:17058 js/editor_blocks.js:17394
+#: js/editor_blocks.js:17434
+msgid "Description Spacing"
+msgstr "Açıklama Aralığı"
+
+#. AI-generated
+#: js/editor_blocks.js:17059 js/editor_blocks.js:17395
+#: js/editor_blocks.js:17435
+msgid "Adjusts the space below the description"
+msgstr "Açıklamanın altındaki alanı ayarlar"
+
+#. AI-generated
+#: js/editor_blocks.js:17063
+msgid "Button spacing"
+msgstr "Düğme aralığı"
+
+#. AI-generated
+#: js/editor_blocks.js:17064
+msgid "Adjusts the space beloe the button"
+msgstr "Düğmenin altındaki alanı ayarlar"
+
+#. AI-generated
+#: js/editor_blocks.js:17068
+msgid "Button spacing gap"
+msgstr "Düğme boşluğu aralığı"
+
+#. AI-generated
+#: js/editor_blocks.js:17069
+msgid "Adjusts the gap between the buttons"
+msgstr "Düğmeler arasındaki boşluğu ayarlar"
+
+#. AI-generated
+#: js/editor_blocks.js:17078
+msgid "Background Toggle On/Off"
+msgstr "Arka Plan Aç/Kapa"
+
+#. AI-generated
+#: js/editor_blocks.js:17079
+msgid ""
+"Turns the block background on/off. Turn on to enable different background "
+"settings."
+msgstr ""
+"Blok arka planını açar/kapatar. Farklı arka plan ayarlarını etkinleştirmek "
+"için açın."
+
+#. AI-generated
+#: js/editor_blocks.js:17085
+msgid "Adjusts the transparency of the background color"
+msgstr "Arka plan renginin şeffaflığını ayarlar"
+
+#. AI-generated
+#: js/editor_blocks.js:17090
+msgid "Adjusts the intensity of the background media tint"
+msgstr "Arka plan medyasının tonunu ayarlar"
+
+#. AI-generated
+#: js/editor_blocks.js:17094
+msgid "Color type"
+msgstr "Renk tipi"
+
+#. AI-generated
+#: js/editor_blocks.js:17095
+msgid "Sets the color to either a single color or a gradient"
+msgstr "Rengi tek bir renk veya gradyan olarak ayarlar"
+
+#. AI-generated
+#: js/editor_blocks.js:17100
+msgid "Keeps the background image fixed in place while scrolling"
+msgstr "Arka plan görüntüsünü kaydırırken sabit tutar"
+
+#. AI-generated
+#: js/editor_blocks.js:17104
+msgid "Gradient direction"
+msgstr "Gradyan yönü"
+
+#. AI-generated
+#: js/editor_blocks.js:17105
+msgid "Sets the direction (in degrees) of the colors"
+msgstr "Renklerin yönünü (derece cinsinden) ayarlar"
+
+#. AI-generated
+#: js/editor_blocks.js:17109
+msgid "Gradient Color location"
+msgstr "Gradyan rengi konumu"
+
+#. AI-generated
+#: js/editor_blocks.js:17110
+msgid "Sets the placement of each color in relation to the other color"
+msgstr "Her bir renkın diğer rene göre yerini ayarlar"
+
+#. AI-generated
+#: js/editor_blocks.js:17115
+msgid "Chooses which part of the background image will be the focal point"
+msgstr "Arka plan görüntüsünün odak noktasını seçer"
+
+#. AI-generated
+#: js/editor_blocks.js:17120
+msgid "Covers the background with tiled images"
+msgstr "Arka planı döşeme görüntülerle kaplar"
+
+#. AI-generated
+#: js/editor_blocks.js:17125
+msgid "Sets the display image size"
+msgstr "Görüntü boyutunu ayarlar"
+
+#. AI-generated
+#: js/editor_blocks.js:17130
+msgid ""
+"Sets how this background gradient/image blends into the other background"
+msgstr ""
+"Bu arka plan gradyanını/görüntüsünü diğer arka planla nasıl karışacağını "
+"ayarlar"
+
+#. AI-generated
+#: js/editor_blocks.js:17134
+msgid "Separator Top On and Off"
+msgstr "Ayrac Üstü Aç/Kapa"
+
+#. AI-generated
+#: js/editor_blocks.js:17135
+msgid ""
+"Turns the top separator on/off. Turn on to enable different separator "
+"settings."
+msgstr ""
+"Üst ayırıcıyı aç/kapat. Farklı ayırıcı ayarlarını etkinleştirmek için açın."
+
+#. AI-generated
+#: js/editor_blocks.js:17139
+msgid "Separator Bottom On and Off"
+msgstr "Alt Ayırıcıyı Aç/Kapat"
+
+#. AI-generated
+#: js/editor_blocks.js:17140
+msgid ""
+"Turns the bottom separator on/off. Turn on to enable different separator "
+"settings."
+msgstr ""
+"Alt ayırıcıyı aç/kapat. Farklı ayırıcı ayarlarını etkinleştirmek için açın."
+
+#. AI-generated
+#: js/editor_blocks.js:17144
+msgid "Separator height"
+msgstr "Ayırıcı yüksekliği"
+
+#. AI-generated
+#: js/editor_blocks.js:17145
+msgid "Adjusts the height of the separator to stretch or compress vertically"
+msgstr ""
+"Ayırıcının dikey olarak uzamasını veya sıkışmasını sağlamak için ayırıcı "
+"yüksekliğini ayarlar"
+
+#. AI-generated
+#: js/editor_blocks.js:17149
+msgid "Separator width"
+msgstr "Ayırıcı genişliği"
+
+#. AI-generated
+#: js/editor_blocks.js:17150
+msgid "Adusts the width of the separator to stretch or compress horizantally"
+msgstr ""
+"Ayırıcının yatay olarak uzamasını veya sıkışmasını sağlamak için ayırıcı "
+"genişliğini ayarlar"
+
+#. AI-generated
+#: js/editor_blocks.js:17155
+msgid ""
+"Adjusts the intensity of the separator shadow and makes the separator more "
+"prominent"
+msgstr ""
+"Ayırıcı gölgesinin yoğunluğunu ayarlar ve ayırıcıyı daha belirgin hale "
+"getirir"
+
+#. AI-generated
+#: js/editor_blocks.js:17159 js/editor_blocks.js:18835
+#: js/editor_blocks.js:18907
+msgid "Bring to Front"
+msgstr "Öne Getir"
+
+#. AI-generated
+#: js/editor_blocks.js:17160
+msgid "Brings the separator layer in front of other block elements"
+msgstr "Ayırıcı katmanını diğer blok elemanlarının önüne getirir"
+
+#. AI-generated
+#: js/editor_blocks.js:17164
+msgid "Layer 2"
+msgstr "Katman 2"
+
+#. AI-generated
+#: js/editor_blocks.js:17165
+msgid ""
+"Turns a second separator layer on/off. Turn on to enable the separate layer "
+"settings."
+msgstr ""
+"İkinci ayırma katmanını aç/kapat. Katman ayarlarını etkinleştirmek için "
+"açın."
+
+#. AI-generated
+#: js/editor_blocks.js:17169
+msgid "Layer 3"
+msgstr "Katman 3"
+
+#. AI-generated
+#: js/editor_blocks.js:17170
+msgid ""
+"Turns a third separator layer on/off. Turn on to enable the separate layer "
+"settings."
+msgstr ""
+"Üçüncü ayırma katmanını aç/kapat. Katman ayarlarını etkinleştirmek için "
+"açın."
+
+#. AI-generated
+#: js/editor_blocks.js:17174
+msgid "Layer Opacity"
+msgstr "Katman Saydamlığı"
+
+#. AI-generated
+#: js/editor_blocks.js:17175
+msgid "Adjusts the transparency of the separator layer"
+msgstr "Ayrım katmanının saydamlığını ayarlar"
+
+#. AI-generated
+#: js/editor_blocks.js:17179
+msgid "Layer blend mode"
+msgstr "Katman karışım modu"
+
+#. AI-generated
+#: js/editor_blocks.js:17180
+msgid "Sets how the sepator layer is blended into the background"
+msgstr "Ayrım katmanının arka plana nasıl karıştırılacağını ayarlar"
+
+#. AI-generated
+#: js/editor_blocks.js:17185
+msgid "Adjusts the transparency of the entire block"
+msgstr "Blokun tümünün saydamlığını ayarlar"
+
+#. AI-generated
+#: js/editor_blocks.js:17189 js/editor_blocks.js:17829
+msgid "Z-Index"
+msgstr "Z-Index"
+
+#. AI-generated
+#: js/editor_blocks.js:17190
+msgid ""
+"Sets the stack order of different blocks to make one appear in front of "
+"another. A block with a higher z-index will show up on top of another block "
+"with a lower z-index."
+msgstr ""
+"Farklı blokların z-eksen sıralamasını ayarlar ve bir bloğun diğerinin önüne "
+"çıkmasını sağlar. Daha yüksek z-index değerine sahip bir blok, daha düşük "
+"z-index değerine sahip bir bloğun üzerine gelir."
+
+#. AI-generated
+#: js/editor_blocks.js:17194 js/editor_blocks.js:17934
+msgid "Block Spacing"
+msgstr "Blok Aralığı"
+
+#. AI-generated
+#: js/editor_blocks.js:17195
+msgid "Set margins, paddings and alignment of the block and its content"
+msgstr ""
+"Blok ve içeriğinin kenar boşluklarını, iç boşluklarını ve hizalamasını "
+"ayarlar"
+
+#. AI-generated
+#: js/editor_blocks.js:17199 js/editor_blocks.js:18085
+#: js/editor_blocks.js:18115 js/editor_blocks.js:18143
+msgid "Block Margins"
+msgstr "Blok Kenar Boşlukları"
+
+#. AI-generated
+#: js/editor_blocks.js:17200
+msgid ""
+"Sets the block margin, i.e. the space outside the block between the block "
+"border and the next block"
+msgstr ""
+"Blok kenar boşluğunu ayarlar, yani blok sınırları ile sonraki blok "
+"arasındaki dış boşluğu"
+
+#. AI-generated
+#: js/editor_blocks.js:17204
+msgid "Block Padding"
+msgstr "Blok İç Boşluğu"
+
+#. AI-generated
+#: js/editor_blocks.js:17205
+msgid ""
+"Sets the block padding, i.e. the space inside the block between the column "
+"container and the block border"
+msgstr ""
+"Blok iç boşluğunu ayarlar, yani sütun kapsayıcısı ile blok sınırları "
+"arasındaki içerideki boşluğu"
+
+#. AI-generated
+#: js/editor_blocks.js:17209
+msgid "Min Block Height"
+msgstr "Minimum Blok Yüksekliği"
+
+#. AI-generated
+#: js/editor_blocks.js:17210
+msgid "Adjusts the minimum allowable height of the block"
+msgstr "Blokun en düşük izin verilen yüksekliğini ayarlar"
+
+#. AI-generated
+#: js/editor_blocks.js:17214 js/editor_blocks.js:17254
+#: js/editor_blocks.js:17987 js/editor_blocks.js:17995
+#: js/editor_blocks.js:18003 js/editor_blocks.js:28917
+#: js/editor_blocks.js:28924 js/editor_blocks.js:28931
+#: js/editor_blocks.js:29652
+msgid "Content Vertical Align"
+msgstr "İçerik Dikey Hizalama"
+
+#. AI-generated
+#: js/editor_blocks.js:17215
+msgid ""
+"Sets the placement of the column container to top, center or bottom. "
+"Available when the min. block height is set to higher than default."
+msgstr ""
+"Sütun kapsayıcısının yerleştirilmesini üst, orta veya alt olarak ayarlar. En"
+" düşük blok yüksekliği varsayılan değerden yüksek olduğunda kullanılabilir."
+
+#. AI-generated
+#: js/editor_blocks.js:17219
+msgid "Max Content Width"
+msgstr "Maksimum İçerik Genişliği"
+
+#. AI-generated
+#: js/editor_blocks.js:17220
+msgid ""
+"Adjusts the maximum allowable width of the block. The settings will depend "
+"on the block width you set on the toolbar."
+msgstr ""
+"Blokun izin verilen maksimum genişliğini ayarlar. Ayarlamalar, araç "
+"çubuğunda belirlediğiniz blok genişliğine bağlı olacaktır."
+
+#. AI-generated
+#: js/editor_blocks.js:17224 js/editor_blocks.js:18061
+#: js/editor_blocks.js:18069 js/editor_blocks.js:18077
+#: js/editor_blocks.js:28955 js/editor_blocks.js:28962
+#: js/editor_blocks.js:28969 js/editor_blocks.js:29703
+#: js/editor_blocks.js:29710 js/editor_blocks.js:29717
+msgid "Content Horizontal Align"
+msgstr "İçerik Yatay Hizalama"
+
+#. AI-generated
+#: js/editor_blocks.js:17225
+msgid ""
+"Sets the placement of the column container to left, center or right. Not "
+"available when block width is set to full width."
+msgstr ""
+"Sütun kapsayıcısının yerleştirilmesini sola, orta veya sağa ayarlar. Blok "
+"genişliği tam genişlik olarak ayarlandığında kullanılamaz."
+
+#. AI-generated
+#: js/editor_blocks.js:17229 js/editor_blocks.js:18410
+msgid "Column Spacing & More"
+msgstr "Sütun Aralığı & Daha Fazlası"
+
+#. AI-generated
+#: js/editor_blocks.js:17230
+msgid ""
+"Sets column paddings, the space inside the block between the block elements "
+"and the column container border"
+msgstr ""
+"Sütun kenar boşluklarını ayarlar, blok içindeki blok elemanları ve sütun "
+"kapsayıcısı kenarı arasındaki boşluğu temsil eder."
+
+#. AI-generated
+#: js/editor_blocks.js:17235
+msgid ""
+"Sets the column padding, the space inside the block between the block "
+"elements and the column container border"
+msgstr ""
+"Sütun kenar boşluğunu ayarlar, blok içindeki blok elemanları ve sütun "
+"kapsayıcı kenarı arasındaki boşluğu temsil eder."
+
+#. AI-generated
+#: js/editor_blocks.js:17239
+msgid "Column Gap"
+msgstr "Sütun Aralığı"
+
+#. AI-generated
+#: js/editor_blocks.js:17240
+msgid "Sets the distance between two or more columns"
+msgstr "İki veya daha fazla sütun arasındaki mesafeyi ayarlar"
+
+#. AI-generated
+#: js/editor_blocks.js:17244 js/editor_blocks.js:28479
+msgid "Column Vertical Align"
+msgstr "Sütun Dikey Hizalama"
+
+#. AI-generated
+#: js/editor_blocks.js:17245
+msgid ""
+"Sets the placement of the column container to top, center, bottom or "
+"stretch. Available when column heights are different."
+msgstr ""
+"Sütun kapsayıcısının yerleştirilmesini üst, orta, alt veya uzatma olarak "
+"ayarlar. Sütun yükseklikleri farklı olduğunda kullanılabilir."
+
+#. AI-generated
+#: js/editor_blocks.js:17249
+msgid "Min Column Height"
+msgstr "Minimum Sütun Yüksekliği"
+
+#. AI-generated
+#: js/editor_blocks.js:17250
+msgid "Adjusts the minimum allowable height of the column container"
+msgstr "Sütun kapsayıcısının en düşük izin verilen yüksekliğini ayarlar"
+
+#. AI-generated
+#: js/editor_blocks.js:17255
+msgid ""
+"Sets the placement of the block elements to top, center, bottom or stretch. "
+"Available when column heights are different or when min. column height is "
+"set to higher than default."
+msgstr ""
+"Blok öğelerinin yerleştirilmesini üst, orta, alt veya uzatma olarak ayarlar."
+" Sütun yükseklikleri farklı olduğunda veya minimum sütun yüksekliği "
+"varsayılanın üzerinde ayarlandığında kullanılabilir."
+
+#. AI-generated
+#: js/editor_blocks.js:17259 js/editor_blocks.js:21933
+msgid "Close adjacent on open"
+msgstr "Açılışta komşuları kapat"
+
+#. AI-generated
+#: js/editor_blocks.js:17260
+msgid "Automatically closes adjacent accordion panels when clicked"
+msgstr "Tıklandığında komşu accordian panellerini otomatik olarak kapatır"
+
+#. AI-generated
+#: js/editor_blocks.js:17264
+msgid "Closed state Background Color"
+msgstr "Kapalı Durum Arka Plan Rengi"
+
+#. AI-generated
+#: js/editor_blocks.js:17265
+msgid "Sets color of the panel when closed"
+msgstr "Panelin kapalı olduğunda rengini ayarlar"
+
+#. AI-generated
+#: js/editor_blocks.js:17269
+msgid "Accordion Padding"
+msgstr "Accordion Kenar boşluğu"
+
+#. AI-generated
+#: js/editor_blocks.js:17270
+msgid ""
+"Sets the accordion padding, i.e. the space inside the block between the "
+"panel elements and the panel border"
+msgstr ""
+"Akordion boşluğunu ayarlar, yani blokta panel elemanları ile panel kenarlığı"
+" arasındaki alanı"
+
+#. AI-generated
+#: js/editor_blocks.js:17274
+msgid "Accordion Title Spacing"
+msgstr "Akordion Başlık Boşluğu"
+
+#. AI-generated
+#: js/editor_blocks.js:17279 js/editor_blocks.js:22094
+#: js/editor_blocks.js:22739
+msgid "Border"
+msgstr "Kenarlık"
+
+#. AI-generated
+#: js/editor_blocks.js:17280
+msgid ""
+"Adjusts the thickness and color of the border of a closed panel for the "
+"Lined to Colored layout"
+msgstr ""
+"Lined to Colored düzeni için kapalı bir panelin kenarlık kalınlığını ve "
+"rengini ayarlar"
+
+#. AI-generated
+#: js/editor_blocks.js:17284
+msgid "Border Size"
+msgstr "Kenarlık Boyutu"
+
+#. AI-generated
+#: js/editor_blocks.js:17285
+msgid ""
+"Adjusts the thickness of the border of a closed panel for the Lined to "
+"Colored layout"
+msgstr ""
+"Lined to Colored düzeni için kapalı bir panelin kenarlık kalınlığını ayarlar"
+
+#. AI-generated
+#: js/editor_blocks.js:17289
+msgid "Image Column Width"
+msgstr "Resim Sütun Genişliği"
+
+#. AI-generated
+#: js/editor_blocks.js:17290
+msgid "Adjusts the width of the image"
+msgstr "Resmin genişliğini ayarlar"
+
+#. AI-generated
+#: js/editor_blocks.js:17294
+msgid "Container Width"
+msgstr "Konteyner Genişliği"
+
+#. AI-generated
+#: js/editor_blocks.js:17295
+msgid "Adjusts the width of the text and button container"
+msgstr "Metin ve düğme konteynerinin genişliğini ayarlar"
+
+#. AI-generated
+#: js/editor_blocks.js:17299
+msgid "Container Offset"
+msgstr "Konteyner Öteleme"
+
+#. AI-generated
+#: js/editor_blocks.js:17300
+msgid ""
+"Adjusts the relative arrangement of the image and the text and button "
+"contianer"
+msgstr "Görüntü ve metin ile düğme konteynırının göreli yerleşimini ayarlar"
+
+#. AI-generated
+#: js/editor_blocks.js:17304
+msgid "Display as a grid"
+msgstr "İzgara olarak görüntüle"
+
+#. AI-generated
+#: js/editor_blocks.js:17305
+msgid "Displays the list in an evenly-spaced grid arrangement"
+msgstr "Listeyi eşit aralıklı bir izgara düzeninde görüntüler"
+
+#. AI-generated
+#: js/editor_blocks.js:17309 js/editor_blocks.js:29351
+msgid "List Gap"
+msgstr "Liste Aralığı"
+
+#. AI-generated
+#: js/editor_blocks.js:17310
+msgid "Adjusts the space between different list lines"
+msgstr "Farklı liste satırları arasındaki boşluğu ayarlar"
+
+#. AI-generated
+#: js/editor_blocks.js:17314 js/editor_blocks.js:18797
+#: js/editor_blocks.js:18869 js/editor_blocks.js:21493
+#: js/editor_blocks.js:26279 js/editor_blocks.js:26325
+#: js/editor_blocks.js:27928 js/editor_blocks.js:28415
+#: js/editor_blocks.js:28908 js/editor_blocks.js:30234
+#: js/editor_blocks.js:30250 js/editor_blocks.js:30265
+msgid "Height"
+msgstr "Yükseklik"
+
+#. AI-generated
+#: js/editor_blocks.js:17315
+msgid "Adjusts the height of the image box"
+msgstr "Görüntü kutusunun yüksekliğini ayarlar"
+
+#. AI-generated
+#: js/editor_blocks.js:17319 js/editor_blocks.js:22873
+msgid "Dismissible"
+msgstr "Kapatılabilir"
+
+#. AI-generated
+#: js/editor_blocks.js:17320
+msgid "Provides option to close the notification"
+msgstr "Bildirimi kapatma seçeneğini sağlar"
+
+#. AI-generated
+#: js/editor_blocks.js:17324 js/editor_blocks.js:23804
+msgid "Content Order"
+msgstr "İçerik Sıralaması"
+
+#. AI-generated
+#: js/editor_blocks.js:17325
+msgid ""
+"Sets the order of the items displayed (category, title, meta, excerpt) for "
+"each post"
+msgstr ""
+"Görüntülenen öğelerin sırasını ayarlar (kategory, başlık, meta, özete) her "
+"bir gönderi için"
+
+#. AI-generated
+#: js/editor_blocks.js:17329
+msgid "Meta Separator"
+msgstr "Meta Ayırıcı"
+
+#. AI-generated
+#: js/editor_blocks.js:17330
+msgid "Sets the separators between meta items (dot, space, comma, dash, pipe)"
+msgstr ""
+"Meta öğeleri arasındaki ayırıcıları ayarlar (nokta, boşluk, virgül, çizgi, "
+"çubuk)"
+
+#. AI-generated
+#: js/editor_blocks.js:17334
+msgid "Vertical Margin"
+msgstr "Dikey Kenar Boşluğu"
+
+#. AI-generated
+#: js/editor_blocks.js:17335
+msgid ""
+"Adjusts the space between the divider and the vertically adjacent blocks"
+msgstr "Ayırıcı ve dikey olarak komşu bloklar arasındaki alanı ayarlar"
+
+#. AI-generated
+#: js/editor_blocks.js:17339
+msgid "Image Align"
+msgstr "Resim Hizalama"
+
+#. AI-generated
+#: js/editor_blocks.js:17344 js/editor_blocks.js:17449
+msgid "Title Align"
+msgstr "Başlık Hizalama"
+
+#. AI-generated
+#: js/editor_blocks.js:17345 js/editor_blocks.js:17450
+msgid "Adjusts the placement of the title to align left, center or right"
+msgstr "Başlığın sola, orta veya sağa hizalanmasını ayarlar"
+
+#. AI-generated
+#: js/editor_blocks.js:17349
+msgid "Price Align"
+msgstr "Fiyat Hizalama"
+
+#. AI-generated
+#: js/editor_blocks.js:17350
+msgid "Adjusts the placement of the price to align left, center or right"
+msgstr "Fiyatın sola, orta ya da sağa hizalı yerleştirilmesini ayarlar"
+
+#. AI-generated
+#: js/editor_blocks.js:17354
+msgid "Sub Price Align"
+msgstr "Fiyat Hizalama"
+
+#. AI-generated
+#: js/editor_blocks.js:17355 js/editor_blocks.js:17445
+msgid "Adjusts the placement of the subtitle to align left, center or right"
+msgstr "Alt başlığın sola, orta ya da sağa hizalı yerleştirilmesini ayarlar"
+
+#. AI-generated
+#: js/editor_blocks.js:17359
+msgid "Button Align"
+msgstr "Düğme Hizalama"
+
+#. AI-generated
+#: js/editor_blocks.js:17360
+msgid "Adjusts the placement of the button to align left, center or right"
+msgstr "Düğmenin sola, orta ya da sağa hizalı yerleştirilmesini ayarlar"
+
+#. AI-generated
+#: js/editor_blocks.js:17364 js/editor_blocks.js:17454
+msgid "Description Align"
+msgstr "Açıklama Hizalama"
+
+#. AI-generated
+#: js/editor_blocks.js:17365 js/editor_blocks.js:17455
+msgid ""
+"Adjusts the placement of the description to align left, center or right"
+msgstr "Açıklamanın sola, orta ya da sağa hizalı yerleştirilmesini ayarlar"
+
+#. AI-generated
+#: js/editor_blocks.js:17369
+msgid "Image Spacing"
+msgstr "Resim Aralığı"
+
+#. AI-generated
+#: js/editor_blocks.js:17374 js/editor_blocks.js:17424
+msgid "Title Spacing"
+msgstr "Başlık Aralığı"
+
+#. AI-generated
+#: js/editor_blocks.js:17379
+msgid "Price Spacing"
+msgstr "Fiyat Aralığı"
+
+#. AI-generated
+#: js/editor_blocks.js:17380
+msgid "Adjusts the space below the price"
+msgstr "Fiyatın altındaki boşluğu ayarlar"
+
+#. AI-generated
+#: js/editor_blocks.js:17384
+msgid "Sub Price Spacing"
+msgstr "Fiyat Boşluk Ayarı"
+
+#. AI-generated
+#: js/editor_blocks.js:17385 js/editor_blocks.js:17420
+msgid "Adjusts the space below the subtitle"
+msgstr "Alt başlığın altındaki boşluğu ayarlar"
+
+#. AI-generated
+#: js/editor_blocks.js:17389
+msgid "Button Spacing"
+msgstr "Düğme Boşluğu"
+
+#. AI-generated
+#: js/editor_blocks.js:17390
+msgid "Adjusts the space below the button"
+msgstr "Düğmenin altındaki boşluğu ayarlar"
+
+#. AI-generated
+#: js/editor_blocks.js:17399
+msgid "Overlay Color"
+msgstr "Kaplam Renk"
+
+#. AI-generated
+#: js/editor_blocks.js:17400
+msgid "Sets the overlay color of all image boxes"
+msgstr "Tüm resim kutularının kaplama rengini ayarlar"
+
+#. AI-generated
+#: js/editor_blocks.js:17404
+msgid "Overlay Hover Color"
+msgstr "Kaplama Hover Renk"
+
+#. AI-generated
+#: js/editor_blocks.js:17405
+msgid "Triggers change in overlay color when you mouse over"
+msgstr "Fare hover olduğunda kaplama renginde değişiklik yapar"
+
+#. AI-generated
+#: js/editor_blocks.js:17409
+msgid "Image Hover Effect"
+msgstr "Resim Hover Etkisi"
+
+#. AI-generated
+#: js/editor_blocks.js:17410
+msgid "Sets an effect that animates the image"
+msgstr "Görüntüyü animasyonla etkiletilen bir efekt ayarlar"
+
+#. AI-generated
+#: js/editor_blocks.js:17414
+msgid "Box Hover Effect"
+msgstr "Kutu Hover Efekti"
+
+#. AI-generated
+#: js/editor_blocks.js:17415
+msgid "Sets an effect that animates the container of the image"
+msgstr "Görüntünün kapsayıcısını animasyonla etkiletilen bir efekt ayarlar"
+
+#. AI-generated
+#: js/editor_blocks.js:17419
+msgid "Subtitle Spacing"
+msgstr "Alt Başlık Aralığı"
+
+#. AI-generated
+#: js/editor_blocks.js:17429
+msgid "Line Spacing"
+msgstr "Satır Aralığı"
+
+#. AI-generated
+#: js/editor_blocks.js:17430
+msgid "Adjusts the space below the line"
+msgstr "Satırın altındaki alanı ayarlar"
+
+#. AI-generated
+#: js/editor_blocks.js:17439
+msgid "Arrow Spacing"
+msgstr "Ok Aralığı"
+
+#. AI-generated
+#: js/editor_blocks.js:17440
+msgid "Adjusts the space below the arrow"
+msgstr "Okun altındaki alanı ayarlar"
+
+#. AI-generated
+#: js/editor_blocks.js:17444
+msgid "Subtitle Align"
+msgstr "Alt Başlık Hizalama"
+
+#. AI-generated
+#: js/editor_blocks.js:17459
+msgid "Arrow Align"
+msgstr "Ok Hizalama"
+
+#. AI-generated
+#: js/editor_blocks.js:17460
+msgid "Adjusts the placement of the arrow to align left, center or right"
+msgstr "Okunan oku sola, orta veya sağa hizalar"
+
+#. AI-generated
+#: js/editor_blocks.js:17464
+msgid "Video popup width"
+msgstr "Video pop-up genişliği"
+
+#. AI-generated
+#: js/editor_blocks.js:17465
+msgid "Adjusts the width of the video popup container"
+msgstr "Video pop-up kapsayıcısının genişliğini ayarlar"
+
+#. AI-generated
+#: js/editor_blocks.js:17469
+msgid "Video popup height"
+msgstr "Video pop-up yüksekliği"
+
+#. AI-generated
+#: js/editor_blocks.js:17470
+msgid "Adjusts the height of the video popup container"
+msgstr "Video pop-up kapsayıcısının yüksekliğini ayarlar"
+
+#. AI-generated
+#: js/editor_blocks.js:17484
+msgid "Row gap"
+msgstr "Sütun arası boşluk"
+
+#. AI-generated
+#: js/editor_blocks.js:17485
+msgid "Adjusts the vertical row gap between columns"
+msgstr "Sütunlar arasındaki dikey satır boşluğunu ayarlar"
+
+#. AI-generated
+#: js/editor_blocks.js:17489
+msgid "No paddings"
+msgstr "Herhangi bir kenar boşluğu yok"
+
+#. AI-generated
+#: js/editor_blocks.js:17490
+msgid "Removes all outer paddings of the block"
+msgstr "Blokun tüm dış kenar boşluklarını kaldırır"
+
+#. AI-generated
+#: js/editor_blocks.js:17494
+msgid "Column widths"
+msgstr "Sütun genişlikleri"
+
+#. AI-generated
+#: js/editor_blocks.js:17495
+msgid "Adjust the individual widths of each column"
+msgstr "Her sütunun genişliğini ayarla"
+
+#. AI-generated
+#: js/editor_blocks.js:17499
+msgid "Column arrangement"
+msgstr "Sütun düzeni"
+
+#. AI-generated
+#: js/editor_blocks.js:17500
+msgid "Rearrange and move columns around by dragging each handle"
+msgstr "Her(handle) sütunu sürükleyerek yeniden düzenleyin ve taşıyın"
+
+#. AI-generated
+#: js/editor_blocks.js:17537
+msgid "Stop showing tooltips"
+msgstr "İpucuları göstermeyi durdur"
+
+#. AI-generated
+#: js/editor_blocks.js:17549
+msgid "Help"
+msgstr "Yardım"
+
+#. AI-generated
+#: js/editor_blocks.js:17785 js/editor_blocks.js:20857
+#: js/editor_blocks.js:21404 js/editor_blocks.js:21930
+#: js/editor_blocks.js:22724 js/editor_blocks.js:23775
+#: js/editor_blocks.js:26193 js/editor_blocks.js:26639
+#: js/editor_blocks.js:27845 js/editor_blocks.js:28372
+#: js/editor_blocks.js:28901 js/editor_blocks.js:29327
+#: js/editor_blocks.js:29645 js/editor_blocks.js:30231
+msgid "General"
+msgstr "Genel"
+
+#. AI-generated
+#: js/editor_blocks.js:17788
+msgid "Block"
+msgstr "Engelle"
+
+#. AI-generated
+#: js/editor_blocks.js:17792
+msgctxt "HTML Tag"
+msgid "Div"
+msgstr "Blok"
+
+#. AI-generated
+#: js/editor_blocks.js:17793
+msgctxt "HTML Tag"
+msgid "Blockquote"
+msgstr "Alıntı"
+
+#. AI-generated
+#: js/editor_blocks.js:17795
+msgctxt "HTML Tag"
+msgid "Section"
+msgstr "Bölüm"
+
+#. AI-generated
+#: js/editor_blocks.js:17796
+msgctxt "HTML Tag"
+msgid "Article"
+msgstr "Makale"
+
+#. AI-generated
+#: js/editor_blocks.js:17798
+msgctxt "HTML Tag"
+msgid "Aside"
+msgstr "Yanlık"
+
+#. AI-generated
+#: js/editor_blocks.js:17799
+msgctxt "HTML Tag"
+msgid "Main"
+msgstr "Ana"
+
+#. AI-generated
+#: js/editor_blocks.js:17801
+msgctxt "HTML Tag"
+msgid "Header"
+msgstr "Başlık"
+
+#. AI-generated
+#: js/editor_blocks.js:17802
+msgctxt "HTML Tag"
+msgid "Footer"
+msgstr "Altbilgi"
+
+#. AI-generated
+#: js/editor_blocks.js:17804
+msgctxt "HTML Tag"
+msgid "Nav"
+msgstr "Navigasyon"
+
+#. AI-generated
+#: js/editor_blocks.js:17805
+msgctxt "HTML Tag"
+msgid "Address"
+msgstr "Adres"
+
+#. AI-generated
+#: js/editor_blocks.js:17807
+msgctxt "HTML Tag"
+msgid "Hgroup"
+msgstr "Hgroup"
+
+#. AI-generated
+#: js/editor_blocks.js:17938 js/editor_blocks.js:17955
+#: js/editor_blocks.js:17971
+msgid "Min. Block Height"
+msgstr "Min. Blok Yüksekliği"
+
+#. AI-generated
+#: js/editor_blocks.js:18011 js/editor_blocks.js:18029
+#: js/editor_blocks.js:18045
+msgid "Max. Content Width"
+msgstr "Maks. İçerik Genişliği"
+
+#. AI-generated
+#: js/editor_blocks.js:18171 js/editor_blocks.js:18200
+#: js/editor_blocks.js:18228
+msgid "Block Paddings"
+msgstr "Blok Aralıkları"
+
+#. AI-generated
+#: js/editor_blocks.js:18497
+msgid "Responsive"
+msgstr "Cevaplı"
+
+#. AI-generated
+#: js/editor_blocks.js:18500
+msgid "Hide on Desktop"
+msgstr "Masaüstünde Gizle"
+
+#. AI-generated
+#: js/editor_blocks.js:18506
+msgid "Hide on Tablet"
+msgstr "Tablette Gizle"
+
+#. AI-generated
+#: js/editor_blocks.js:18512
+msgid "Hide on Mobile"
+msgstr "Mobilde Gizle"
+
+#. AI-generated
+#: js/editor_blocks.js:18644
+msgid "Block Background"
+msgstr "Blok Arkaplanı"
+
+#. AI-generated
+#: js/editor_blocks.js:18654 js/editor_blocks.js:28404
+msgid "No Paddings"
+msgstr "Hiç Aralık"
+
+#. AI-generated
+#: js/editor_blocks.js:18669
+msgid "Align center"
+msgstr "Orta Yatır"
+
+#. AI-generated
+#: js/editor_blocks.js:18676
+msgid "Wide width"
+msgstr "Geniş Genişlik"
+
+#. AI-generated
+#: js/editor_blocks.js:18683
+msgid "Full width"
+msgstr "Tam Genişlik"
+
+#. AI-generated
+#: js/editor_blocks.js:18696
+msgid "Change Alignment"
+msgstr "Hizalama Değiştir"
+
+#. AI-generated
+#: js/editor_blocks.js:18773
+msgid "Top Separator"
+msgstr "Üst Ayırıcı"
+
+#. AI-generated
+#: js/editor_blocks.js:18804 js/editor_blocks.js:18876
+#: js/editor_blocks.js:21456 js/editor_blocks.js:21467
+#: js/editor_blocks.js:21478 js/editor_blocks.js:26263
+#: js/editor_blocks.js:26309 js/editor_blocks.js:27918
+msgid "Width"
+msgstr "Genişlik"
+
+#. AI-generated
+#: js/editor_blocks.js:18816 js/editor_blocks.js:18888
+msgid "Flip Horizontally"
+msgstr "Yatay Yönünü Değiştir"
+
+#. AI-generated
+#: js/editor_blocks.js:18822 js/editor_blocks.js:18894
+msgid "Flip Vertically"
+msgstr "Dikey Yönünü Değiştir"
+
+#. AI-generated
+#: js/editor_blocks.js:18842 js/editor_blocks.js:18914
+#: js/editor_blocks.js:20226 js/editor_blocks.js:20233
+msgid "Say Hello to Gorgeous Separators 👋"
+msgstr "Güzel Ayırıcılar'a Merhaba 👋"
+
+#. AI-generated
+#: js/editor_blocks.js:18843 js/editor_blocks.js:18915
+msgid ""
+"Add a second & third layer to this separator and make it look even sweeter. "
+"This feature is only available on Stackable Premium"
+msgstr ""
+"Bu ayırıcıya ikinci ve üçüncü katman ekleyin ve daha güzel görünmesini "
+"sağlayın. Bu özellik sadece Stackable Premium'da mevcuttur"
+
+#. AI-generated
+#: js/editor_blocks.js:18845
+msgid "Bottom Separator"
+msgstr "Alt Ayırıcı"
+
+#. AI-generated
+#: js/editor_blocks.js:19062 js/editor_blocks.js:19308
+#: js/editor_blocks.js:28049
+msgid "Block Title"
+msgstr "Blok Başlığı"
+
+#. AI-generated
+#: js/editor_blocks.js:19068 js/editor_blocks.js:19234
+#: js/editor_blocks.js:19288 js/editor_blocks.js:19397
+#: js/editor_blocks.js:21692 js/editor_blocks.js:22170
+#: js/editor_blocks.js:23044 js/editor_blocks.js:23186
+#: js/editor_blocks.js:24600 js/editor_blocks.js:24963
+#: js/editor_blocks.js:25770 js/editor_blocks.js:26404
+msgid "Title for This Block"
+msgstr "Bu Blok İçin Başlık"
+
+#. AI-generated
+#: js/editor_blocks.js:19084 js/editor_blocks.js:22062
+#: js/editor_blocks.js:22958 js/editor_blocks.js:26217
+#: js/editor_blocks.js:26729 js/editor_blocks.js:27978
+msgid "Title Color"
+msgstr "Başlık Rengi"
+
+#. AI-generated
+#: js/editor_blocks.js:19086 js/editor_blocks.js:19102
+#: js/editor_blocks.js:19118 js/editor_blocks.js:19166
+#: js/editor_blocks.js:19182 js/editor_blocks.js:19198
+msgid "Max Width"
+msgstr "Maksimum Genişlik"
+
+#. AI-generated
+#: js/editor_blocks.js:19134 js/editor_blocks.js:19214
+msgid "Horizontal Align"
+msgstr "Yatay Hizalama"
+
+#. AI-generated
+#: js/editor_blocks.js:19145 js/editor_blocks.js:19225
+msgid "Text Align"
+msgstr "Metin Hizalama"
+
+#. AI-generated
+#: js/editor_blocks.js:19148 js/editor_blocks.js:19319
+msgid "Block Description"
+msgstr "Blok Açıklaması"
+
+#. AI-generated
+#: js/editor_blocks.js:19164 js/editor_blocks.js:22982
+msgid "Description Color"
+msgstr "Açıklama Rengi"
+
+#. AI-generated
+#: js/editor_blocks.js:19439
+msgid "Designs"
+msgstr "Dизайнlar"
+
+#. AI-generated
+#: js/editor_blocks.js:19441
+msgid "You will not lose your block content when changing designs."
+msgstr "Dизайн değiştirirken blok içeriğinizi kaybetmeyeceksiniz."
+
+#. AI-generated
+#: js/editor_blocks.js:19522
+msgid "Custom CSS"
+msgstr "Özelleştirilmiş CSS"
+
+#. AI-generated
+#: js/editor_blocks.js:19524
+msgid "Say Hello to Custom CSS 👋"
+msgstr "Özelleştirilmiş CSS'e Merhaba 👋"
+
+#. AI-generated
+#: js/editor_blocks.js:19525
+msgid ""
+"Further tweak this block by adding guided custom CSS rules. This feature is "
+"only available on Stackable Premium"
+msgstr ""
+"Bu bloğu daha da özelleştirmek için rehberli özel CSS kuralları ekleyin. Bu "
+"özellik sadece Stackable Premium'da mevcuttur."
+
+#. AI-generated
+#: js/editor_blocks.js:19654 js/editor_blocks.js:19665
+#: js/editor_blocks.js:29918
+msgid "Stackable"
+msgstr "Stackable"
+
+#. AI-generated
+#: js/editor_blocks.js:20223 js/editor_blocks.js:20230
+msgid "Layer"
+msgstr "Katman"
+
+#. AI-generated
+#: js/editor_blocks.js:20227
+msgid ""
+"Add a second layer to this separator and make it look even sweeter. This "
+"feature is only available on Stackable Premium"
+msgstr ""
+"Bu ayırıcıya ikinci bir katman ekleyin ve daha da güzel görünmesini "
+"sağlayın. Bu özellik sadece Stackable Premium'da mevcuttur."
+
+#. AI-generated
+#: js/editor_blocks.js:20234
+msgid ""
+"Add a third layer to this separator and make it look even sweeter. This "
+"feature is only available on Stackable Premium"
+msgstr ""
+"Bu ayırıcıya üçüncü bir katman ekleyin ve daha da güzel görünmesini "
+"sağlayın. Bu özellik sadece Stackable Premium'da mevcuttur."
+
+#. AI-generated
+#: js/editor_blocks.js:20475
+msgid "Round Thin"
+msgstr "Yuvarlak İnce"
+
+#. AI-generated
+#: js/editor_blocks.js:20476
+msgid "Round"
+msgstr "Yuvarlak"
+
+#. AI-generated
+#: js/editor_blocks.js:20477
+msgid "Round Thick"
+msgstr "Yuvarlak Kalın"
+
+#. AI-generated
+#: js/editor_blocks.js:20478
+msgid "Round Fat"
+msgstr "Yuvarlak Şişman"
+
+#. AI-generated
+#: js/editor_blocks.js:20479
+msgid "Square Thin"
+msgstr "Kare İnce"
+
+#. AI-generated
+#: js/editor_blocks.js:20481
+msgid "Square Simple"
+msgstr "Kare Basit"
+
+#. AI-generated
+#: js/editor_blocks.js:20482
+msgid "Square Modern"
+msgstr "Kare Modern"
+
+#. AI-generated
+#: js/editor_blocks.js:20483
+msgid "Square Fat"
+msgstr "Kare Şişman"
+
+#. AI-generated
+#: js/editor_blocks.js:20830
+msgid "Centered Quote"
+msgstr "Merkezi Alıntı"
+
+#. AI-generated
+#: js/editor_blocks.js:20835
+msgid "Huge"
+msgstr "Çok Büyük"
+
+#. AI-generated
+#: js/editor_blocks.js:20863 js/editor_blocks.js:21429
+#: js/editor_blocks.js:21955 js/editor_blocks.js:22767
+#: js/editor_blocks.js:23884 js/editor_blocks.js:28979
+#: js/editor_blocks.js:29727
+msgid "Container"
+msgstr "Kapsayıcı"
+
+#. AI-generated
+#: js/editor_blocks.js:20868 js/editor_blocks.js:20869
+#: js/editor_blocks.js:21432 js/editor_blocks.js:21433
+#: js/editor_blocks.js:21959 js/editor_blocks.js:21960
+#: js/editor_blocks.js:22772 js/editor_blocks.js:22773
+#: js/editor_blocks.js:23889 js/editor_blocks.js:23890
+#: js/editor_blocks.js:28984 js/editor_blocks.js:28985
+#: js/editor_blocks.js:29732 js/editor_blocks.js:29733
+msgid "Background"
+msgstr "Arka Plan"
+
+#. AI-generated
+#: js/editor_blocks.js:20921 js/editor_blocks.js:22825
+#: js/editor_blocks.js:23950 js/editor_blocks.js:26662
+#: js/editor_blocks.js:27870 js/editor_blocks.js:29037
+#: js/editor_blocks.js:29785
+msgid "Paddings"
+msgstr "Yatay/Yükseksel Boşluklar"
+
+#. AI-generated
+#: js/editor_blocks.js:20925
+msgid "Quotation Mark"
+msgstr "Alıntı İşareti"
+
+#. AI-generated
+#: js/editor_blocks.js:20965
+msgid "Horizontal Position"
+msgstr "Yatay Konum"
+
+#. AI-generated
+#: js/editor_blocks.js:20975
+msgid "Vertical Position"
+msgstr "Dikey Konum"
+
+#. AI-generated
+#: js/editor_blocks.js:20981 js/editor_blocks.js:27900
+#: js/editor_blocks.js:27938
+msgid "Text"
+msgstr "Metin"
+
+#. AI-generated
+#: js/editor_blocks.js:21149 js/editor_blocks.js:21309
+msgid "Normal Play Button"
+msgstr "Dikey Oynatma Düğmesi"
+
+#. AI-generated
+#: js/editor_blocks.js:21149 js/editor_blocks.js:21311
+msgid "Play Button with Circle"
+msgstr "Daireli Oynatma Düğmesi"
+
+#. AI-generated
+#: js/editor_blocks.js:21149 js/editor_blocks.js:21312
+msgid "Outline Play Button"
+msgstr "Kontur Oynatma Düğmesi"
+
+#. AI-generated
+#: js/editor_blocks.js:21407
+msgid "Popup Option #1: Upload Video"
+msgstr "Açılır Seçenek #1: Video Yükleme"
+
+#. AI-generated
+#: js/editor_blocks.js:21419
+msgid "Popup Option #2: Video URL"
+msgstr "Açılır Seçenek #2: Video URL"
+
+#. AI-generated
+#: js/editor_blocks.js:21420
+msgid "Paste a Youtube / Vimeo URL"
+msgstr "Youtube / Vimeo URL'sini yapıştırın"
+
+#. AI-generated
+#: js/editor_blocks.js:21526
+msgid "Play Button"
+msgstr "Oynatma Düğmesi"
+
+#. AI-generated
+#: js/editor_blocks.js:21530
+msgid "Button Style"
+msgstr "Düğme Stili"
+
+#. AI-generated
+#: js/editor_blocks.js:21901
+msgid "Lined to Colored"
+msgstr "Çizgili Renklendirilmiş"
+
+#. AI-generated
+#: js/editor_blocks.js:21906
+msgid "Colored"
+msgstr "Renklendirilmiş"
+
+#. AI-generated
+#: js/editor_blocks.js:21940
+msgid "Open at the start"
+msgstr "Başlangıçta aç"
+
+#. AI-generated
+#: js/editor_blocks.js:21946
+msgid "Reverse arrow"
+msgstr "Ters ok"
+
+#. AI-generated
+#: js/editor_blocks.js:22013
+msgid "Closed State Background Color"
+msgstr "Kapalı Durum Arka Plan Rengi"
+
+#. AI-generated
+#: js/editor_blocks.js:22019
+msgid "Padding"
+msgstr "Yatay Kenar Boşluğu"
+
+#. AI-generated
+#: js/editor_blocks.js:22680
+msgid "Success"
+msgstr "Başarılı"
+
+#. AI-generated
+#: js/editor_blocks.js:22682
+msgid "Error"
+msgstr "Hata"
+
+#. AI-generated
+#: js/editor_blocks.js:22683
+msgid "Warning"
+msgstr "Uyarı"
+
+#. AI-generated
+#: js/editor_blocks.js:22693
+msgid "Bordered"
+msgstr "Sınırlandırılmış"
+
+#. AI-generated
+#: js/editor_blocks.js:22702
+msgid "Large Icon"
+msgstr "Büyük İkon"
+
+#. AI-generated
+#: js/editor_blocks.js:22727
+msgid "Notification Type"
+msgstr "Bildirim Türü"
+
+#. AI-generated
+#: js/editor_blocks.js:22746
+msgid "Border Thickness"
+msgstr "Kenar Kalınlığı"
+
+#. AI-generated
+#: js/editor_blocks.js:22855 js/editor_blocks.js:22967
+#: js/editor_blocks.js:27195
+msgid "Description"
+msgstr "Açıklama"
+
+#. AI-generated
+#: js/editor_blocks.js:22866 js/editor_blocks.js:22991
+msgid "Button"
+msgstr "Düğme"
+
+#. AI-generated
+#: js/editor_blocks.js:22917
+msgid "Icon Location"
+msgstr "İkon Konumu"
+
+#. AI-generated
+#: js/editor_blocks.js:23586
+msgid "Post Type"
+msgstr "Yazı Tipi"
+
+#. AI-generated
+#: js/editor_blocks.js:23594
+msgid "Filter by Taxonomy"
+msgstr "Taksonomiye Göre Filtrele"
+
+#. AI-generated
+#: js/editor_blocks.js:23601
+msgid "Taxonomy Filter Type"
+msgstr "Taksonomi Filtre Türü"
+
+#. AI-generated
+#: js/editor_blocks.js:23603
+msgid "Included In"
+msgstr "İçerdiği"
+
+#. AI-generated
+#: js/editor_blocks.js:23605
+msgid "Not In"
+msgstr "Dahil Değil"
+
+#. AI-generated
+#: js/editor_blocks.js:23717
+msgid "List"
+msgstr "Liste"
+
+#. AI-generated
+#: js/editor_blocks.js:23718 js/editor_blocks.js:23723
+msgid "Portfolio"
+msgstr "Portföy"
+
+#. AI-generated
+#: js/editor_blocks.js:23728 js/editor_blocks.js:23738
+msgid "Vertical Card"
+msgstr "Dikey Kart"
+
+#. AI-generated
+#: js/editor_blocks.js:23733
+msgid "Horizontal Card"
+msgstr "Yatay Kart"
+
+#. AI-generated
+#: js/editor_blocks.js:23742
+msgid "Image Card"
+msgstr "Görsel Kart"
+
+#. AI-generated
+#: js/editor_blocks.js:23773 js/editor_blocks.js:24002
+#: js/editor_blocks.js:24171
+msgid "Meta"
+msgstr "Meta"
+
+#. AI-generated
+#: js/editor_blocks.js:23773 js/editor_blocks.js:23991
+#: js/editor_blocks.js:24137
+msgid "Excerpt"
+msgstr "Özet"
+
+#. AI-generated
+#: js/editor_blocks.js:23836
+msgid "Posts Settings"
+msgstr "Gönderi Ayarları"
+
+#. AI-generated
+#: js/editor_blocks.js:23839
+msgid "Number of items"
+msgstr "Eleman sayısı"
+
+#. AI-generated
+#: js/editor_blocks.js:23849
+msgid "Order by"
+msgstr "Sırala göre"
+
+#. AI-generated
+#: js/editor_blocks.js:23851
+msgid "Newest to Oldest"
+msgstr "Yeniden Eskiye"
+
+#. AI-generated
+#: js/editor_blocks.js:23854
+msgid "Oldest to Newest"
+msgstr "Eskiden Yeniye"
+
+#. AI-generated
+#: js/editor_blocks.js:23856
+msgid "A → Z"
+msgstr "A → Z"
+
+#. AI-generated
+#: js/editor_blocks.js:23857
+msgid "Z → A"
+msgstr "Z → A"
+
+#. AI-generated
+#: js/editor_blocks.js:23860
+msgid "Last Modified to Oldest"
+msgstr "Son Değişiklikten Eskiye"
+
+#. AI-generated
+#: js/editor_blocks.js:23863
+msgid "Oldest Modified to Last"
+msgstr "Eskiden Son Değişikliğa"
+
+#. AI-generated
+#: js/editor_blocks.js:23866
+msgid "Menu Order"
+msgstr "Menü Sırası"
+
+#. AI-generated
+#: js/editor_blocks.js:23868
+msgid "Random"
+msgstr "Rastgele"
+
+#. AI-generated
+#: js/editor_blocks.js:24013
+msgid "Read More"
+msgstr "Daha Fazla Oku"
+
+#. AI-generated
+#: js/editor_blocks.js:24024
+msgid "Load More"
+msgstr "Daha Fazla Yükle"
+
+#. AI-generated
+#: js/editor_blocks.js:24031
+msgid "Featured Image"
+msgstr "Öne Çıkan Görsel"
+
+#. AI-generated
+#: js/editor_blocks.js:24062
+msgid "Image Height"
+msgstr "Görsel Yüksekliği"
+
+#. AI-generated
+#: js/editor_blocks.js:24083
+msgid "Highlighted"
+msgstr "Vurgulu"
+
+#. AI-generated
+#: js/editor_blocks.js:24095 js/editor_blocks.js:24128
+#: js/editor_blocks.js:24254
+msgid "Hover Color"
+msgstr "Tıklanma Renk"
+
+#. AI-generated
+#: js/editor_blocks.js:24146
+msgid "Excerpt Length"
+msgstr "Özet Uzunluğu"
+
+#. AI-generated
+#: js/editor_blocks.js:24180
+msgid "Show Author"
+msgstr "Yazarı Göster"
+
+#. AI-generated
+#: js/editor_blocks.js:24186
+msgid "Show Date"
+msgstr "Tarihi Göster"
+
+#. AI-generated
+#: js/editor_blocks.js:24192
+msgid "Show Comments"
+msgstr "Yorumları Göster"
+
+#. AI-generated
+#: js/editor_blocks.js:24207
+msgid "Separator"
+msgstr "Ayırıcı"
+
+#. AI-generated
+#: js/editor_blocks.js:24208
+msgid "Default (Dot)"
+msgstr "Varsayılan (Nokta)"
+
+#. AI-generated
+#: js/editor_blocks.js:24209
+msgid "Space"
+msgstr "Boşluk"
+
+#. AI-generated
+#: js/editor_blocks.js:24211
+msgid "Comma"
+msgstr "Virgül"
+
+#. AI-generated
+#: js/editor_blocks.js:24212
+msgid "Dash"
+msgstr "Eks"
+
+#. AI-generated
+#: js/editor_blocks.js:24214
+msgid "Pipe"
+msgstr "Çubuk"
+
+#. AI-generated
+#: js/editor_blocks.js:24228
+msgid "Read More Link"
+msgstr "Daha Fazla Linki Oku"
+
+#. AI-generated
+#: js/editor_blocks.js:24237
+msgid "Customize Read More Link"
+msgstr "Daha Fazla Linki Özelleştir"
+
+#. AI-generated
+#: js/editor_blocks.js:24263
+msgid "Load More Button"
+msgstr "Daha Fazla Butonu Yükle"
+
+#. AI-generated
+#: js/editor_blocks.js:24267
+msgid "Say Hello to More Options 👋"
+msgstr "Daha Fazla Seçenekle Tanışın 👋"
+
+#. AI-generated
+#: js/editor_blocks.js:24268
+msgid ""
+"Get a load more button, more post options and Custom Post Types. This "
+"feature is only available on Stackable Premium"
+msgstr ""
+"Daha fazla buton, daha fazla gönderi seçenekleri ve Özel Gönderi Türleri "
+"alabilirsiniz. Bu özellik sadece Stackable Premium'da mevcuttur"
+
+#. AI-generated
+#: js/editor_blocks.js:24315
+msgid "featured"
+msgstr "öne çıkan"
+
+#. AI-generated
+#: js/editor_blocks.js:24320
+msgid "(Untitled)"
+msgstr "(Başlıksız)"
+
+#. AI-generated
+#: js/editor_blocks.js:24337
+msgid "Continue reading"
+msgstr "Devamını oku"
+
+#. AI-generated
+#: js/editor_blocks.js:24378
+msgid "Posts"
+msgstr "Gönderiler"
+
+#. AI-generated
+#: js/editor_blocks.js:24379
+msgid "No posts found."
+msgstr "Gönderi bulunamadı."
+
+#. AI-generated
+#: js/editor_blocks.js:24968
+msgid "Subtitle for this block"
+msgstr "Bu bloğun alt başlığı"
+
+#. AI-generated
+#: js/editor_blocks.js:26226 js/editor_blocks.js:26371
+#: js/editor_blocks.js:27889 js/editor_blocks.js:27994
+#: js/editor_blocks.js:28058
+msgid "Subtitle"
+msgstr "Alt başlık"
+
+#. AI-generated
+#: js/editor_blocks.js:26241 js/editor_blocks.js:28018
+msgid "Subtitle Color"
+msgstr "Alt başlık Rengi"
+
+#. AI-generated
+#: js/editor_blocks.js:26250 js/editor_blocks.js:26349
+msgid "Top Line"
+msgstr "Üst Çizgi"
+
+#. AI-generated
+#: js/editor_blocks.js:26261 js/editor_blocks.js:26307
+msgid "Line Color"
+msgstr "Çizgi Rengi"
+
+#. AI-generated
+#: js/editor_blocks.js:26296 js/editor_blocks.js:26382
+msgid "Bottom Line"
+msgstr "Sonuç"
+
+#. AI-generated
+#: js/editor_blocks.js:26642
+msgid "Number of Icons / Columns"
+msgstr "Simge / Sütun Sayısı"
+
+#. AI-generated
+#: js/editor_blocks.js:26712
+msgid "Title on Top"
+msgstr "Üstte Başlık"
+
+#. AI-generated
+#: js/editor_blocks.js:27816 js/editor_blocks.js:27820
+msgid "Side Title"
+msgstr "Yan Başlık"
+
+#. AI-generated
+#: js/editor_blocks.js:27858
+msgid "Reverse Title"
+msgstr "Ters Başlık"
+
+#. AI-generated
+#: js/editor_blocks.js:27906
+msgid "Column Rule"
+msgstr "Sütun Çizgisi"
+
+#. AI-generated
+#: js/editor_blocks.js:27980
+msgid "Vertical Align"
+msgstr "Dikey Hizalama"
+
+#. AI-generated
+#: js/editor_blocks.js:28003
+msgid "Subtitle on Top"
+msgstr "Üstte Alt Başlık"
+
+#. AI-generated
+#: js/editor_blocks.js:28298
+msgid "Grid"
+msgstr "İzgara"
+
+#. AI-generated
+#: js/editor_blocks.js:28302 js/editor_blocks.js:28307
+msgid "Uneven"
+msgstr "Eşsiz"
+
+#. AI-generated
+#: js/editor_blocks.js:28311
+msgid "Tiled"
+msgstr "Döşeme"
+
+#. AI-generated
+#: js/editor_blocks.js:28355
+msgid "Layouts"
+msgstr "Yerleşimler"
+
+#. AI-generated
+#: js/editor_blocks.js:28420 js/editor_blocks.js:28913
+msgid "Half-screen height"
+msgstr "Yarım ekran yüksekliği"
+
+#. AI-generated
+#: js/editor_blocks.js:28423 js/editor_blocks.js:28915
+msgid "Full-screen height"
+msgstr "Tam ekran yüksekliği"
+
+#. AI-generated
+#: js/editor_blocks.js:28425
+msgid "Custom height"
+msgstr "Özelleştirilmiş yükseklik"
+
+#. AI-generated
+#: js/editor_blocks.js:28427 js/editor_blocks.js:28443
+#: js/editor_blocks.js:28459
+msgid "Custom Height"
+msgstr "Özelleştirilmiş Yükseklik"
+
+#. AI-generated
+#: js/editor_blocks.js:28485
+msgid "Say Hello to More Column Options 👋"
+msgstr "Daha Fazla Sütun Seçenekleri ile Tanışın 👋"
+
+#. AI-generated
+#: js/editor_blocks.js:28486
+msgid ""
+"Swap columns and adjust column gaps. This feature is only available on "
+"Stackable Premium"
+msgstr ""
+"Sütunları değiştirin ve sütun boşluklarını ayarlayın. Bu özellik yalnızca "
+"Stackable Premium'da mevcuttur"
+
+#. AI-generated
+#: js/editor_blocks.js:28488 js/editor_blocks.js:29041
+#: js/editor_blocks.js:29789
+msgid "Text Colors"
+msgstr "Yazı Renkleri"
+
+#. AI-generated
+#: js/editor_blocks.js:28493 js/editor_blocks.js:29046
+#: js/editor_blocks.js:29794
+msgid "Heading Color"
+msgstr "Başlık Rengi"
+
+#. AI-generated
+#: js/editor_blocks.js:28501 js/editor_blocks.js:29054
+#: js/editor_blocks.js:29802
+msgid "Link Color"
+msgstr "Bağlantı Rengi"
+
+#. AI-generated
+#: js/editor_blocks.js:28505 js/editor_blocks.js:29058
+#: js/editor_blocks.js:29806
+msgid "Link Hover Color"
+msgstr "Bağlantı Üzerindeki Renk"
+
+#. AI-generated
+#: js/editor_blocks.js:28506 js/editor_blocks.js:29059
+#: js/editor_blocks.js:29807
+msgid "The colors above might not apply to some nested blocks."
+msgstr "Yukarıdaki renkler bazı iç içe bloklarda uygulanmayabilir."
+
+#. AI-generated
+#: js/editor_blocks.js:28509
+msgid "Say Hello to More Responsive Options 👋"
+msgstr "Daha Duyarlı Seçeneklere Hoş Geldiniz 👋"
+
+#. AI-generated
+#: js/editor_blocks.js:28510
+msgid ""
+"Adjust the arrangement of your columns when collapsed on mobile. This "
+"feature is only available on Stackable Premium"
+msgstr ""
+"Mobil cihazlarda daraltılmış olduğunuz sütunların düzenini ayarlayın. Bu "
+"özellik yalnızca Stackable Premium'da mevcuttur."
+
+#. AI-generated
+#: js/editor_blocks.js:28909
+msgid "Short"
+msgstr "Kısa"
+
+#. AI-generated
+#: js/editor_blocks.js:28912
+msgid "Tall"
+msgstr "Uzun"
+
+#. AI-generated
+#: js/editor_blocks.js:28949 js/editor_blocks.js:29655
+#: js/editor_blocks.js:29671 js/editor_blocks.js:29687
+msgid "Content Width"
+msgstr "İçerik Genişliği"
+
+#. AI-generated
+#: js/editor_blocks.js:29338
+msgid "Display as a grid (left to right & evenly spaced)"
+msgstr "Grid olarak görüntüle (soldan sağa ve eşit aralıklı)"
+
+#. AI-generated
+#: js/editor_blocks.js:29363
+msgid ""
+"You can click on each icon in the Icon List block to change them "
+"individually."
+msgstr ""
+"İcon Listesi bloğundaki her ikonu tek tek değiştirmek için her ikona "
+"tıklayabilirsiniz."
+
+#. AI-generated
+#: js/editor_blocks.js:29402
+msgid "List Text"
+msgstr "Liste Metni"
+
+#. AI-generated
+#: js/editor_blocks.js:29448
+msgid "Text for this block"
+msgstr "Bu blok için metin"
+
+#. AI-generated
+#: js/editor_blocks.js:29913
+msgid "Advanced Column"
+msgstr "Gelişmiş Sütun"
+
+#. AI-generated
+#: js/editor_blocks.js:29914
+msgid ""
+"A single column within an advanced columns block. Get advanced options on "
+"how you want your column to look."
+msgstr ""
+"Gelişmiş sütunlar bloğundaki bir sütundur. Sütununuzun görünümüne ilişkin "
+"gelişmiş seçenekleri alın."
+
+#. AI-generated
+#: js/editor_blocks.js:29918
+msgid "Advanced Columns"
+msgstr "Gelişmiş Sütunlar"
+
+#. AI-generated
+#: js/editor_blocks.js:29918
+msgid "section rows"
+msgstr "Bölüm satırları"
+
+#. AI-generated
+#: js/editor_blocks.js:30030
+msgid "Show more"
+msgstr "Daha fazla göster"
+
+#. AI-generated
+#: js/editor_blocks.js:30035
+msgid "Show less"
+msgstr "Daha az göster"
+
+#. AI-generated
+#: js/gutenberg-script.js:29
+msgid "Updating language"
+msgstr "Dil güncelleniyor"
+
+#. AI-generated
+#: js/gutenberg-script.js:41 js/gutenberg-script.js:211
+msgid "Edit for language"
+msgstr "Dili düzenle"
+
+#. AI-generated
+#: js/gutenberg-script.js:130
+msgid "Select Language"
+msgstr "Dil Seçiniz"

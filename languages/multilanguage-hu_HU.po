@@ -1,0 +1,6475 @@
+# Copyright (C) 2026 BestWebSoft
+# This file is distributed under the GPLv3 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Multilanguage by BestWebSoft 1.5.3\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/src\n"
+"POT-Creation-Date: 2026-12-25T23:57:08+00:00\n"
+"PO-Revision-Date: 2026-12-25T23:57:08+00:00\n"
+"Last-Translator: Automatically generated\n"
+"Language-Team: none\n"
+"Language: hu\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: WP-CLI 3.0.1\n"
+
+#. Plugin Name of the plugin
+#: multilanguage.php:3
+msgid "Multilanguage by BestWebSoft"
+msgstr "Multilanguage by BestWebSoft"
+
+#. Plugin URI of the plugin
+#: multilanguage.php:4
+msgid "https://bestwebsoft.com/products/wordpress/plugins/multilanguage/"
+msgstr "https://bestwebsoft.com/products/wordpress/plugins/multilanguage/"
+
+#. Description of the plugin
+#. AI-generated
+#: multilanguage.php:5 bws_menu/product_list.php:158
+msgid ""
+"Translate WordPress website content to other languages manually. Create "
+"multilingual pages, posts, widgets, menus, etc."
+msgstr ""
+"WordPress webhely tartalmának kézzel más nyelvekre való fordítása. "
+"Létrehozhat multilingual oldalakat, bejegyzéseket, widgeteket, menüket stb."
+
+#. Author of the plugin
+#: multilanguage.php:6
+msgid "BestWebSoft"
+msgstr "BestWebSoft"
+
+#. Author URI of the plugin
+#: multilanguage.php:10
+msgid "https://bestwebsoft.com/"
+msgstr "https://bestwebsoft.com/"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:95 bws_menu/bws_functions.php:298
+msgid "requires"
+msgstr "igényel"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:97
+msgid ""
+"or higher, that is why it has been deactivated! Please upgrade WordPress and"
+" try again."
+msgstr ""
+"vagy magasabb verziót, ezért letiltottuk! Kérjük frissítse a WordPress "
+"verzióját és próbálja újra."
+
+#. AI-generated
+#: bws_menu/bws_functions.php:98
+msgid "Back to the WordPress"
+msgstr "Vissza a WordPress"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:100
+msgid "Plugins page"
+msgstr "Pluginok oldalhoz"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:124
+msgid "Like the plugin?"
+msgstr "Tetszik a plugin?"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:125
+#, php-format
+msgid "%s reviews"
+msgstr "%s vélemény"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:126
+msgid "Rate it"
+msgstr "Értékelje"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:135
+msgid "Need help?"
+msgstr "Szeretne segítséget kapni?"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:136 bws_menu/bws_functions.php:1264
+#: bws_menu/class-bws-settings.php:1216
+msgid "Visit Help Center"
+msgstr "Látogasson el a Segítségközpontba"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:139
+msgid "Want to support the plugin?"
+msgstr "Szeretnéd a bővítményt támogatni?"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:140 bws_menu/bws_menu.php:708
+msgid "Donate"
+msgstr "Adományozás"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:170
+msgid "WARNING: Illegal use notification"
+msgstr "FIGYELMEZTETÉS: Illegális használat értesítés"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:170
+msgid ""
+"You can use one license of the Pro plugin for one domain only. Please check "
+"and edit your license or domain if necessary using your personal Client "
+"Area. We strongly recommend you to solve the problem within 24 hours, "
+"otherwise the Pro plugin will be deactivated."
+msgstr ""
+"Egy Pro bővítmény licencet csak egyetlen tartományon használhatsz. "
+"Ellenőrizd és módosítsd a licencet vagy a tartományt, ha szükséges, a "
+"személyes Ügyfélterületeddel. Erősen ajánlott 24 órán belül megoldani a "
+"problémát, különben a Pro bővítmény letiltásra kerül."
+
+#. AI-generated
+#: bws_menu/bws_functions.php:170 bws_menu/bws_functions.php:262
+#: bws_menu/bws_menu.php:805 bws_menu/class-bws-settings.php:194
+#: js/editor_blocks.js:3908 js/editor_blocks.js:7880 js/editor_blocks.js:7885
+#: js/editor_blocks.js:7890 js/editor_blocks.js:7895 js/editor_blocks.js:7900
+#: js/editor_blocks.js:7905 js/editor_blocks.js:12322
+#: js/editor_blocks.js:12323
+msgid "Learn More"
+msgstr "További információ"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:189
+msgid ""
+"Notice: Your Pro Trial license has expired. To continue using the plugin, "
+"you should buy a Pro license"
+msgstr ""
+"Figyelmeztetés: A Próba licenced lejárt. A bővítmény folytatott "
+"használatához vásárolj Pro licenct."
+
+#. AI-generated
+#: bws_menu/bws_functions.php:191
+msgid ""
+"Your license has expired. To continue getting top-priority support and "
+"plugin updates, you should extend it."
+msgstr ""
+"A licenced lejárt. A legelsődleges támogatás és a frissítések folytatott "
+"megkapásához kiterjeszteni kell."
+
+#. AI-generated
+#: bws_menu/bws_functions.php:191 bws_menu/bws_functions.php:282
+#: js/editor_blocks.js:17553
+msgid "Learn more"
+msgstr "További információ"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:211
+#, php-format
+msgid "Notice: You are using the Pro Trial license of %s plugin."
+msgstr "Figyelmeztetés: A(z) %s bővítmény Próba licencét használod."
+
+#. AI-generated
+#: bws_menu/bws_functions.php:213
+msgid "Notice: You are using the Pro Trial license of plugin."
+msgstr "Figyelmeztetés: A bővítmény Próba licencét használod."
+
+#. AI-generated
+#: bws_menu/bws_functions.php:216
+msgid "The Pro Trial license will expire on"
+msgstr "A Pro Próbaverzió licenc lejár"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:253 bws_menu/bws_functions.php:278
+#: bws_menu/bws_functions.php:328 bws_menu/bws_functions.php:338
+#: bws_menu/bws_functions.php:596 bws_menu/bws_functions.php:629
+msgid "Close notice"
+msgstr "Bezárjuk az értesítést"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:258
+msgid "It’s time to upgrade your"
+msgstr "Éppen ideje frissítened a"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:258
+msgid "to"
+msgstr "verziót"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:258
+msgid "version!"
+msgstr "verzióra!"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:259
+msgid "Extend standard plugin functionality with new great options."
+msgstr ""
+"Bővítsd a szabványos bővítmény funkcióit új, nagyszerű beállításokkal."
+
+#. AI-generated
+#: bws_menu/bws_functions.php:282
+#, php-format
+msgid ""
+"Your license key for %1$s expires on %2$s and you won't be granted TOP-"
+"PRIORITY SUPPORT or UPDATES."
+msgstr ""
+"A %1$s licenc kulcsa lejár %2$s-ön, és nem lesz személyes támogatásod vagy "
+"frissítések."
+
+#. AI-generated
+#: bws_menu/bws_functions.php:300
+msgid ""
+"or higher! We do not guarantee that our plugin will work correctly. Please "
+"upgrade to WordPress latest version."
+msgstr ""
+"vagy magasabbra! Nem garantáljuk, hogy a bővítmény megfelelően működik. "
+"Kérjük, frissítsd a WordPress legfrissebb verziójára."
+
+#. AI-generated
+#: bws_menu/bws_functions.php:318
+#, php-format
+msgid "Thank you for installing %s plugin!"
+msgstr "Köszönjük, hogy telepítetted a(z) %s bővítményt!"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:320
+msgid "Let's get started"
+msgstr "Kezdjük el"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:321 bws_menu/bws_functions.php:354
+#: bws_menu/bws_menu.php:714 bws_menu/bws_menu.php:716
+#: includes/class-mltlngg-settings.php:31 js/editor_blocks.js:3724
+msgid "Settings"
+msgstr "Beállítások"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:323 bws_menu/bws_menu.php:417
+#: bws_menu/class-bws-settings.php:929 bws_menu/class-bws-settings.php:1219
+#: bws_menu/class-bws-settings.php:1232 bws_menu/deprecated.php:262
+msgid "or"
+msgstr "vagy"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:324 bws_menu/bws_functions.php:356
+#: includes/table.php:547
+msgid "Add New"
+msgstr "Új hozzáadása"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:343
+msgid "Thank you for installing plugins by BestWebSoft!"
+msgstr "Köszönjük, hogy telepítette a BestWebSoft plugineket!"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:345
+msgid "More Details"
+msgstr "További részletek"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:346
+msgid "Less Details"
+msgstr "Kevesebb részlet"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:377
+msgid "Deprecated function(-s) is used on the site here:"
+msgstr "A webhelyen itt használják a leavatkoztatott függvény(-ek)-et:"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:395
+msgid ""
+"This function(-s) will be removed over time. Please update the product(-s)."
+msgstr ""
+"Ez a függvény(-ek) időben eltávolítandó lesz. Kérjük, frissítse a "
+"termék(-ek)-et."
+
+#. AI-generated
+#: bws_menu/bws_functions.php:591
+#, php-format
+msgid "Thank you for choosing %s plugin!"
+msgstr "Köszönjük, hogy választotta a %s plugin-et!"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:592
+msgid ""
+"If you have a feature, suggestion or idea you'd like to see in the plugin, "
+"we'd love to hear about it!"
+msgstr ""
+"Ha van olyan funkció, javaslat vagy ötlet, amit szeretne látni a pluginen "
+"belül, szívesen meghallgatjuk!"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:593
+msgid "Suggest a Feature"
+msgstr "Javasoljon egy funkciót"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:634
+msgid "Affiliate Program"
+msgstr "Partnerprogram"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:635
+#, php-format
+msgid "Get %s"
+msgstr "%s megalkotása"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:636
+msgid "from each BestWebSoft plugin and theme sale you refer"
+msgstr "az általad bevonatott minden BestWebSoft plugin és téma eladásból"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:640
+msgid "Join affiliate program"
+msgstr "Csatlakozzon a partnerprogramhoz"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:644
+msgid "Promote and sell products"
+msgstr "Társuljon az üzleti termékek eladásában"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:648
+msgid "Get commission!"
+msgstr "Kamatot kapjon!"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:653
+msgid "Start Now"
+msgstr "Kezdje most"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:670 bws_menu/class-bws-settings.php:658
+#: bws_menu/class-bws-settings.php:663 bws_menu/class-bws-settings.php:734
+#: bws_menu/class-bws-settings.php:739
+msgid "Notice"
+msgstr "Figyelmeztetés"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:670
+msgid "The plugin's settings have been changed."
+msgstr "A bővítmény beállításai módosultak."
+
+#. AI-generated
+#: bws_menu/bws_functions.php:671 bws_menu/class-bws-settings.php:240
+#: bws_menu/class-bws-settings.php:268
+msgid "Save Changes"
+msgstr "Mentés"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:693
+msgid ""
+"You can always look at premium options by checking the \"Pro Options\" in "
+"the \"Misc\" tab."
+msgstr ""
+"Mindenkor megtekintheted a prémium opciókat a \"Pro Opciók\" beállításban a "
+"\"Egyéb\" fülön."
+
+#. AI-generated
+#: bws_menu/bws_functions.php:895
+msgid "Add BWS Shortcode"
+msgstr "BWS Rövidkód hozzáadása"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:896
+msgid "Add BWS Plugins Shortcode"
+msgstr "BWS Plugin Rövidkód hozzáadása"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:918
+msgid "Add shortcode"
+msgstr "Rövidkód hozzáadása"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:918
+msgid "Add BestWebSoft plugins' shortcodes using this button."
+msgstr "Ezzel a gombbal adj hozzá a BestWebSoft pluginok rövidkódjait."
+
+#. AI-generated
+#: bws_menu/bws_functions.php:1034 includes/class-mltlngg-settings.php:146
+#: includes/class-mltlngg-settings.php:332 includes/table.php:489
+msgid "Close"
+msgstr "Bezárás"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:1127
+msgid "Are you sure you want to restore default settings?"
+msgstr "Biztosan visszaállítod az alapértelmezett beállításokat?"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:1130
+msgid "Yes, restore all settings"
+msgstr "Igen, visszaállítsd az összes beállítást"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:1131
+msgid "No, go back to the settings page"
+msgstr "Nem, térj vissza a beállítások oldalra"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:1195
+msgid "Plugin"
+msgstr "Bővítmény"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:1204
+msgid "Shortcode settings"
+msgstr "Rövidkód beállítások"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:1214
+msgid "The shortcode will be inserted"
+msgstr "A rövidkód beillesztve lesz"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:1269
+msgid "FAQ"
+msgstr "GYIK"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:1275
+msgid "For more information:"
+msgstr "További információkért:"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:1276 bws_menu/bws_menu.php:518
+#: bws_menu/class-bws-settings.php:890
+msgid "Documentation"
+msgstr "Dokumentáció"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:1277 bws_menu/bws_menu.php:520
+#: bws_menu/class-bws-settings.php:892
+msgid "Video Instructions"
+msgstr "Videó utasítások"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:1278
+msgid "Submit a Request"
+msgstr "Kérés beküldése"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:125 bws_menu/class-bws-settings.php:994
+msgid "Wrong license key"
+msgstr "Hibás licenc kulcs"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:147 bws_menu/class-bws-settings.php:1020
+#: bws_menu/class-bws-settings.php:1097 bws_menu/class-bws-settings.php:1136
+msgid ""
+"Something went wrong. Please try again later. If the error appears again, "
+"please contact us"
+msgstr ""
+"Valami hiba történt. Kérjük, próbálja újra később. Ha a hiba újra "
+"megjelenik, lépjen kapcsolatba velünk"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:147 bws_menu/class-bws-settings.php:1020
+#: bws_menu/class-bws-settings.php:1097 bws_menu/class-bws-settings.php:1136
+msgid "We are sorry for inconvenience."
+msgstr "Sajnáljuk a kellemetlenséget."
+
+#. AI-generated
+#: bws_menu/bws_menu.php:154 bws_menu/class-bws-settings.php:1026
+#: bws_menu/class-bws-settings.php:1142
+msgid "Wrong license key."
+msgstr "Hibás licenc kulcs."
+
+#. AI-generated
+#: bws_menu/bws_menu.php:156
+msgid ""
+"This license key is bound to another site. Change it via personal Client "
+"Area."
+msgstr ""
+"Ez a licenc kulcs más webhelyhez kötött. Változtassa meg a személyes "
+"Ügyfélterén."
+
+#. AI-generated
+#: bws_menu/bws_menu.php:156
+msgid "Log in"
+msgstr "Bejelentkezés"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:158 bws_menu/bws_menu.php:425
+#: bws_menu/deprecated.php:174
+msgid ""
+"Unfortunately, you have exceeded the number of available tries per day."
+msgstr "Sajnáljuk, de meghaladtad a naponta elérhető kísérletek számát."
+
+#. AI-generated
+#: bws_menu/bws_menu.php:160
+#, php-format
+msgid ""
+"Unfortunately, Your license has expired. To continue getting top-priority "
+"support and plugin updates, you should extend it in your %s"
+msgstr ""
+"Sajnáljuk, a licenced lejárt. A legfontosabb támogatás és frissítések "
+"folytatásához kérjük, bővítsd meg a %s-ban."
+
+#. AI-generated
+#: bws_menu/bws_menu.php:162 bws_menu/class-bws-settings.php:1150
+msgid ""
+"Unfortunately, the Pro licence was already installed to this domain. The Pro"
+" Trial license can be installed only once."
+msgstr ""
+"Sajnáljuk, de a Pro licencet már telepítették ezen a tartományon. A Pro "
+"Próbaverzió licenc csak egyszer telepíthető."
+
+#. AI-generated
+#: bws_menu/bws_menu.php:168 bws_menu/class-bws-settings.php:1041
+msgid "The license key is valid."
+msgstr "A licenc kulcs érvényes."
+
+#. AI-generated
+#: bws_menu/bws_menu.php:170 bws_menu/class-bws-settings.php:1045
+msgid "Your license will expire on"
+msgstr "A licenced lejár a következőn:"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:173
+msgid "Congratulations! Pro Membership license is activated successfully."
+msgstr "Gratulálunk! A Pro Taglicence sikeresen aktiválódott."
+
+#. AI-generated
+#: bws_menu/bws_menu.php:180 bws_menu/class-bws-settings.php:1160
+msgid ""
+"Something went wrong. Try again later or upload the plugin manually. We are "
+"sorry for inconvenience."
+msgstr ""
+"Valami nem megfelelően működött. Kérjük, próbálja újra később, vagy töltsön "
+"fel a bővítményt kézzel. Sajnáljuk az okozott neménnyit."
+
+#. AI-generated
+#: bws_menu/bws_menu.php:191
+msgid "Please enter your license key."
+msgstr "Kérjük, adja meg a licenc kulcsát."
+
+#. AI-generated
+#: bws_menu/bws_menu.php:203
+msgid "Not set"
+msgstr "Nincs beállítva"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:206
+msgid "On"
+msgstr "Be"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:206
+msgid "Off"
+msgstr "Ki"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:207 bws_menu/bws_menu.php:208
+#: bws_menu/bws_menu.php:209 bws_menu/bws_menu.php:210
+#: bws_menu/bws_menu.php:211 bws_menu/bws_menu.php:212
+#: bws_menu/bws_menu.php:221
+msgid "N/A"
+msgstr "N/A"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:212
+msgid "Mb"
+msgstr "Mb"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:213 bws_menu/bws_menu.php:214
+#: bws_menu/bws_menu.php:215 bws_menu/bws_menu.php:219
+msgid "Yes"
+msgstr "Igen"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:213 bws_menu/bws_menu.php:214
+#: bws_menu/bws_menu.php:215 bws_menu/bws_menu.php:219
+msgid "No"
+msgstr "Nem"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:226
+msgid "WordPress Environment"
+msgstr "WordPress Környezet"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:228
+msgid "Home URL"
+msgstr "Webhely kezdőlap URL"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:229
+msgid "Website URL"
+msgstr "Webhely URL"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:230
+msgid "WP Version"
+msgstr "WordPress verzió"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:231
+msgid "WP Multisite"
+msgstr "WordPress Multisite"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:232
+msgid "WP Memory Limit"
+msgstr "WordPress memóriakorlát"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:233
+msgid "Active Theme"
+msgstr "Jelenlegi téma"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:233 bws_menu/bws_menu.php:278
+#: bws_menu/bws_menu.php:281
+#, php-format
+msgid "by %s"
+msgstr "%s által"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:237
+msgid "Server Environment"
+msgstr "Szerver környezet"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:239
+msgid "Operating System"
+msgstr "Operációs rendszer"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:240
+msgid "Server"
+msgstr "Szerver"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:241
+msgid "PHP Version"
+msgstr "PHP Verzió"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:242
+msgid "PHP Allow URL fopen"
+msgstr "PHP Allow URL fopen"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:243
+msgid "PHP Memory Limit"
+msgstr "PHP Memória Korlát"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:244
+msgid "Memory Usage"
+msgstr "Memória Használat"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:245
+msgid "PHP Max Upload Size"
+msgstr "PHP Max Feltöltés Mérete"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:246
+msgid "PHP Max Post Size"
+msgstr "PHP Max POST Méret"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:247
+msgid "PHP Max Script Execute Time"
+msgstr "PHP Max Skript Végrehajtási Idő"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:248
+msgid "PHP Exif support"
+msgstr "PHP EXIF támogatás"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:249
+msgid "PHP IPTC support"
+msgstr "PHP IPTC támogatás"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:250
+msgid "PHP XML support"
+msgstr "PHP XML támogatás"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:256
+msgid "Database"
+msgstr "Adatbázis"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:258
+msgid "WP DB version"
+msgstr "WP DB verzió"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:259
+msgid "MySQL version"
+msgstr "MySQL verzió"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:260
+msgid "SQL Mode"
+msgstr "SQL Mód"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:264
+msgid "Active Plugins"
+msgstr "Aktív bővítmények"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:269
+msgid "Inactive Plugins"
+msgstr "Nem aktív bővítmények"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:290
+msgid "Please enter a valid email address."
+msgstr "Kérjük, adjon meg egy érvényes e-mail címet."
+
+#. AI-generated
+#: bws_menu/bws_menu.php:292
+#, php-format
+msgid "Email with system info is sent to %s."
+msgstr "Az rendszerinformációkat tartalmazó e-mail elküldve %s-nek."
+
+#. AI-generated
+#: bws_menu/bws_menu.php:296
+msgid "Thank you for contacting us."
+msgstr "Köszönjük, hogy felkapcsolódott velünk."
+
+#. AI-generated
+#: bws_menu/bws_menu.php:320
+msgid "Sorry, email message could not be delivered."
+msgstr "Sajnáljuk, az e-mail üzenet nem szerezhető el."
+
+#. AI-generated
+#: bws_menu/bws_menu.php:345 bws_menu/bws_menu.php:376
+#: bws_menu/bws_menu.php:470 bws_menu/deprecated.php:29
+msgid "Plugins"
+msgstr "Bővítmények"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:355 bws_menu/bws_menu.php:387
+#: bws_menu/bws_menu.php:790 bws_menu/deprecated.php:30
+msgid "Themes"
+msgstr "Témák"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:364 bws_menu/bws_menu.php:398
+#: bws_menu/bws_menu.php:826
+msgid "System status"
+msgstr "Rendszerállapot"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:405
+msgid "Support"
+msgstr "Támogatás"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:406
+msgid "Manage purchased licenses & subscriptions"
+msgstr "Vásárolt licenc- és előfizetéskezelés"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:415
+#, php-format
+msgid "Get Access to %s+ Premium Plugins"
+msgstr "Jelentkezzen be %s+ ingyenes bővítményekhez"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:417
+msgid "Subscribe to Pro Membership"
+msgstr "Pro Tagozat feliratkozása"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:427 bws_menu/bws_menu.php:450
+#: bws_menu/class-bws-settings.php:946 bws_menu/deprecated.php:135
+msgid "Check license key"
+msgstr "Licenc kulcs ellenőrzése"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:436
+msgid "Enter your license key"
+msgstr "Adja meg a licenc kulcsát"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:448 bws_menu/bws_menu.php:722
+#: bws_menu/bws_menu.php:731 bws_menu/class-bws-settings.php:919
+#: bws_menu/deprecated.php:172 bws_menu/deprecated.php:180
+#: bws_menu/deprecated.php:270 bws_menu/deprecated.php:283
+msgid "Activate"
+msgstr "Aktiválás"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:471
+msgid "Upload Plugin"
+msgstr "Fájl feltöltése"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:476
+#, php-format
+msgid ""
+"The plugin generated %d characters of <strong>unexpected output</strong> "
+"during activation. If you notice &#8220;headers already sent&#8221; "
+"messages, problems with syndication feeds or other issues, try deactivating "
+"or removing this plugin."
+msgstr ""
+"A bővítmény aktíválása során %d karakteres <strong>elvárásra semmúltkodó "
+"kimenet</strong> jött létre. Ha \"fejlécek már küldve\" üzeneteket, "
+"szindrómák problémáit vagy más hibákat tapasztal, próbálja le tiltani vagy "
+"eltávolítani ezt a bővítményt."
+
+#. AI-generated
+#: bws_menu/bws_menu.php:478
+msgid ""
+"Plugin could not be activated because it triggered a <strong>fatal "
+"error</strong>."
+msgstr ""
+"A bővítmény nem aktíválható, mert <strong>egy súlyos hiba</strong> történt."
+
+#. AI-generated
+#: bws_menu/bws_menu.php:483
+msgid "Plugin <strong>activated</strong>."
+msgstr "A bővítmény <strong>aktíválva</strong> van."
+
+#. AI-generated
+#: bws_menu/bws_menu.php:500
+msgid "Download Pro Plugin"
+msgstr "Pro bővítmény letöltése"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:502 bws_menu/class-bws-settings.php:873
+msgid "Your Pro plugin is ready"
+msgstr "A Pro bővítmény készen áll"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:504 bws_menu/class-bws-settings.php:875
+msgid "Your plugin has been zipped, and now is ready to download."
+msgstr "A bővítmény zippeltével kész, most letölthető."
+
+#. AI-generated
+#: bws_menu/bws_menu.php:507 bws_menu/class-bws-settings.php:878
+msgid "Download Now"
+msgstr "Letöltés Most"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:511 bws_menu/class-bws-settings.php:882
+msgid "Need help installing the plugin?"
+msgstr "Szeretne segítséget a bővítmény telepítéséhez?"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:513 bws_menu/class-bws-settings.php:884
+msgid ""
+"How to install WordPress plugin from your admin Dashboard (ZIP archive)"
+msgstr ""
+"Módja a WordPress bővítmény telepítésének a felügyeleti asztalról (ZIP "
+"archívumban)"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:516 bws_menu/class-bws-settings.php:888
+msgid "Get Started"
+msgstr "Kezdjen"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:522 bws_menu/class-bws-settings.php:894
+msgid "Knowledge Base"
+msgstr "Ismeretterem"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:525
+msgid "Licenses & Domains"
+msgstr "Licencek és Domainek"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:530
+msgid "Client Area"
+msgstr "Ügyfél Terület"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:534
+msgid "Return to BestWebSoft Panel"
+msgstr "Vissza a BestWebSoft Panelhez"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:550 bws_menu/bws_menu.php:588
+#: bws_menu/bws_menu.php:764 includes/class-mltlngg-settings.php:299
+#: includes/table.php:587
+msgid "All"
+msgstr "Összes"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:559 bws_menu/bws_menu.php:813
+msgid "Installed"
+msgstr "Telepítve"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:568
+msgid "Not Installed"
+msgstr "Nem telepítve"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:575
+msgid "Filter results"
+msgstr "Eredmények szűrése"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:578 bws_menu/bws_menu.php:754
+#: js/editor_blocks.js:23772 js/editor_blocks.js:23969
+#: js/editor_blocks.js:24069
+msgid "Category"
+msgstr "Kategória"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:674
+msgid "Not installed"
+msgstr "Nincs telepítve"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:678
+msgid "Renew to get updates"
+msgstr "Frissítsd a frissítésekért"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:681
+#, php-format
+msgid "Update to v %s"
+msgstr "Frissítsd a v %s-ra"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:696 bws_menu/bws_menu.php:725
+msgid "Get Pro"
+msgstr "Pro verzió beszerzése"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:702 bws_menu/class-bws-settings.php:207
+#: bws_menu/class-bws-settings.php:1229 includes/table.php:533
+msgid "Upgrade to Pro"
+msgstr "Frissíts Pro-ra"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:722 bws_menu/bws_menu.php:731
+msgid "Activate this plugin"
+msgstr "Aktiválj ezt a bővítményt"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:736
+msgid "Install this plugin"
+msgstr "Telepítse ezt a bővítményt"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:736
+msgid "Install Now"
+msgstr "Telepítés most"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:749
+msgid "Nothing found. Try another criteria."
+msgstr "Semmi találat. Próbálj egy másik kritériumot."
+
+#. AI-generated
+#: bws_menu/bws_menu.php:802
+#, php-format
+msgid "By %s"
+msgstr "%s által"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:811
+msgid "Already Installed"
+msgstr "Már telepítve"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:823
+msgid "Browse More WordPress Themes"
+msgstr "További WordPress témák böngészése"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:844
+msgid "Send to support"
+msgstr "Küldés támogatásnak"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:851
+msgid "Send to custom email &#187;"
+msgstr "Küldés egyéni e-mail címre &#187;"
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:179 js/editor_blocks.js:22685
+msgid "Information"
+msgstr "Információ"
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:194
+msgid "Inactive"
+msgstr "Inaktív"
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:202
+msgid "Expired"
+msgstr "Lejárt"
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:205
+#, php-format
+msgid "%s day(-s) left"
+msgstr "%s nap(-ok) maradt"
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:211
+#, php-format
+msgid "Expired on %s"
+msgstr "Lejárt %s-én"
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:211
+msgid "Renew Now"
+msgstr "Frissítés most"
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:213 includes/table.php:594
+msgid "Active"
+msgstr "Aktív"
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:219
+msgid "License"
+msgstr "Licencia"
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:222
+msgid "Status"
+msgstr "Állapot"
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:226
+msgid "Version"
+msgstr "Verzió"
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:373
+msgid "All plugin settings were restored."
+msgstr "Az összes beállítás visszaállítva."
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:544 includes/class-mltlngg-settings.php:33
+msgid "Custom Code"
+msgstr "Egyéni Kód"
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:550
+msgid ""
+"The ability to add custom code is available in the Pro version. If the Pro "
+"version is not available please contact us via Help Center"
+msgstr ""
+"Az egyéni kód hozzáadásának lehetősége a Pro verzióban érhető el. Ha nincs "
+"elérhető a Pro verzió, lépjen kapcsolatba velünk a Súgóközponton keresztül."
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:561
+msgid "You do not have sufficient permissions to edit plugins for this site."
+msgstr ""
+"Nincs megfelelő engedélye a beállítások szerkesztéséhez ezen a webhelyen."
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:567
+msgid "These styles will be added to the header on all pages of your site."
+msgstr ""
+"Ezek a stílusok hozzá lesznek adva a fejlécbe az oldalak minden oldalára."
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:571
+#, php-format
+msgid ""
+"This PHP code will be hooked to the %s Action and will be printed on front "
+"end only."
+msgstr ""
+"Ez a PHP kód csatlakoztatva lesz a(z) %s eseményhez, és csak a felhasználói "
+"felületen jelenik meg."
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:575
+msgid "These code will be added to the header on all pages of your site."
+msgstr "Ez a kód hozzá lesz adva a fejléc minden oldalához a webhelyén."
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:587
+msgid "Browsing"
+msgstr "Browsing"
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:601
+#, php-format
+msgid "Activate custom %s code."
+msgstr "Aktiválja a szabványos %s kódot."
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:612
+#, php-format
+msgid "Learn more about %s"
+msgstr "További információk a(z) %s-ról"
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:626
+msgid "Erase all custom code"
+msgstr "Törlése az összes szabványos kód"
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:626
+msgid "Are you sure you want to delete all custom code?"
+msgstr "Biztosan törli az összes szabványos kódot?"
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:647
+msgid "Miscellaneous Settings"
+msgstr "Egyéb beállítások"
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:658 bws_menu/class-bws-settings.php:734
+#, php-format
+msgid ""
+"It is prohibited to change %1$s settings on this site in the %2$s network "
+"settings."
+msgstr ""
+"A(z) %1$s beállítások módosítása nem engedélyezett ezen a webhelyen a(z) "
+"%2$s hálózati beállításokban."
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:663 bws_menu/class-bws-settings.php:739
+#, php-format
+msgid ""
+"It is prohibited to view %1$s settings on this site in the %2$s network "
+"settings."
+msgstr ""
+"A(z) %1$s beállítások megtekintése nem engedélyezett ezen a webhelyen a(z) "
+"%2$s hálózati beállításokban."
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:674
+msgid "Pro Options"
+msgstr "Pro Beállítások"
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:684
+msgid "Enable to display plugin Pro options."
+msgstr "Engedélyezze a Pro beállítások megjelenítéséhez."
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:690
+msgid "Track Usage"
+msgstr "Használat Követése"
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:700
+msgid ""
+"Enable to allow tracking plugin usage anonymously in order to make it "
+"better."
+msgstr "Engedélyezze az anonim használatkövetést a fejlesztés érdekében."
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:705
+msgid "Default Settings"
+msgstr "Alapértelmezett Beállítások"
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:707
+msgid "Restore Settings"
+msgstr "Beállítások Visszaállítása"
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:708
+msgid "This will restore plugin settings to defaults."
+msgstr "Ez visszaállítja a beállításokat az alapértelmezett értékekre."
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:723
+msgid "Import / Export"
+msgstr "Importálás / Exportálás"
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:857 includes/class-mltlngg-settings.php:34
+msgid "License Key"
+msgstr "Licensz Kulcs"
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:922
+#, php-format
+msgid "Enter your license key to activate %s and get premium plugin features."
+msgstr ""
+"Adja meg a licenszkulcsot a %s aktiválásához és a prémium funkciók "
+"eléréséhez."
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:925 bws_menu/class-bws-settings.php:1146
+#: bws_menu/deprecated.php:277
+msgid ""
+"Unfortunately, you have exceeded the number of available tries per day. "
+"Please, upload the plugin manually."
+msgstr ""
+"Sajnáljuk, de túllépett a napirendi kísérletek számát. Kérjük, töltsön fel "
+"manuálisan a bővítményt."
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:929 bws_menu/deprecated.php:262
+#, php-format
+msgid "Start Your Free %s-Day Trial Now"
+msgstr "Indítsa el a %s-napi ingyenes próbaidőt most"
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:948
+msgid ""
+"If necessary, you can check if the license key is correct or reenter it in "
+"the field below."
+msgstr ""
+"Ha szükséges, ellenőrizze, hogy a licenc kulcs helyes-e, vagy írja be újra "
+"az alábbi mezőbe."
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:959
+msgid "Manage License Settings"
+msgstr "Licenc beállítások kezelése"
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:961
+msgid "Login to Client Area"
+msgstr "Bejelentkezés a Ügyfélterületre"
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:963
+msgid ""
+"Manage active licenses, download BWS products, and view your payment history"
+" using BestWebSoft Client Area."
+msgstr ""
+"Kezelje a licencjeit, töltse le a BWS termékeket és nézze meg a fizetési "
+"előzményeit a BestWebSoft Ügyfélterületen."
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:987
+msgid "Security check"
+msgstr "Biztonsági ellenőrzés"
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:1028 bws_menu/class-bws-settings.php:1144
+msgid "This license key is bound to another site."
+msgstr "Ez a licenc kulcs más webhelyhez kötött."
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:1030
+msgid ""
+"This license key is valid, but Your license has expired. If you want to "
+"update our plugin in future, you should extend the license."
+msgstr ""
+"Ez a licenc kulcs érvényes, de a licencének lejárt a határideje. Ha jövőben "
+"frissíteni szeretné a bővítményünket, kiterjesztenie kell a licenct."
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:1032
+msgid "Unfortunately, you have exceeded the number of available tries."
+msgstr "Sajnáljuk, de elérte az elérhető próbalkszámok számát."
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:1034
+msgid ""
+"Unfortunately, the Pro Trial licence was already installed to this domain. "
+"The Pro Trial license can be installed only once."
+msgstr ""
+"Sajnáljuk, de a Pro Próbakereszt már tele van ezen a tartományon. A Pro "
+"Próbakereszt csak egyszer tele lehet."
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:1039
+msgid "The Pro Trial license key is valid."
+msgstr "A Pro Próbaverzió licenc kulcsa érvényes."
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:1052 bws_menu/deprecated.php:157
+#, php-format
+msgid ""
+"In order to continue using the plugin it is necessary to buy a %s license."
+msgstr ""
+"A bővítmény további használatához szükséges, hogy vásárolj %s licenct."
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:1148
+#, php-format
+msgid ""
+"Unfortunately, Your license has expired. To continue getting top-priority "
+"support and plugin updates, you should extend it in your %s."
+msgstr ""
+"Sajnáljuk, de a licencének lejárt a érvényességi idő. A legfontosabb "
+"támogatás és frissítések folytatásához kérjük, bővítsd meg %s-ben."
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:1197
+msgid "Please, enter Your license key"
+msgstr "Kérlek, add meg a licenc kulcsodat"
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:1212
+msgid "Need Help?"
+msgstr "Szeretnél segítséget?"
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:1214
+msgid "Read the Instruction"
+msgstr "Olvasd el az Útmutatót"
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:1219
+msgid "Watch the Video"
+msgstr "Nézd meg a Videót"
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:1233
+msgid "Start Your Free Trial"
+msgstr "Indítsd el a Ingyenes Próbaverziót"
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:1271
+msgid "Request a Feature"
+msgstr "Kérj egy Függvényt"
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:1277
+#, php-format
+msgid "How can we improve %s?"
+msgstr "Hogyan javíthatjuk %s-t?"
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:1279
+msgid "We look forward to hear your ideas."
+msgstr "Várunk az ötleteidre."
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:1281
+msgid "Describe your idea"
+msgstr "Írja le az ötletét"
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:1284 bws_menu/deactivation-form.php:124
+msgid "Send website data and allow to contact me back"
+msgstr "Küldje a webhely adatokat és engedje, hogy visszahívdjuk"
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:1289
+msgid "Submit"
+msgstr "Beküldés"
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:1290 bws_menu/deactivation-form.php:131
+msgid "Processing"
+msgstr "Feldolgozás alatt"
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:1291
+msgid "Thank you!"
+msgstr "Köszönjük!"
+
+#. AI-generated
+#: bws_menu/deactivation-form.php:26
+msgid "Need help? We are ready to answer your questions."
+msgstr "Szeretne segítséget kapni? Készen állok a kérdéseire."
+
+#. AI-generated
+#: bws_menu/deactivation-form.php:26
+msgid "Contact Support"
+msgstr "Kapcsolat a Támogatással"
+
+#. AI-generated
+#: bws_menu/deactivation-form.php:31
+msgid "The plugin is not working"
+msgstr "A bővítmény nem működik"
+
+#. AI-generated
+#: bws_menu/deactivation-form.php:33
+msgid "Kindly share what didn't work so we can fix it in future updates..."
+msgstr ""
+"Kérjük, ossza meg velünk, miért nem működött, hogy javíthassuk jövőbeni "
+"frissítéseinkben..."
+
+#. AI-generated
+#: bws_menu/deactivation-form.php:37
+msgid "The plugin didn't work as expected"
+msgstr "A bővítmény nem működött, ahogy vártam"
+
+#. AI-generated
+#: bws_menu/deactivation-form.php:39
+msgid "What did you expect?"
+msgstr "Miben látottál azt, hogy működjön?"
+
+#. AI-generated
+#: bws_menu/deactivation-form.php:43
+msgid "The plugin suddenly stopped working"
+msgstr "A bővítmény egyelőre leállt"
+
+#. AI-generated
+#: bws_menu/deactivation-form.php:50
+msgid "The plugin broke my site"
+msgstr "A bővítmény megsemmisítette a webhelyemet"
+
+#. AI-generated
+#: bws_menu/deactivation-form.php:57
+msgid "I couldn't understand how to get it work"
+msgstr "Nem értettem, hogyan használjam"
+
+#. AI-generated
+#: bws_menu/deactivation-form.php:64
+msgid "I found a better plugin"
+msgstr "Egy jobb bővítményt találtam"
+
+#. AI-generated
+#: bws_menu/deactivation-form.php:66
+msgid "What's the plugin name?"
+msgstr "Milyen a bővítmény neve?"
+
+#. AI-generated
+#: bws_menu/deactivation-form.php:70
+msgid ""
+"The plugin is great, but I need specific feature that you don't support"
+msgstr ""
+"A bővítmény nagyszerű, de szükségem van egy olyan funkcióra, amit nem "
+"támogatsz"
+
+#. AI-generated
+#: bws_menu/deactivation-form.php:72
+msgid "What feature?"
+msgstr "Milyen funkciót?"
+
+#. AI-generated
+#: bws_menu/deactivation-form.php:76
+msgid "I no longer need the plugin"
+msgstr "Többé nincs szükségem a bővítményre"
+
+#. AI-generated
+#: bws_menu/deactivation-form.php:82
+msgid "It's a temporary deactivation, I'm just debugging an issue"
+msgstr "Ez egy ideiglenes letiltás, csak hibaelhárítással foglalkozom"
+
+#. AI-generated
+#: bws_menu/deactivation-form.php:88
+msgid "Other"
+msgstr "Egyéb"
+
+#. AI-generated
+#: bws_menu/deactivation-form.php:97
+msgid "Quick Feedback"
+msgstr "Gyors visszajelzés"
+
+#. AI-generated
+#: bws_menu/deactivation-form.php:99
+msgid "If you have a moment, please let us know why you are deactivating"
+msgstr "Ha van időd, kérlek jelezd, miért tiltod le"
+
+#. AI-generated
+#: bws_menu/deactivation-form.php:129
+msgid "Submit and Deactivate"
+msgstr "Küldés és letiltás"
+
+#. AI-generated
+#: bws_menu/deactivation-form.php:130
+msgid "Skip and Deactivate"
+msgstr "Kihagyás és letiltás"
+
+#. AI-generated
+#: bws_menu/deactivation-form.php:276
+msgid "Please tell us the reason so we can improve it."
+msgstr "Kérlek, jelezd a okot, hogy javíthassuk."
+
+#. AI-generated
+#: bws_menu/deprecated.php:31
+msgid "System Status"
+msgstr "Rendszerállapot"
+
+#. AI-generated
+#: bws_menu/deprecated.php:131
+msgid ""
+"If necessary, you can check if the license key is correct or reenter it in "
+"the field below. You can find your license key on your personal page - "
+"Client Area - on our website"
+msgstr ""
+"Ha szükséges, ellenőrizheted, hogy helyesen van-e beírva a licenc kulcs, "
+"vagy újra beírhatsz az alábbi mezőbe. A licenc kulcsodat megtalálhatod a "
+"személyes oldaladon - Ügyfélterületen - a weboldalunkon"
+
+#. AI-generated
+#: bws_menu/deprecated.php:131
+msgid ""
+"(your username is the email address specified during the purchase). If "
+"necessary, please submit \"Lost your password?\" request."
+msgstr ""
+"(felhasználóneved a vásárlás során megadott e-mail cím). Ha szükséges, "
+"kérlek küldj egy \"Elfelejtetted jelszavad?\" kérést."
+
+#. AI-generated
+#: bws_menu/deprecated.php:157
+msgid "After that, you can activate it by entering your license key."
+msgstr "Ezután bekapcsolhatja, beírva a licenc kulcsot."
+
+#. AI-generated
+#: bws_menu/deprecated.php:160 bws_menu/deprecated.php:255
+msgid "License key can be found in the"
+msgstr "A licenc kulcsat itt találja:"
+
+#. AI-generated
+#: bws_menu/deprecated.php:162 bws_menu/deprecated.php:257
+msgid "(your username is the email address specified during the purchase)."
+msgstr "(a felhasználói név a vásárlás során megadott e-mail cím)."
+
+#. AI-generated
+#: bws_menu/deprecated.php:189
+msgid ""
+"Congratulations! The Pro license of the plugin is activated successfully."
+msgstr "Gratulálunk! A plugin Pro licenciája sikeresen aktív."
+
+#. AI-generated
+#: bws_menu/deprecated.php:191 bws_menu/deprecated.php:235
+msgid "Please, go to"
+msgstr "Kérjük, lépjen a"
+
+#. AI-generated
+#: bws_menu/deprecated.php:191 bws_menu/deprecated.php:235
+msgid "the setting page"
+msgstr "beállítások oldalra"
+
+#. AI-generated
+#: bws_menu/deprecated.php:209
+msgid "Restore all plugin settings to defaults"
+msgstr "Minden beállítást visszaállítás alapértelmezett értékekre"
+
+#. AI-generated
+#: bws_menu/deprecated.php:211
+msgid "Restore settings"
+msgstr "Beállítások visszaállítása"
+
+#. AI-generated
+#: bws_menu/deprecated.php:233
+msgid ""
+"Congratulations! Pro version of the plugin is  installed and activated "
+"successfully."
+msgstr "Gratulálunk! A plugin Pro verziója sikeresen telepítve és aktív."
+
+#. AI-generated
+#: bws_menu/deprecated.php:244
+msgid "Show Pro features"
+msgstr "Pro funkciók megjelenítése"
+
+#. AI-generated
+#: bws_menu/deprecated.php:251
+msgid "Enter your license key to install and activate"
+msgstr "Adja meg a licenc kulcsot a telepítéshez és aktiváláshoz"
+
+#. AI-generated
+#: bws_menu/deprecated.php:253
+msgid "version of the plugin."
+msgstr "a bővítmény verziója."
+
+#. AI-generated
+#: bws_menu/product_list.php:13
+msgid "Admin Tools"
+msgstr "Admin Eszközök"
+
+#. AI-generated
+#: bws_menu/product_list.php:14
+msgid "Content"
+msgstr "Tartalom"
+
+#. AI-generated
+#: bws_menu/product_list.php:15
+msgid "eCommerce"
+msgstr "E-Commerce"
+
+#. AI-generated
+#: bws_menu/product_list.php:16
+msgid "Marketing"
+msgstr "Marketing"
+
+#. AI-generated
+#: bws_menu/product_list.php:17
+msgid "Navigation"
+msgstr "Navigáció"
+
+#. AI-generated
+#: bws_menu/product_list.php:18 includes/class-mltlngg-settings.php:273
+msgid "Recommended"
+msgstr "Javasolt"
+
+#. AI-generated
+#: bws_menu/product_list.php:19
+msgid "Security"
+msgstr "Biztonság"
+
+#. AI-generated
+#: bws_menu/product_list.php:20
+msgid "SEO"
+msgstr "SEO"
+
+#. AI-generated
+#: bws_menu/product_list.php:27
+msgid ""
+"Detects adblocks and displays a non-closable popup banner asking users to "
+"turn off their adblocker."
+msgstr ""
+"Eltárt adblockokat észlel, és egy bezárhatatlan párbeszédablakban kérjük a "
+"felhasználókat, hogy kikapcsolják az adblockerüket."
+
+#. AI-generated
+#: bws_menu/product_list.php:39
+msgid "Give a birth for your bike rental and booking WordPress website."
+msgstr ""
+"Születésed neked a bicikli-bérlési és rendelési WordPress weboldaladnak."
+
+#. AI-generated
+#: bws_menu/product_list.php:51
+msgid "Best secure captcha plugin to protect your WordPress forms."
+msgstr ""
+"A legbiztonságosabb captcha bővítmény, amely megvédti WordPress űrlapjaidat."
+
+#. AI-generated
+#: bws_menu/product_list.php:61
+msgid ""
+"Allow customers to reach you using secure contact form plugin any website "
+"must have."
+msgstr ""
+"Engedd a vásárlóknak, hogy biztonságosan kapcsolódjanak hozzád a "
+"biztonságosan létrehozott kapcsolattartó űrlap bővítmény segítségével, amely"
+" minden weboldalnak szüksége van."
+
+#. AI-generated
+#: bws_menu/product_list.php:71
+msgid ""
+"Add custom post types and taxonomies to WordPress website search results."
+msgstr ""
+"Adj hozzá egyéni bejegyzés- és taxonómia típusokat a WordPress weboldal "
+"keresési eredményeihez."
+
+#. AI-generated
+#: bws_menu/product_list.php:81
+msgid ""
+"Get latest error log messages to diagnose website problems. Define and fix "
+"issues faster."
+msgstr ""
+"Kapd meg az utolsó hibajelzésüket, hogy diagnosztizálhadd a weboldal "
+"problémáit. Definiálj és oldj gyorsabban meg azokat."
+
+#. AI-generated
+#: bws_menu/product_list.php:88
+msgid ""
+"Add beautiful galleries, albums & images to your WordPress website in a few "
+"clicks."
+msgstr ""
+"Adj hozzá szép galériákat, albumokat és képeket WordPress weboldaladra pár "
+"kattintással."
+
+#. AI-generated
+#: bws_menu/product_list.php:98
+msgid ""
+"Stronger security solution which protects your WordPress website from hacks "
+"and unauthorized login attempts."
+msgstr ""
+"Erősítse meg a biztonságot a WordPress weboldalát védő erősített biztonsági "
+"megoldással a hackek és a jogosulatlan bejelentkezési kísérletek ellen."
+
+#. AI-generated
+#: bws_menu/product_list.php:108
+msgid "Protect WordPress website forms from spam entries with reCaptcha."
+msgstr ""
+"Védje meg a WordPress weboldal űrlapjait a spam bejegyzések ellen a "
+"reCaptcha segítségével."
+
+#. AI-generated
+#: bws_menu/product_list.php:118
+msgid ""
+"Generate and add XML sitemap to WordPress website. Help search engines index"
+" your blog."
+msgstr ""
+"Generálja és adjon hozzá az XML sitemap-et a WordPress weboldalhoz. Segítse "
+"a keresőmotorokat az oldal indexelésében."
+
+#. AI-generated
+#: bws_menu/product_list.php:128
+msgid ""
+"Protect WordPress website – allow and deny access for certain IP addresses, "
+"hostnames, etc."
+msgstr ""
+"Védje a WordPress webhelyét – engedélyezze és tiltsa bizonyos IP-címek, "
+"gazdagépek stb. hozzáférését."
+
+#. AI-generated
+#: bws_menu/product_list.php:138
+msgid ""
+"Protect WordPress website against brute force attacks. Limit rate of login "
+"attempts."
+msgstr ""
+"Védje a WordPress webhelyét a brutális erősítési támadásokkal szemben. "
+"Korlátolja a bejelentkezési kísérletek sebességét."
+
+#. AI-generated
+#: bws_menu/product_list.php:148
+msgid ""
+"Add LinkedIn Share and Follow buttons to WordPress posts, pages and widgets."
+" 5 plugins included – profile, insider, etc."
+msgstr ""
+"Adjunk hozzá LinkedIn megosztási és követés gombokat a WordPress "
+"bejegyzésekhez, oldalakhoz és widgetekhez. 5 plugin található – profil, "
+"insider stb."
+
+#. AI-generated
+#: bws_menu/product_list.php:168
+msgid ""
+"Add customizable pagination to WordPress website. Split long content to "
+"multiple pages for better navigation."
+msgstr ""
+"Adjunk hozzá testreszabható lapozást a WordPress webhelyhez. Osztja meg a "
+"hosszú tartalmat több oldalra jobb navigációs érdekében."
+
+#. AI-generated
+#: bws_menu/product_list.php:178
+msgid ""
+"Generate PDF files and print WordPress posts/pages. Customize document "
+"header/footer styles and appearance."
+msgstr ""
+"Hozzon létre PDF fájlokat és nyomtassa ki a WordPress bejegyzéseit/oldalait."
+" Testreszabja a dokumentum fejléc/alfejléc stílusait és megjelenését."
+
+#. AI-generated
+#: bws_menu/product_list.php:188
+msgid ""
+"Add extra fields to default WordPress user profile. The easiest way to "
+"create and manage additional custom values."
+msgstr ""
+"Adjunk hozzá extra mezőket a WordPress alapértelmezett felhasználói "
+"profilhoz. A legegyszerűbb módja az egyéni értékek létrehozásához és "
+"kezeléséhez."
+
+#. AI-generated
+#: bws_menu/product_list.php:198
+msgid ""
+"Add customizable quotes and tips blocks to WordPress posts, pages and "
+"widgets."
+msgstr ""
+"Adjunk hozzá testreszabható idézeteket és tanácsok blokkokat a WordPress "
+"bejegyzésekhez, oldalakhoz és widgetekhez."
+
+#. AI-generated
+#: bws_menu/product_list.php:205
+msgid ""
+"Automatically check and update WordPress website core with all installed "
+"plugins and themes to the latest versions."
+msgstr ""
+"Automatikusan ellenőrizze és frissítse a WordPress webhely alapját az összes"
+" telepített bővítmény és téma legfrissebb verziójára."
+
+#. AI-generated
+#: bws_menu/product_list.php:215
+msgid ""
+"Powerful user role management plugin for WordPress website. Create, edit, "
+"copy, and delete user roles."
+msgstr ""
+"Erős felhasználói szerekek kezelésére szolgáló plugin a WordPress "
+"webhelyhez. Létrehozza, szerkeszti, másolja és törli a felhasználói "
+"szerekeket."
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:32
+msgid "Misc"
+msgstr "Egyéb"
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:54
+msgid "Drop-down list (flag + title)"
+msgstr "Lefelé vonó lista (színek + címek)"
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:55
+msgid "Drop-down list (title)"
+msgstr "Lefelé vonó lista (címek)"
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:56
+msgid "Drop-down list (flag)"
+msgstr "Lefelé vonó lista (csillagok)"
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:57
+msgid "List (flag + title)"
+msgstr "Lista (csillagok + címek)"
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:58
+msgid "List (title)"
+msgstr "Lista (címek)"
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:59
+msgid "List (short title)"
+msgstr "Lista (rövid címek)"
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:60 includes/table.php:58
+msgid "Flag"
+msgstr "Csillag"
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:61
+msgid "Google Auto Translate (drop-down only)"
+msgstr "Google automatikus fordítás (csak lefelé vonó lista)"
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:62
+msgid "Google Auto Translate (horizontal)"
+msgstr "Google automatikus fordítás (vízszintes)"
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:63
+msgid "Google Auto Translate (vertical)"
+msgstr "Google automatikus fordítás (függőleges)"
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:110 includes/table.php:426
+msgid "Settings saved."
+msgstr "Beállítások mentve."
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:122
+msgid "Multilanguage Settings"
+msgstr "Többnyelvű beállítások"
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:127
+msgid "Google Auto Translate"
+msgstr "Google automatikus fordítás"
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:129
+msgid ""
+"Enable to activate webpages auto translate. When google auto translate is "
+"enabled, a Google language switcher is displayed on the page allowing "
+"visitors to translate the page content automatically."
+msgstr ""
+"Engedélyezés a weboldalak automatikus fordításának aktiválásához. Ha a "
+"Google automatikus fordítás engedélyezve van, egy Google nyelvi váltó "
+"szerepel az oldalon, amely lehetővé teszi a látogatók számára az oldal "
+"tartalmának automatikus fordítását."
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:133
+msgid "Default Language Switcher Type (for shortcode only)"
+msgstr "Alapértelmezett nyelvváltó típus (csak rövidítés esetén)"
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:150
+msgid "Switch Language Automatically"
+msgstr "Nyelv automatikus váltása"
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:152
+msgid ""
+"Enable to identify user IP and switch website language automatically based "
+"on the location."
+msgstr ""
+"Engedélyezés a felhasználói IP azonosításához és a helyszínek alapján "
+"történő webhely nyelvének automatikus beállításához."
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:156
+msgid "Slug Position in the URL"
+msgstr "A cikk pozíciója az URL-ben"
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:181
+msgid "Before"
+msgstr "Előtte"
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:197
+msgid "After"
+msgstr "Utána"
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:208
+msgid "Permalink Translation"
+msgstr "Permalink fordítása"
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:210
+msgid ""
+"Enable to translate pages, posts, and custom posts slugs in different "
+"languages."
+msgstr ""
+"Engedélyezés a lapok, bejegyzések és egyéni bejegyzések URL-cím-részleteinek"
+" más nyelvekre való fordításához."
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:220
+msgid "Default Language Slug"
+msgstr "Alapértelmezett nyelv URL-részlet"
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:222
+msgid "Enable to show default language slug in the URL."
+msgstr ""
+"Engedélyezés az alapértelmezett nyelv URL-részlet megjelenítéséhez a URL-"
+"ben."
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:226
+msgid "WordPress Language"
+msgstr "WordPress nyelve"
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:228
+msgid ""
+"Enable to switch WordPress language automatically when the language is "
+"changed in the front-end. Installed WordPress language packs are required. "
+"To install a new language simply go to the Settings > General and choose it "
+"in the Site Language option."
+msgstr ""
+"Engedélyezés a WordPress nyelv automatikus váltásához, amikor a felhasználó "
+"felületen módosítja a nyelvet. Telepített WordPress nyelvi csomagok "
+"szükségesek. Új nyelv telepítéséhez lépjen be a Beállítások > Általános "
+"menüpontba, és válassza ki a Webhely nyelve opcióból."
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:232
+msgid "Open Graph Markup"
+msgstr "Open Graph metaadatok"
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:238
+#, php-format
+msgid "Enable to add the ability to translate %s."
+msgstr "Engedélyezés a %s fordításának lehetőségének hozzáadásához."
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:239
+msgid "open graph meta tags"
+msgstr "open graph metaadatok"
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:242
+#, php-format
+msgid ""
+"This option automatically adds metadata for each language in the %s section."
+" Facebook and other social networks use this data when your pages are "
+"shared."
+msgstr ""
+"Ez az opció automatikusan hozzáadja a metaadatokat minden nyelvhez a %s "
+"szekcióban. A Facebook és más közösségi hálózatok ezt az adatot használják, "
+"amikor megosztja az oldalakat."
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:250
+msgid "Hreflang Attribute"
+msgstr "Hreflang attribútum"
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:252
+#, php-format
+msgid ""
+"Enable to add hreflang attribute used by search engines and display the "
+"correct language or regional URL in search results. This option inserts "
+"automatically the respective link for each language within the %s section."
+msgstr ""
+"Engedélyezés a keresőmotorok által használt hreflang attribútum "
+"hozzáadásához, és a megfelelő nyelvi vagy régiós URL megjelenítéséhez a "
+"keresési eredményekben. Ez az opció automatikusan beilleszti azokat a "
+"hivatkozásokat minden nyelvhez a %s szekcióban."
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:256
+msgid "Translate Menu"
+msgstr "Menü fordítása"
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:258
+#, php-format
+msgid ""
+"Enable to translation for the created menu on the page %s (only Pages, "
+"Posts, Categories, only if a translation has been made for the corresponding"
+" objects)"
+msgstr ""
+"Engedélyezés a lapon létrehozott menü fordításához %s (csak Oldalak, "
+"Bejegyzések, Kategóriák esetén, csak akkor, ha fordítást hoztak létre azokra"
+" az objektumokra)"
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:258
+msgid "Menus"
+msgstr "Menük"
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:263
+msgid "Translation Saving Mode for Classic Editor"
+msgstr "Klasszikus szerkesztőben a fordítás mentési módja"
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:268 js/editor_blocks.js:5347
+#: js/editor_blocks.js:6023 js/editor_blocks.js:6035 js/editor_blocks.js:6047
+msgid "Auto"
+msgstr "Automatikus"
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:268
+msgid ""
+"If this option is selected, there may be a problem with custom post types."
+msgstr ""
+"Ha ezt az opciót választod, problémák merülhetnek fel egyéni bejegyzés-"
+"típusokkal kapcsolatban."
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:273
+msgid "Manual (Save Changes button)"
+msgstr "Kézi (Módosítások mentése gomb)"
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:276
+msgid ""
+"Enable Manual mode if you have some problems with translations saving using "
+"Auto mode."
+msgstr ""
+"Engedélyezd a Kézies mód használatát, ha problémáid vannak a fordítások "
+"mentésével az Automatikus módban."
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:281
+msgid "Default Search by"
+msgstr "Alapértelmezett keresés"
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:285
+msgid "Current language"
+msgstr "Jelenlegi nyelv"
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:289
+msgid "All active languages"
+msgstr "Összes aktív nyelv"
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:295
+msgid "Enable translate for"
+msgstr "Fordítás engedélyezése a következőkhöz"
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:336
+msgid "Import Database"
+msgstr "Adatbázis importálása"
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:340
+#, php-format
+msgid ""
+"This option is common to all subdomains.%sWe recommend you do not change "
+"this option without the consent of the administrator of your network."
+msgstr ""
+"Ez az opció érvényes minden alhálózatra.%sJavasoljuk, hogy ne változtasson "
+"ezen beállításban a hálózat adminisztrátora engedélyezése nélkül."
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:342
+#, php-format
+msgid "Please upload the files manually using the following link %s."
+msgstr "Töltsön fel a fájlokat kézzel a következő link használatával %s."
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:347
+msgid "Import Now"
+msgstr "Importálás most"
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:350
+msgid ""
+"Receive an information about each IP address, and to which country it "
+"belongs to."
+msgstr "Ez az információ minden IP-címéről, és melyik országhoz tartozik."
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:353
+msgid "Follow this instruction to download or update the country table"
+msgstr ""
+"További utasítások a nemzetek táblázat letöltéséhez vagy frissítéséhez"
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:353
+msgid "How to import or update the Country Table"
+msgstr "Milyen módon importálható vagy frissíthető a Tájékoztató Tábla"
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:388
+msgid "Language Switcher"
+msgstr "Nyelv váltó"
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:391
+msgid "Add \"Multilanguage Switcher\" to a widget."
+msgstr "Adj hozzá \"Multilanguage Switcher\"-t egy widget-hez."
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:391
+msgid "Navigate to Widgets"
+msgstr "Navigálj a Widget-khoz"
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:392
+msgid "Add \"Multilanguage Switcher\" to a menu."
+msgstr "Adj hozzá \"Multilanguage Switcher\"-t egy menühöz."
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:392
+msgid "Navigate to Menus"
+msgstr "Navigálj a Menükhöz"
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:393
+msgid ""
+"Add a language switcher to your posts, pages or custom post types by using "
+"the following shortcode:"
+msgstr ""
+"Hozzad hozzá nyelvváltót bejegyzésekhez, oldalakhoz vagy egyéni bejegyzés-"
+"típusokhoz a következő rövidítő használatával:"
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:395
+msgid ""
+"Add a language switcher to PHP template files by using the following code"
+msgstr ""
+"Adj hozzá nyelvváltót a PHP sablonfájlokba a következő kód használatával"
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:411
+msgid "Please enable JavaScript in your browser."
+msgstr "Kérlek engedélyezd a JavaScript-et a böngésződben."
+
+#. AI-generated
+#: includes/table.php:24
+msgid "language"
+msgstr "nyelv"
+
+#. AI-generated
+#: includes/table.php:25
+msgid "languages"
+msgstr "nyelvek"
+
+#. AI-generated
+#: includes/table.php:56 includes/table.php:441 js/editor_blocks.js:9195
+#: js/editor_blocks.js:22040 js/editor_blocks.js:22047
+#: js/editor_blocks.js:22844 js/editor_blocks.js:22938
+#: js/editor_blocks.js:23772 js/editor_blocks.js:23980
+#: js/editor_blocks.js:24104 js/editor_blocks.js:25318
+#: js/editor_blocks.js:25323 js/editor_blocks.js:25328
+#: js/editor_blocks.js:26199 js/editor_blocks.js:26360
+#: js/editor_blocks.js:26677 js/editor_blocks.js:26703
+#: js/editor_blocks.js:26784 js/editor_blocks.js:26917
+#: js/editor_blocks.js:26922 js/editor_blocks.js:26927
+#: js/editor_blocks.js:27179 js/editor_blocks.js:27878
+#: js/editor_blocks.js:27957
+msgid "Title"
+msgstr "Cím"
+
+#. AI-generated
+#: includes/table.php:57 includes/table.php:493
+msgid "URL Slug"
+msgstr "URL Csúcs"
+
+#. AI-generated
+#: includes/table.php:59 includes/table.php:479
+msgid "Order"
+msgstr "Sorrend"
+
+#. AI-generated
+#: includes/table.php:88 includes/table.php:447 includes/table.php:457
+#: js/editor_blocks.js:2359 js/editor_blocks.js:5304 js/editor_blocks.js:5334
+#: js/editor_blocks.js:5346 js/editor_blocks.js:5507 js/editor_blocks.js:5518
+#: js/editor_blocks.js:5896 js/editor_blocks.js:5926 js/editor_blocks.js:5956
+#: js/editor_blocks.js:5986 js/editor_blocks.js:5998 js/editor_blocks.js:6010
+#: js/editor_blocks.js:6022 js/editor_blocks.js:6034 js/editor_blocks.js:6046
+#: js/editor_blocks.js:17790 js/editor_blocks.js:23806
+msgid "Default"
+msgstr "Alapértelmezett"
+
+#. AI-generated
+#: includes/table.php:93 js/editor_blocks.js:5018
+msgid "Edit"
+msgstr "Szerkesztés"
+
+#. AI-generated
+#: includes/table.php:100 includes/table.php:114 includes/table.php:125
+msgid "Enable"
+msgstr "Engedélyezés"
+
+#. AI-generated
+#: includes/table.php:102 includes/table.php:115 includes/table.php:120
+msgid "Disable"
+msgstr "Letiltás"
+
+#. AI-generated
+#: includes/table.php:104 includes/table.php:116 includes/table.php:121
+#: includes/table.php:126 js/editor_blocks.js:15855
+msgid "Delete"
+msgstr "Törlés"
+
+#. AI-generated
+#: includes/table.php:271 includes/table.php:546
+msgid "Languages"
+msgstr "Nyelvek"
+
+#. AI-generated
+#: includes/table.php:317
+msgid "Language added"
+msgstr "Nyelv hozzáadva"
+
+#. AI-generated
+#: includes/table.php:319
+msgid "Incorrect language data."
+msgstr "Hibás nyelvi adat."
+
+#. AI-generated
+#: includes/table.php:388
+#, php-format
+msgid "Error: File size > %s."
+msgstr "Hiba: A fájlméret > %s."
+
+#. AI-generated
+#: includes/table.php:390
+msgid "Error: Invalid file type."
+msgstr "Hiba: Érvénytelen fájltípus."
+
+#. AI-generated
+#: includes/table.php:402
+msgid "Error: Failed to move file."
+msgstr "Hiba: A fájl áthelyezése sikertelen."
+
+#. AI-generated
+#: includes/table.php:405
+#, php-format
+msgid "Error: Image width and height should not exceed %s."
+msgstr "Hiba: Az kép szélesség és magasság nem lehet %s-nál/nél nagyobb."
+
+#. AI-generated
+#: includes/table.php:409
+msgid "Uploading Error: Check image properties."
+msgstr "Feltöltési hiba: Ellenőrizze a kép tulajdonságait."
+
+#. AI-generated
+#: includes/table.php:430
+msgid "Edit Language"
+msgstr "Nyelv szerkesztése"
+
+#. AI-generated
+#: includes/table.php:449
+msgid "Enable to use it as a default language."
+msgstr "Engedélyezése alapértelmezett nyelvként."
+
+#. AI-generated
+#: includes/table.php:453
+msgid "Flag Image"
+msgstr "Nyelvvájzó"
+
+#. AI-generated
+#: includes/table.php:460 js/editor_blocks.js:5352 js/editor_blocks.js:6028
+#: js/editor_blocks.js:6040 js/editor_blocks.js:6052
+msgid "Custom"
+msgstr "Egyéni"
+
+#. AI-generated
+#: includes/table.php:467
+msgid "Current flag"
+msgstr "Jelenlegi emblémája"
+
+#. AI-generated
+#: includes/table.php:475
+#, php-format
+msgid ""
+"Upload image of %1$s maximum dimensions in JPG, JPEG or PNG formats (maximum"
+" file size - %2$s)."
+msgstr ""
+"Töltsen fel képet %1$s legnagyobb méretű JPG, JPEG vagy PNG formátumban "
+"(maximum fájlméret - %2$s)."
+
+#. AI-generated
+#: includes/table.php:519
+msgid "Site Title"
+msgstr "Webhely címe"
+
+#. AI-generated
+#: includes/table.php:525
+msgid "Tagline"
+msgstr "Kiemeltek"
+
+#. AI-generated
+#: includes/table.php:540
+msgid "Save changes"
+msgstr "Mentés"
+
+#. AI-generated
+#: includes/table.php:557
+msgid "You have the same order for two or more languages."
+msgstr "Ugyanazt a sorrendet használja két vagy több nyelvhez."
+
+#. AI-generated
+#: includes/table.php:601 js/editor_blocks.js:11225
+msgid "Disabled"
+msgstr "Letiltva"
+
+#. AI-generated
+#: includes/table.php:647
+msgctxt "plural"
+msgid "enabled"
+msgstr "engedélyezve"
+
+#. AI-generated
+#: includes/table.php:647
+msgctxt "singular"
+msgid "enabled"
+msgstr "engedélyezve"
+
+#. AI-generated
+#: includes/table.php:664
+msgctxt "plural"
+msgid "disabled"
+msgstr "letretekvők"
+
+#. AI-generated
+#: includes/table.php:664
+msgctxt "singular"
+msgid "disabled"
+msgstr "letretekvő"
+
+#. AI-generated
+#: includes/table.php:680
+msgctxt "plural"
+msgid "deleted"
+msgstr "törölt"
+
+#. AI-generated
+#: includes/table.php:680
+msgctxt "singular"
+msgid "deleted"
+msgstr "törölve"
+
+#. AI-generated
+#: includes/table.php:684
+msgid "Unknown action"
+msgstr "Ismeretlen művelet"
+
+#. AI-generated
+#: includes/table.php:708
+msgid "Choose a language"
+msgstr "Válasszon egy nyelvet"
+
+#. AI-generated
+#: includes/table.php:712
+msgid "Choose language from list below"
+msgstr "Válasszon egy nyelvet a következő listából"
+
+#. AI-generated
+#: includes/table.php:730
+#, php-format
+msgid ""
+"In order to add a language that is not in the list use %1$s the instruction."
+" %2$s"
+msgstr ""
+"Egy olyan nyelv hozzáadásához, amely nincs a listában, használja %1$s az "
+"utasítást. %2$s"
+
+#. AI-generated
+#: includes/table.php:738 js/gutenberg-script.js:150
+msgid "Add Language"
+msgstr "Nyelv hozzáadása"
+
+#. AI-generated
+#: js/editor_blocks.js:899 js/editor_blocks.js:13382 js/editor_blocks.js:24602
+#: js/editor_blocks.js:24982 js/editor_blocks.js:25390
+#: js/editor_blocks.js:25395 js/editor_blocks.js:25400
+#: js/editor_blocks.js:25780 js/editor_blocks.js:27199
+msgid "Button text"
+msgstr "Gomb szövege"
+
+#. AI-generated
+#: js/editor_blocks.js:1288
+msgid "Facebook"
+msgstr "Facebook"
+
+#. AI-generated
+#: js/editor_blocks.js:1292
+msgid "Twitter"
+msgstr "Twitter"
+
+#. AI-generated
+#: js/editor_blocks.js:1296
+msgid "Instagram"
+msgstr "Instagram"
+
+#. AI-generated
+#: js/editor_blocks.js:1300
+msgid "Pinterest"
+msgstr "Pinterest"
+
+#. AI-generated
+#: js/editor_blocks.js:1304
+msgid "LinkedIn"
+msgstr "LinkedIn"
+
+#. AI-generated
+#: js/editor_blocks.js:1308
+msgid "YouTube"
+msgstr "YouTube"
+
+#. AI-generated
+#: js/editor_blocks.js:1312
+msgid "Email"
+msgstr "E-mail"
+
+#. AI-generated
+#: js/editor_blocks.js:1714
+msgid ""
+"Description for this block. You can use this space for describing your "
+"block."
+msgstr "Ez a blokk leírása. Itt írhatja le a blokkját."
+
+#. AI-generated
+#: js/editor_blocks.js:1714
+msgid ""
+"Description for this block. Use this space for describing your block. Any "
+"text will do."
+msgstr ""
+"Ez a blokk leírása. Használja ezt a helyet a blokk leírására. Bármi szöveg "
+"megfelel."
+
+#. AI-generated
+#: js/editor_blocks.js:2074
+msgid "URL"
+msgstr "URL"
+
+#. AI-generated
+#: js/editor_blocks.js:2077
+msgid "Opens in new tab"
+msgstr "Új lapban nyitás"
+
+#. AI-generated
+#: js/editor_blocks.js:2079 js/editor_blocks.js:6390
+msgid "Nofollow link"
+msgstr "Nofollow hivatkozás"
+
+#. AI-generated
+#: js/editor_blocks.js:2111
+msgid "Search or type url"
+msgstr "Keresés vagy URL beírása"
+
+#. AI-generated
+#: js/editor_blocks.js:2157
+msgid "(current %s: %s)"
+msgstr "(jelenlegi %s: %s)"
+
+#. AI-generated
+#: js/editor_blocks.js:2173 js/editor_blocks.js:15906
+msgid "Untitled Color"
+msgstr "Címetlen Szín"
+
+#. AI-generated
+#: js/editor_blocks.js:2206 js/editor_blocks.js:5525 js/editor_blocks.js:6462
+#: js/editor_blocks.js:6866
+msgid "None"
+msgstr "Semmi"
+
+#. AI-generated
+#: js/editor_blocks.js:2208 js/editor_blocks.js:5509 js/editor_blocks.js:6524
+#: js/editor_blocks.js:15067 js/editor_blocks.js:28417
+#: js/editor_blocks.js:28910
+msgid "Normal"
+msgstr "Normál"
+
+#. AI-generated
+#: js/editor_blocks.js:2209
+msgid "Multiply"
+msgstr "Szorzás"
+
+#. AI-generated
+#: js/editor_blocks.js:2211
+msgid "Screen"
+msgstr "Képernyő"
+
+#. AI-generated
+#: js/editor_blocks.js:2212
+msgid "Overlay"
+msgstr "Felülbíráló"
+
+#. AI-generated
+#: js/editor_blocks.js:2214
+msgid "Darken"
+msgstr "Sötétítés"
+
+#. AI-generated
+#: js/editor_blocks.js:2215
+msgid "Lighten"
+msgstr "Világítás"
+
+#. AI-generated
+#: js/editor_blocks.js:2217
+msgid "Color Dodge"
+msgstr "Szín Fúlás"
+
+#. AI-generated
+#: js/editor_blocks.js:2218
+msgid "Color Burn"
+msgstr "Szín Tűzés"
+
+#. AI-generated
+#: js/editor_blocks.js:2220
+msgid "Hard Light"
+msgstr "Erős Villám"
+
+#. AI-generated
+#: js/editor_blocks.js:2221
+msgid "Soft Light"
+msgstr "Gyenge Villám"
+
+#. AI-generated
+#: js/editor_blocks.js:2223
+msgid "Difference"
+msgstr "Különbség"
+
+#. AI-generated
+#: js/editor_blocks.js:2224
+msgid "Exclusion"
+msgstr "Kizárás"
+
+#. AI-generated
+#: js/editor_blocks.js:2226
+msgid "Hue"
+msgstr "Húzó"
+
+#. AI-generated
+#: js/editor_blocks.js:2227
+msgid "Saturation"
+msgstr "Saturáció"
+
+#. AI-generated
+#: js/editor_blocks.js:2229 js/editor_blocks.js:18789
+#: js/editor_blocks.js:18861 js/editor_blocks.js:20945
+#: js/editor_blocks.js:21549 js/editor_blocks.js:22092
+#: js/editor_blocks.js:22116 js/editor_blocks.js:24091
+#: js/editor_blocks.js:27916 js/editor_blocks.js:29412
+msgid "Color"
+msgstr "Szín"
+
+#. AI-generated
+#: js/editor_blocks.js:2230
+msgid "Luminosity"
+msgstr "Luminosztás"
+
+#. AI-generated
+#: js/editor_blocks.js:2232
+msgid "Initial"
+msgstr "Kezdeti"
+
+#. AI-generated
+#: js/editor_blocks.js:2233
+msgid "Inherit"
+msgstr "Örökölt"
+
+#. AI-generated
+#: js/editor_blocks.js:2235
+msgid "Unset"
+msgstr "Törölve"
+
+#. AI-generated
+#: js/editor_blocks.js:2240
+msgid "Mix Blend Mode"
+msgstr "Képtömörmező keverés módja"
+
+#. AI-generated
+#: js/editor_blocks.js:2241
+msgid "Not supported in all browsers."
+msgstr "Nem minden böngésző támogatja."
+
+#. AI-generated
+#: js/editor_blocks.js:2295
+msgid "preview"
+msgstr "előnézet"
+
+#. AI-generated
+#: js/editor_blocks.js:2327
+msgid "Describe the purpose of the image"
+msgstr "Írja le a kép célját"
+
+#. AI-generated
+#: js/editor_blocks.js:2327
+msgid "Leave empty if the image is purely decorative."
+msgstr "Hagyja üresen, ha a kép csak dekoratív."
+
+#. AI-generated
+#: js/editor_blocks.js:2329
+msgid "Alt Text (Alternative Text)"
+msgstr "Alternatív Szöveg (Alt Text)"
+
+#. AI-generated
+#: js/editor_blocks.js:2363 js/editor_blocks.js:20480
+msgid "Square"
+msgstr "Négyzet"
+
+#. AI-generated
+#: js/editor_blocks.js:2367
+msgid "Circle"
+msgstr "Kör"
+
+#. AI-generated
+#: js/editor_blocks.js:2371
+msgid "Blob %s"
+msgstr "Tető %s"
+
+#. AI-generated
+#: js/editor_blocks.js:2377 js/editor_blocks.js:16848
+msgid "Shape"
+msgstr "Alakzat"
+
+#. AI-generated
+#: js/editor_blocks.js:2385
+msgid "Flip Shape Horizontally"
+msgstr "Alakzat vízszintes tükrözése"
+
+#. AI-generated
+#: js/editor_blocks.js:2389
+msgid "Flip Shape Vertically"
+msgstr "Alakzat függőleges tükrözése"
+
+#. AI-generated
+#: js/editor_blocks.js:2393
+msgid "Stretch Shape Mask"
+msgstr "Alakzat maszk kinyújtása"
+
+#. AI-generated
+#: js/editor_blocks.js:2461 js/editor_blocks.js:5085 js/editor_blocks.js:5296
+#: js/editor_blocks.js:6021 js/editor_blocks.js:6033 js/editor_blocks.js:6045
+#: js/editor_blocks.js:17124 js/editor_blocks.js:24040
+msgid "Image Size"
+msgstr "Kép Mérete"
+
+#. AI-generated
+#: js/editor_blocks.js:2536 js/editor_blocks.js:17234
+msgid "Column Paddings"
+msgstr "Oszlop Paddingok"
+
+#. AI-generated
+#: js/editor_blocks.js:2629
+msgid "Desktop"
+msgstr "Asztali"
+
+#. AI-generated
+#: js/editor_blocks.js:2630
+msgid "Tablet"
+msgstr "Tablet"
+
+#. AI-generated
+#: js/editor_blocks.js:2631
+msgid "Mobile"
+msgstr "Mobil"
+
+#. AI-generated
+#: js/editor_blocks.js:2831 js/editor_blocks.js:3480 js/editor_blocks.js:4525
+#: js/editor_blocks.js:4993 js/editor_blocks.js:5003 js/editor_blocks.js:8901
+#: js/editor_blocks.js:15875 js/editor_blocks.js:15885
+msgid "Reset"
+msgstr "Visszaállítás"
+
+#. AI-generated
+#: js/editor_blocks.js:3128 js/editor_blocks.js:4750
+msgid "No matches found"
+msgstr "Nincs találat"
+
+#. AI-generated
+#: js/editor_blocks.js:3271 js/editor_blocks.js:9210
+msgid "Align Left"
+msgstr "Balra igazítás"
+
+#. AI-generated
+#: js/editor_blocks.js:3275 js/editor_blocks.js:3284 js/editor_blocks.js:3298
+#: js/editor_blocks.js:9212
+msgid "Align Center"
+msgstr "Középre igazítás"
+
+#. AI-generated
+#: js/editor_blocks.js:3277 js/editor_blocks.js:9214
+msgid "Align Right"
+msgstr "Jobbra igazítás"
+
+#. AI-generated
+#: js/editor_blocks.js:3280 js/editor_blocks.js:3294
+msgid "Align Top"
+msgstr "Felülről igazítás"
+
+#. AI-generated
+#: js/editor_blocks.js:3288 js/editor_blocks.js:3300
+msgid "Align Bottom"
+msgstr "Lentiről igazítás"
+
+#. AI-generated
+#: js/editor_blocks.js:3290
+msgid "Stretch"
+msgstr "Rakatlan"
+
+#. AI-generated
+#: js/editor_blocks.js:3385
+msgid "Font Size"
+msgstr "Betőméret"
+
+#. AI-generated
+#: js/editor_blocks.js:3407
+msgid "System Fonts"
+msgstr "Rendszerbetűk"
+
+#. AI-generated
+#: js/editor_blocks.js:3409
+msgid "Sans-Serif"
+msgstr "Rakatlan (Sans-Serif)"
+
+#. AI-generated
+#: js/editor_blocks.js:3412
+msgid "Serif"
+msgstr "Szár (Serif)"
+
+#. AI-generated
+#: js/editor_blocks.js:3415
+msgid "Serif Alternative"
+msgstr "Szár alternatív (Serif Alternative)"
+
+#. AI-generated
+#: js/editor_blocks.js:3417
+msgid "Monospace"
+msgstr "Egyezményes (Monospace)"
+
+#. AI-generated
+#: js/editor_blocks.js:3418
+msgid "Google Fonts"
+msgstr "Google betűkészlet"
+
+#. AI-generated
+#: js/editor_blocks.js:3430 js/editor_blocks.js:5470
+msgid "Font Family"
+msgstr "Betűcsalád"
+
+#. AI-generated
+#: js/editor_blocks.js:3508
+msgid "Column Arrangement"
+msgstr "Oszlop elrendezés"
+
+#. AI-generated
+#: js/editor_blocks.js:3717
+msgid "Simple"
+msgstr "Egyszerű"
+
+#. AI-generated
+#: js/editor_blocks.js:3717 js/editor_blocks.js:4106
+msgid "Advanced"
+msgstr "Speciális"
+
+#. AI-generated
+#: js/editor_blocks.js:3750 js/editor_blocks.js:7615 js/editor_blocks.js:17018
+msgid "Spacing"
+msgstr "Távolság"
+
+#. AI-generated
+#: js/editor_blocks.js:3893
+msgid "Premium features"
+msgstr "Premiump funkciók"
+
+#. AI-generated
+#: js/editor_blocks.js:3898 js/editor_blocks.js:3899
+msgid "Upgrade to Premium"
+msgstr "Frissítés a Premium-ra"
+
+#. AI-generated
+#: js/editor_blocks.js:3902 js/editor_blocks.js:3903
+msgid "Try Premium Demo"
+msgstr "Próbálja ki a Premiump demót"
+
+#. AI-generated
+#: js/editor_blocks.js:3976
+msgid "Go Premium"
+msgstr "Premium-ra lépés"
+
+#. AI-generated
+#: js/editor_blocks.js:4007
+msgid "No designs found"
+msgstr "Nincs találat minta"
+
+#. AI-generated
+#: js/editor_blocks.js:4096 js/editor_blocks.js:4283 js/editor_blocks.js:28321
+#: js/editor_blocks.js:29626
+msgid "Layout"
+msgstr "Elrendezés"
+
+#. AI-generated
+#: js/editor_blocks.js:4097
+msgid "Layout Tab"
+msgstr "Elrendezés lapon"
+
+#. AI-generated
+#: js/editor_blocks.js:4101 js/editor_blocks.js:4259
+msgid "Style"
+msgstr "Stílus"
+
+#. AI-generated
+#: js/editor_blocks.js:4102
+msgid "Style Tab"
+msgstr "Stílus-lap"
+
+#. AI-generated
+#: js/editor_blocks.js:4107
+msgid "Advanced Tab"
+msgstr "Speciális lap"
+
+#. AI-generated
+#: js/editor_blocks.js:4208 js/editor_blocks.js:4244
+msgid "Edit Style"
+msgstr "Stílus szerkesztése"
+
+#. AI-generated
+#: js/editor_blocks.js:4251
+msgid "Unlink Style"
+msgstr "Stílus elválasztása"
+
+#. AI-generated
+#: js/editor_blocks.js:4411 js/editor_blocks.js:4415 js/editor_blocks.js:4419
+#: js/editor_blocks.js:4423 js/editor_blocks.js:4427 js/editor_blocks.js:4431
+#: js/editor_blocks.js:4435 js/editor_blocks.js:4439 js/editor_blocks.js:4443
+#: js/editor_blocks.js:4447 js/editor_blocks.js:4451 js/editor_blocks.js:4455
+#: js/editor_blocks.js:9169 js/editor_blocks.js:9173 js/editor_blocks.js:9177
+#: js/editor_blocks.js:9181 js/editor_blocks.js:9185 js/editor_blocks.js:9189
+#: js/editor_blocks.js:20223 js/editor_blocks.js:20230
+#: js/editor_blocks.js:23723 js/editor_blocks.js:23738
+#: js/editor_blocks.js:27816 js/editor_blocks.js:27820
+#: js/editor_blocks.js:28307 js/editor_blocks.js:28867
+#: js/editor_blocks.js:28872
+msgctxt "Nth Title"
+msgid "%s %d"
+msgstr "%s %d"
+
+#. AI-generated
+#: js/editor_blocks.js:4411 js/editor_blocks.js:4415 js/editor_blocks.js:4419
+#: js/editor_blocks.js:4423
+msgid "Wave"
+msgstr "Hullám"
+
+#. AI-generated
+#: js/editor_blocks.js:4413
+msgid "Straight"
+msgstr "Egyenes"
+
+#. AI-generated
+#: js/editor_blocks.js:4427 js/editor_blocks.js:4431
+msgid "Slant"
+msgstr "Szöglet"
+
+#. AI-generated
+#: js/editor_blocks.js:4435 js/editor_blocks.js:4439 js/editor_blocks.js:4443
+msgid "Curve"
+msgstr "Görbe"
+
+#. AI-generated
+#: js/editor_blocks.js:4447 js/editor_blocks.js:4451 js/editor_blocks.js:4455
+msgid "Rounded"
+msgstr "Kerekített"
+
+#. AI-generated
+#: js/editor_blocks.js:4528 js/editor_blocks.js:6585 js/editor_blocks.js:7060
+#: js/editor_blocks.js:20934 js/editor_blocks.js:22833
+#: js/editor_blocks.js:22897 js/editor_blocks.js:26666
+#: js/editor_blocks.js:26684 js/editor_blocks.js:29355
+#: js/editor_blocks.js:29358
+msgid "Icon"
+msgstr "Ikon"
+
+#. AI-generated
+#: js/editor_blocks.js:4710
+msgid "Type to search icon"
+msgstr "Írja be a keresendő ikont"
+
+#. AI-generated
+#: js/editor_blocks.js:4717
+msgid "Icon Settings"
+msgstr "Ikongazda beállítások"
+
+#. AI-generated
+#: js/editor_blocks.js:4737
+msgid "Upload SVG"
+msgstr "SVG feltöltése"
+
+#. AI-generated
+#: js/editor_blocks.js:4741
+msgid "Clear icon"
+msgstr "Ikon törlése"
+
+#. AI-generated
+#: js/editor_blocks.js:4753
+msgid "Drop your SVG here"
+msgstr "Hozza ide az SVG-jét"
+
+#. AI-generated
+#: js/editor_blocks.js:4770 js/editor_blocks.js:9227 js/editor_blocks.js:20997
+#: js/editor_blocks.js:22068 js/editor_blocks.js:22935
+#: js/editor_blocks.js:22964 js/editor_blocks.js:22988
+#: js/editor_blocks.js:23009 js/editor_blocks.js:24101
+#: js/editor_blocks.js:24134 js/editor_blocks.js:24168
+#: js/editor_blocks.js:24225 js/editor_blocks.js:24260
+#: js/editor_blocks.js:26223 js/editor_blocks.js:26247
+#: js/editor_blocks.js:26293 js/editor_blocks.js:26339
+#: js/editor_blocks.js:26700 js/editor_blocks.js:26735
+#: js/editor_blocks.js:27954 js/editor_blocks.js:27991
+#: js/editor_blocks.js:28024
+msgid "Align"
+msgstr "Szöveg igazítása"
+
+#. AI-generated
+#: js/editor_blocks.js:4807
+msgid "Selected color"
+msgstr "Kiválasztott szín"
+
+#. AI-generated
+#: js/editor_blocks.js:4840
+msgid "Selected image"
+msgstr "Kiválasztott kép"
+
+#. AI-generated
+#: js/editor_blocks.js:5007 js/editor_blocks.js:15859
+#: js/editor_blocks.js:15889
+msgid "Cancel"
+msgstr "Mégsem"
+
+#. AI-generated
+#: js/editor_blocks.js:5056 js/editor_blocks.js:5285 js/editor_blocks.js:23958
+#: js/editor_blocks.js:28862 js/editor_blocks.js:28867
+#: js/editor_blocks.js:28872
+msgid "Image"
+msgstr "Kép"
+
+#. AI-generated
+#: js/editor_blocks.js:5092 js/editor_blocks.js:5104 js/editor_blocks.js:5112
+#: js/editor_blocks.js:24051
+msgid "Image Width"
+msgstr "Kép szélesség"
+
+#. AI-generated
+#: js/editor_blocks.js:5120 js/editor_blocks.js:5125 js/editor_blocks.js:5130
+msgid "Force square image"
+msgstr "Négyzetes kép erőltetése"
+
+#. AI-generated
+#: js/editor_blocks.js:5135 js/editor_blocks.js:6531 js/editor_blocks.js:16823
+#: js/editor_blocks.js:20896 js/editor_blocks.js:21504
+#: js/editor_blocks.js:21983 js/editor_blocks.js:22756
+#: js/editor_blocks.js:22800 js/editor_blocks.js:23782
+#: js/editor_blocks.js:23925 js/editor_blocks.js:29012
+#: js/editor_blocks.js:29760
+msgid "Border Radius"
+msgstr "Vékonyítás sugar"
+
+#. AI-generated
+#: js/editor_blocks.js:5144 js/editor_blocks.js:7142 js/editor_blocks.js:20907
+#: js/editor_blocks.js:21515 js/editor_blocks.js:21998
+#: js/editor_blocks.js:22811 js/editor_blocks.js:23793
+#: js/editor_blocks.js:23936 js/editor_blocks.js:29023
+#: js/editor_blocks.js:29771
+msgid "Shadow / Outline"
+msgstr "Árnyék / Keret"
+
+#. AI-generated
+#: js/editor_blocks.js:5153
+msgid "Blend Mode"
+msgstr "Keverés mód"
+
+#. AI-generated
+#: js/editor_blocks.js:5303
+msgid "Background Image Position"
+msgstr "Háttérkép pozíció"
+
+#. AI-generated
+#: js/editor_blocks.js:5305 js/editor_blocks.js:5897 js/editor_blocks.js:5927
+#: js/editor_blocks.js:5957
+msgid "Top Left"
+msgstr "Felső Bal"
+
+#. AI-generated
+#: js/editor_blocks.js:5308 js/editor_blocks.js:5900 js/editor_blocks.js:5930
+#: js/editor_blocks.js:5960
+msgid "Top Center"
+msgstr "Felső Közép"
+
+#. AI-generated
+#: js/editor_blocks.js:5311 js/editor_blocks.js:5903 js/editor_blocks.js:5933
+#: js/editor_blocks.js:5963
+msgid "Top Right"
+msgstr "Felső Jobb"
+
+#. AI-generated
+#: js/editor_blocks.js:5314 js/editor_blocks.js:5906 js/editor_blocks.js:5936
+#: js/editor_blocks.js:5966
+msgid "Center Left"
+msgstr "Középső Bal"
+
+#. AI-generated
+#: js/editor_blocks.js:5317 js/editor_blocks.js:5909 js/editor_blocks.js:5939
+#: js/editor_blocks.js:5969
+msgid "Center Center"
+msgstr "Középső Közép"
+
+#. AI-generated
+#: js/editor_blocks.js:5320 js/editor_blocks.js:5912 js/editor_blocks.js:5942
+#: js/editor_blocks.js:5972
+msgid "Center Right"
+msgstr "Középső Jobb"
+
+#. AI-generated
+#: js/editor_blocks.js:5323 js/editor_blocks.js:5915 js/editor_blocks.js:5945
+#: js/editor_blocks.js:5975
+msgid "Bottom Left"
+msgstr "Alsó Bal"
+
+#. AI-generated
+#: js/editor_blocks.js:5326 js/editor_blocks.js:5918 js/editor_blocks.js:5948
+#: js/editor_blocks.js:5978
+msgid "Bottom Center"
+msgstr "Alsó Közép"
+
+#. AI-generated
+#: js/editor_blocks.js:5328 js/editor_blocks.js:5920 js/editor_blocks.js:5950
+#: js/editor_blocks.js:5980
+msgid "Bottom Right"
+msgstr "Alsó Jobb"
+
+#. AI-generated
+#: js/editor_blocks.js:5333
+msgid "Background Image Repeat"
+msgstr "Háttérkép Ismétlés"
+
+#. AI-generated
+#: js/editor_blocks.js:5335 js/editor_blocks.js:5987 js/editor_blocks.js:5999
+#: js/editor_blocks.js:6011
+msgid "No-Repeat"
+msgstr "Nem Ismétlődik"
+
+#. AI-generated
+#: js/editor_blocks.js:5337 js/editor_blocks.js:5989 js/editor_blocks.js:6001
+#: js/editor_blocks.js:6013
+msgid "Repeat"
+msgstr "Ismétlés"
+
+#. AI-generated
+#: js/editor_blocks.js:5338 js/editor_blocks.js:5990 js/editor_blocks.js:6002
+#: js/editor_blocks.js:6014
+msgid "Repeat-X"
+msgstr "Ismeretlen-X"
+
+#. AI-generated
+#: js/editor_blocks.js:5340 js/editor_blocks.js:5992 js/editor_blocks.js:6004
+#: js/editor_blocks.js:6016
+msgid "Repeat-Y"
+msgstr "Ismeretlen-Y"
+
+#. AI-generated
+#: js/editor_blocks.js:5345
+msgid "Background Image Size"
+msgstr "Háttéris képmérete"
+
+#. AI-generated
+#: js/editor_blocks.js:5349 js/editor_blocks.js:6025 js/editor_blocks.js:6037
+#: js/editor_blocks.js:6049
+msgid "Cover"
+msgstr "Fedés"
+
+#. AI-generated
+#: js/editor_blocks.js:5350 js/editor_blocks.js:6026 js/editor_blocks.js:6038
+#: js/editor_blocks.js:6050
+msgid "Contain"
+msgstr "Tartalmazás"
+
+#. AI-generated
+#: js/editor_blocks.js:5357 js/editor_blocks.js:6057 js/editor_blocks.js:6067
+#: js/editor_blocks.js:6077
+msgid "Custom Size"
+msgstr "Egyedi méret"
+
+#. AI-generated
+#: js/editor_blocks.js:5475 js/editor_blocks.js:5485 js/editor_blocks.js:5492
+#: js/editor_blocks.js:5584 js/editor_blocks.js:5594 js/editor_blocks.js:5601
+#: js/editor_blocks.js:20951 js/editor_blocks.js:21543
+#: js/editor_blocks.js:22080 js/editor_blocks.js:22103
+msgid "Size"
+msgstr "Méret"
+
+#. AI-generated
+#: js/editor_blocks.js:5499
+msgid "Weight"
+msgstr "Súly"
+
+#. AI-generated
+#: js/editor_blocks.js:5510
+msgid "Bold"
+msgstr "Félkövér"
+
+#. AI-generated
+#: js/editor_blocks.js:5517 js/editor_blocks.js:16908
+msgid "Transform"
+msgstr "Transzformáció"
+
+#. AI-generated
+#: js/editor_blocks.js:5519
+msgid "Uppercase"
+msgstr "Nagybetűs"
+
+#. AI-generated
+#: js/editor_blocks.js:5522
+msgid "Lowercase"
+msgstr "Kisbetűs"
+
+#. AI-generated
+#: js/editor_blocks.js:5524
+msgid "Capitalize"
+msgstr "Előtagozott"
+
+#. AI-generated
+#: js/editor_blocks.js:5532 js/editor_blocks.js:5546 js/editor_blocks.js:5560
+msgid "Line-Height"
+msgstr "Sor_magasság"
+
+#. AI-generated
+#: js/editor_blocks.js:5574
+msgid "Letter Spacing"
+msgstr "Betű_köztes_távolság"
+
+#. AI-generated
+#: js/editor_blocks.js:5610 js/editor_blocks.js:16888
+msgid "Typography"
+msgstr "Typográfia"
+
+#. AI-generated
+#: js/editor_blocks.js:5777 js/editor_blocks.js:6425 js/editor_blocks.js:7090
+#: js/editor_blocks.js:7112
+msgid "Single"
+msgstr "Egyes"
+
+#. AI-generated
+#: js/editor_blocks.js:5778 js/editor_blocks.js:6426 js/editor_blocks.js:7093
+#: js/editor_blocks.js:7115
+msgid "Gradient"
+msgstr "Gradientes"
+
+#. AI-generated
+#: js/editor_blocks.js:5784 js/editor_blocks.js:5798 js/editor_blocks.js:6432
+#: js/editor_blocks.js:6436 js/editor_blocks.js:6489 js/editor_blocks.js:6494
+msgctxt "Panel title"
+msgid "%s #%d"
+msgstr "%s #%d"
+
+#. AI-generated
+#: js/editor_blocks.js:5788 js/editor_blocks.js:17084
+msgid "Background Color Opacity"
+msgstr "Háttérszín átlátszatlansága"
+
+#. AI-generated
+#: js/editor_blocks.js:5802
+msgid "Adv. Gradient Color Settings"
+msgstr "Speciális Gradient Színbeállítások"
+
+#. AI-generated
+#: js/editor_blocks.js:5806 js/editor_blocks.js:6440 js/editor_blocks.js:6498
+msgid "Gradient Direction (degrees)"
+msgstr "Gradient Irány (fokban)"
+
+#. AI-generated
+#: js/editor_blocks.js:5816 js/editor_blocks.js:5826
+msgid "Color %d Location"
+msgstr "%d. szín pozíciója"
+
+#. AI-generated
+#: js/editor_blocks.js:5836
+msgid "Background Gradient Blend Mode"
+msgstr "Háttér Gradient Egyesítési Mód"
+
+#. AI-generated
+#: js/editor_blocks.js:5841 js/editor_blocks.js:5851 js/editor_blocks.js:5861
+msgid "Background Image or Video"
+msgstr "Háttér Kép vagy Videó"
+
+#. AI-generated
+#: js/editor_blocks.js:5841 js/editor_blocks.js:5851 js/editor_blocks.js:5861
+msgid "Background Image"
+msgstr "Háttér Kép"
+
+#. AI-generated
+#: js/editor_blocks.js:5842 js/editor_blocks.js:5852 js/editor_blocks.js:5862
+#: js/editor_blocks.js:21408
+msgid "Use .mp4 format for videos"
+msgstr "Videókhoz .mp4 formátum használata"
+
+#. AI-generated
+#: js/editor_blocks.js:5871 js/editor_blocks.js:17089
+msgid "Background Media Tint Strength"
+msgstr "Háttér Média Színtónus Erősség"
+
+#. AI-generated
+#: js/editor_blocks.js:5886 js/editor_blocks.js:17099
+msgid "Fixed Background"
+msgstr "Feketé háttér"
+
+#. AI-generated
+#: js/editor_blocks.js:5891
+msgid "Adv. Background Image Settings"
+msgstr "Speciális Háttér Kép Beállítások"
+
+#. AI-generated
+#: js/editor_blocks.js:5895 js/editor_blocks.js:5925 js/editor_blocks.js:5955
+#: js/editor_blocks.js:17114
+msgid "Image Position"
+msgstr "Kép pozíció"
+
+#. AI-generated
+#: js/editor_blocks.js:5985 js/editor_blocks.js:5997 js/editor_blocks.js:6009
+#: js/editor_blocks.js:17119
+msgid "Image Repeat"
+msgstr "Kép ismétlés"
+
+#. AI-generated
+#: js/editor_blocks.js:6087 js/editor_blocks.js:17129
+msgid "Image Blend Mode"
+msgstr "Kép keverés módja"
+
+#. AI-generated
+#: js/editor_blocks.js:6126
+msgid "Background Color Type"
+msgstr "Háttérszín típusa"
+
+#. AI-generated
+#: js/editor_blocks.js:6127
+msgid "Background Color"
+msgstr "Háttérszín"
+
+#. AI-generated
+#: js/editor_blocks.js:6381
+msgid "Link / URL"
+msgstr "Hivatkozás / URL"
+
+#. AI-generated
+#: js/editor_blocks.js:6386 js/editor_blocks.js:7465
+msgid "Open link in new tab"
+msgstr "Hivatkozás új lapban nyitása"
+
+#. AI-generated
+#: js/editor_blocks.js:6394 js/editor_blocks.js:7064 js/editor_blocks.js:18783
+#: js/editor_blocks.js:18855
+msgid "Design"
+msgstr "Dizajn"
+
+#. AI-generated
+#: js/editor_blocks.js:6397 js/editor_blocks.js:20822
+#: js/editor_blocks.js:21893 js/editor_blocks.js:22688
+#: js/editor_blocks.js:23714 js/editor_blocks.js:28858
+#: js/editor_blocks.js:29617
+msgid "Basic"
+msgstr "Alapszintű"
+
+#. AI-generated
+#: js/editor_blocks.js:6401
+msgid "Ghost"
+msgstr "Lélekvilág"
+
+#. AI-generated
+#: js/editor_blocks.js:6405 js/editor_blocks.js:7068 js/editor_blocks.js:20826
+#: js/editor_blocks.js:21897 js/editor_blocks.js:22690
+#: js/editor_blocks.js:27812 js/editor_blocks.js:28301
+#: js/editor_blocks.js:28861 js/editor_blocks.js:29620
+msgid "Plain"
+msgstr "Egyszerű"
+
+#. AI-generated
+#: js/editor_blocks.js:6409
+msgid "Link"
+msgstr "Hivatkozás"
+
+#. AI-generated
+#: js/editor_blocks.js:6416
+msgid "Use social colors"
+msgstr "Szociális színek használata"
+
+#. AI-generated
+#: js/editor_blocks.js:6432 js/editor_blocks.js:6436 js/editor_blocks.js:6489
+#: js/editor_blocks.js:6494
+msgid "Button Color"
+msgstr "Gomb színe"
+
+#. AI-generated
+#: js/editor_blocks.js:6450 js/editor_blocks.js:6508 js/editor_blocks.js:15077
+#: js/editor_blocks.js:20991 js/editor_blocks.js:24124
+#: js/editor_blocks.js:24162 js/editor_blocks.js:24205
+#: js/editor_blocks.js:24250 js/editor_blocks.js:27948
+#: js/editor_blocks.js:28497 js/editor_blocks.js:29050
+#: js/editor_blocks.js:29798
+msgid "Text Color"
+msgstr "Szöveg színe"
+
+#. AI-generated
+#: js/editor_blocks.js:6454
+msgid "Change to Normal Button on Hover"
+msgstr "Áttérés Normál Gombra a kijelölésnél"
+
+#. AI-generated
+#: js/editor_blocks.js:6459
+msgid "Hover Effect"
+msgstr "Kijelölési effektus"
+
+#. AI-generated
+#: js/editor_blocks.js:6464
+msgid "Lift"
+msgstr "Emelkedés"
+
+#. AI-generated
+#: js/editor_blocks.js:6465
+msgid "Scale"
+msgstr "Méretezés"
+
+#. AI-generated
+#: js/editor_blocks.js:6467
+msgid "Lift & Scale"
+msgstr "Emelkedés és Méretezés"
+
+#. AI-generated
+#: js/editor_blocks.js:6468
+msgid "Scale More"
+msgstr "Több növelése"
+
+#. AI-generated
+#: js/editor_blocks.js:6470
+msgid "Lift & Scale More"
+msgstr "Emelés és több növelése"
+
+#. AI-generated
+#: js/editor_blocks.js:6474
+msgid "Hover Opacity"
+msgstr "Áramlás láthatóság"
+
+#. AI-generated
+#: js/editor_blocks.js:6484
+msgid "Hover Colors"
+msgstr "Áramlás színek"
+
+#. AI-generated
+#: js/editor_blocks.js:6519
+msgid "Button Size"
+msgstr "Gomb mérete"
+
+#. AI-generated
+#: js/editor_blocks.js:6521
+msgid "Tiny"
+msgstr "Nagyobb sincs"
+
+#. AI-generated
+#: js/editor_blocks.js:6523
+msgid "Small"
+msgstr "Kicsi"
+
+#. AI-generated
+#: js/editor_blocks.js:6526
+msgid "Medium"
+msgstr "Közepes"
+
+#. AI-generated
+#: js/editor_blocks.js:6527
+msgid "Large"
+msgstr "Nagy"
+
+#. AI-generated
+#: js/editor_blocks.js:6540
+msgid "Vertical Padding"
+msgstr "Függőleges kitöltés"
+
+#. AI-generated
+#: js/editor_blocks.js:6549
+msgid "Horizontal Padding"
+msgstr "Vízszintes kitöltés"
+
+#. AI-generated
+#: js/editor_blocks.js:6559 js/editor_blocks.js:6879
+msgid "Border Width"
+msgstr "Keret szélesség"
+
+#. AI-generated
+#: js/editor_blocks.js:6567 js/editor_blocks.js:17154
+#: js/editor_blocks.js:18828 js/editor_blocks.js:18900
+msgid "Shadow"
+msgstr "Árnyék"
+
+#. AI-generated
+#: js/editor_blocks.js:6576 js/editor_blocks.js:17184
+#: js/editor_blocks.js:17817 js/editor_blocks.js:20957
+#: js/editor_blocks.js:21553
+msgid "Opacity"
+msgstr "Látszatosság"
+
+#. AI-generated
+#: js/editor_blocks.js:6589
+msgid "Adv. Icon Settings"
+msgstr "Spec. Ikonn beállítások"
+
+#. AI-generated
+#: js/editor_blocks.js:6593 js/editor_blocks.js:7160 js/editor_blocks.js:7167
+#: js/editor_blocks.js:7174 js/editor_blocks.js:22887
+#: js/editor_blocks.js:29375
+msgid "Icon Size"
+msgstr "Ikon mérete"
+
+#. AI-generated
+#: js/editor_blocks.js:6601
+msgid "Icon Position"
+msgstr "Ikon pozíció"
+
+#. AI-generated
+#: js/editor_blocks.js:6603 js/editor_blocks.js:8220 js/editor_blocks.js:8544
+msgid "Left"
+msgstr "Balra"
+
+#. AI-generated
+#: js/editor_blocks.js:6605 js/editor_blocks.js:8198 js/editor_blocks.js:8534
+msgid "Right"
+msgstr "Jobbra"
+
+#. AI-generated
+#: js/editor_blocks.js:6609
+msgid "Icon Spacing"
+msgstr "Ikongyak"
+
+#. AI-generated
+#: js/editor_blocks.js:6865
+msgid "Borders"
+msgstr "Határolók"
+
+#. AI-generated
+#: js/editor_blocks.js:6868
+msgid "Solid"
+msgstr "Sziluett"
+
+#. AI-generated
+#: js/editor_blocks.js:6869
+msgid "Dashed"
+msgstr "Vaskeretű"
+
+#. AI-generated
+#: js/editor_blocks.js:6871
+msgid "Dotted"
+msgstr "Pontosított"
+
+#. AI-generated
+#: js/editor_blocks.js:6942 js/editor_blocks.js:22744
+msgid "Border Color"
+msgstr "Határoló szín"
+
+#. AI-generated
+#: js/editor_blocks.js:7072
+msgid "Shaped"
+msgstr "Alakzatú"
+
+#. AI-generated
+#: js/editor_blocks.js:7076 js/editor_blocks.js:22698
+msgid "Outlined"
+msgstr "Körvonalként"
+
+#. AI-generated
+#: js/editor_blocks.js:7082
+msgid "Say Hello to Gorgeous Icons 👋"
+msgstr "Üdvözöljön a Szép Ikonokat 👋"
+
+#. AI-generated
+#: js/editor_blocks.js:7083
+msgid ""
+"Liven up your icons with gradient fills, multiple colors and background "
+"shapes. This feature is only available on Stackable Premium"
+msgstr ""
+"Élítse az ikonjait gradiens töltésekkel, több színnel és háttér "
+"alakzatokkal. Ez a funkció csak a Stackable Premium rendelkezésére áll"
+
+#. AI-generated
+#: js/editor_blocks.js:7085
+msgid "Icon Color Type"
+msgstr "Ikon szín típusa"
+
+#. AI-generated
+#: js/editor_blocks.js:7098
+msgid "Multicolor"
+msgstr "Több színű"
+
+#. AI-generated
+#: js/editor_blocks.js:7103 js/editor_blocks.js:22895
+#: js/editor_blocks.js:29365
+msgid "Icon Color"
+msgstr "Ikon színe"
+
+#. AI-generated
+#: js/editor_blocks.js:7107 js/editor_blocks.js:7120
+msgid "Icon Shape / Outline Color"
+msgstr "Ikon alakzat / vonal színe"
+
+#. AI-generated
+#: js/editor_blocks.js:7124
+msgid "Icon Shape Border Radius"
+msgstr "Ikon alakzat sarkéglet"
+
+#. AI-generated
+#: js/editor_blocks.js:7124
+msgid "Outline Border Radius"
+msgstr "Vonal sarkéglet"
+
+#. AI-generated
+#: js/editor_blocks.js:7133
+msgid "Icon Shape Padding"
+msgstr "Ikon alakzat kitöltési tér"
+
+#. AI-generated
+#: js/editor_blocks.js:7133
+msgid "Outline Padding"
+msgstr "Vonal kitöltési tér"
+
+#. AI-generated
+#: js/editor_blocks.js:7151
+msgid "Outline Width"
+msgstr "Vonal vastagság"
+
+#. AI-generated
+#: js/editor_blocks.js:7181 js/editor_blocks.js:29381
+msgid "Icon Opacity"
+msgstr "Ikon átlátszatlanság"
+
+#. AI-generated
+#: js/editor_blocks.js:7190 js/editor_blocks.js:29392
+msgid "Icon Rotation"
+msgstr "Ikon forgatás"
+
+#. AI-generated
+#: js/editor_blocks.js:7459
+msgctxt "name"
+msgid "%s Link"
+msgstr "%s Link"
+
+#. AI-generated
+#: js/editor_blocks.js:7878
+msgid "Say Hello to More Layouts 👋"
+msgstr "Üdvözöljük több elrendezést 👋"
+
+#. AI-generated
+#: js/editor_blocks.js:7879
+msgid ""
+"Get more layouts for this block. This feature is only available on Stackable"
+" Premium."
+msgstr ""
+"Szerezzen több elrendezést ehhez a blokkhoz. Ez a funkció csak a Stackable "
+"Premium rendelkezik."
+
+#. AI-generated
+#: js/editor_blocks.js:7883
+msgid "Say Hello to More Designs 👋"
+msgstr "Üdvözöljük több dizájnt 👋"
+
+#. AI-generated
+#: js/editor_blocks.js:7884
+msgid ""
+"Get more pre-set sections / designs for this block. This feature is only "
+"available on Stackable Premium."
+msgstr ""
+"Szerezzen több előre beállított szekció/dizájnt ehhez a blokkhoz. Ez a "
+"funkció csak a Stackable Premium rendelkezik."
+
+#. AI-generated
+#: js/editor_blocks.js:7888
+msgid "Say Hello to More Shapes 👋"
+msgstr "Üdvözöljük több alakot 👋"
+
+#. AI-generated
+#: js/editor_blocks.js:7889
+msgid ""
+"Get more cool shapes for your images. This feature is only available on "
+"Stackable Premium."
+msgstr ""
+"Szerezzen több érdekes alakot képeihöz. Ez a funkció csak a Stackable "
+"Premium rendelkezik."
+
+#. AI-generated
+#: js/editor_blocks.js:7893
+msgid "Say Hello to More Effects 👋"
+msgstr "Üdvözöljük több effektust 👋"
+
+#. AI-generated
+#: js/editor_blocks.js:7894
+msgid ""
+"Get more flashy image & hover effects. This feature is only available on "
+"Stackable Premium."
+msgstr ""
+"Szerezzen több fényerőszakos kép- és kattintási effektust. Ez a funkció csak"
+" a Stackable Premium rendelkezik."
+
+#. AI-generated
+#: js/editor_blocks.js:7898
+msgid "Say Hello to Fine-Grained Controls 👋"
+msgstr "Üdvözöljük a részletes beállításokat 👋"
+
+#. AI-generated
+#: js/editor_blocks.js:7899
+msgid ""
+"Get column spacing options, column colors and more. This feature is only "
+"available on Stackable Premium."
+msgstr ""
+"Szélesítsd a oszlop-eltolás beállításokat, oszlop-színek és még többet. Ez a"
+" funkció csak a Stackable Premium-ban érhető el."
+
+#. AI-generated
+#: js/editor_blocks.js:7903
+msgid "Say Hello to More Post Controls 👋"
+msgstr "Üdvözöljük a további beállítási lehetőségeket 👋"
+
+#. AI-generated
+#: js/editor_blocks.js:7904
+msgid ""
+"Get a load more button, more post options and Custom Post Types. This "
+"feature is only available on Stackable Premium."
+msgstr ""
+"Szerezd meg a tömörített gombot, további bejegyzési beállításokat és Egyedi "
+"Bejegyzés Típusokat. Ez a funkció csak a Stackable Premium-ban érhető el."
+
+#. AI-generated
+#: js/editor_blocks.js:7917 js/editor_blocks.js:12458
+msgid "You can hide premium hints in the settings"
+msgstr "Elrejtheted a kedvezményes utasításokat a beállításokban"
+
+#. AI-generated
+#: js/editor_blocks.js:8183 js/editor_blocks.js:8187 js/editor_blocks.js:8529
+msgid "Top"
+msgstr "Felső"
+
+#. AI-generated
+#: js/editor_blocks.js:8185 js/editor_blocks.js:8196 js/editor_blocks.js:8207
+#: js/editor_blocks.js:8218
+msgid "auto"
+msgstr "auto"
+
+#. AI-generated
+#: js/editor_blocks.js:8209 js/editor_blocks.js:8539
+msgid "Bottom"
+msgstr "Alsó"
+
+#. AI-generated
+#: js/editor_blocks.js:8932
+msgid "Column Widths"
+msgstr "Oszlop szélességek"
+
+#. AI-generated
+#: js/editor_blocks.js:9169 js/editor_blocks.js:9173 js/editor_blocks.js:9177
+#: js/editor_blocks.js:9181 js/editor_blocks.js:9185 js/editor_blocks.js:9189
+msgid "Heading"
+msgstr "Fejléc"
+
+#. AI-generated
+#: js/editor_blocks.js:9195 js/editor_blocks.js:17788
+msgctxt "component"
+msgid "%s HTML Tag"
+msgstr "%s HTML címke"
+
+#. AI-generated
+#: js/editor_blocks.js:9216
+msgid "Justified"
+msgstr "Justified"
+
+#. AI-generated
+#: js/editor_blocks.js:10547
+msgid "Group into Container"
+msgstr "Csoportosítás Tárolóba"
+
+#. AI-generated
+#: js/editor_blocks.js:10551
+msgid "Ungroup from Container"
+msgstr "Kivonás a Tárolóból"
+
+#. AI-generated
+#: js/editor_blocks.js:10656
+msgid "Stackable Welcome Guide"
+msgstr "Üdvözlő útmutató Stackable"
+
+#. AI-generated
+#: js/editor_blocks.js:10661
+msgid ""
+"Hello there 👋 I see you might be new to Stackable, we've made a short "
+"3-minute video so you can make the most out of our unique blocks."
+msgstr ""
+"Helló 👋 Láttam, hogy lehet, hogy új felhasználó vagy a Stackable-hez. Úgy "
+"készítettünk egy rövid 3 perces videót, hogy legjobban ki tudja használni az"
+" egyedi blokkainkat."
+
+#. AI-generated
+#: js/editor_blocks.js:10662
+msgid "Video Tutorial"
+msgstr "Videó Útmutató"
+
+#. AI-generated
+#: js/editor_blocks.js:10673
+msgid "Close it, I'm good"
+msgstr "Bezárás, Mégsem"
+
+#. AI-generated
+#: js/editor_blocks.js:10835
+msgid "UI Kits"
+msgstr "UI Készletek"
+
+#. AI-generated
+#: js/editor_blocks.js:10836
+msgid "Block Designs"
+msgstr "Blokk Dизайн-ök"
+
+#. AI-generated
+#: js/editor_blocks.js:10873
+msgid "All Block Designs"
+msgstr "Összes Blokk Dизайн"
+
+#. AI-generated
+#: js/editor_blocks.js:10888
+msgid "Free Designs"
+msgstr "Ingyenes terkepek"
+
+#. AI-generated
+#: js/editor_blocks.js:10903
+msgid "Premium Designs"
+msgstr "Premiump tartalom terkepei"
+
+#. AI-generated
+#: js/editor_blocks.js:11003
+msgid "E.g. light, dark, red, minimalist..."
+msgstr "Pl. világos, sötét, piros, minimalista..."
+
+#. AI-generated
+#: js/editor_blocks.js:11031
+msgid "Refresh Library"
+msgstr "Könyvtár frissítése"
+
+#. AI-generated
+#: js/editor_blocks.js:11039
+msgid "Large preview"
+msgstr "Nagy előnézet"
+
+#. AI-generated
+#: js/editor_blocks.js:11046
+msgid "Medium preview"
+msgstr "Közepes előnézet"
+
+#. AI-generated
+#: js/editor_blocks.js:11053
+msgid "Small preview"
+msgstr "Kis előnézet"
+
+#. AI-generated
+#: js/editor_blocks.js:11225
+msgid "Enabled"
+msgstr "Engedélyezve"
+
+#. AI-generated
+#: js/editor_blocks.js:12408
+msgid "Pick a layout or design"
+msgstr "Válasszon egy elrendezést vagy terkepet"
+
+#. AI-generated
+#: js/editor_blocks.js:12443
+msgid "Select a variation to start with."
+msgstr "Válasszon egy változatot a kezdéshez."
+
+#. AI-generated
+#: js/editor_blocks.js:12443
+msgid "Or pick from our Design Library."
+msgstr "Válasszon a Design Könyvtárunkból."
+
+#. AI-generated
+#: js/editor_blocks.js:12443
+msgid "Select a design from our library to start with."
+msgstr "Válasszon egy diznót a könyvtárból kezdésre."
+
+#. AI-generated
+#: js/editor_blocks.js:12454
+msgid "Skip"
+msgstr "Kihagyás"
+
+#. AI-generated
+#: js/editor_blocks.js:14080
+msgid "Check"
+msgstr "Ellenőrzés"
+
+#. AI-generated
+#: js/editor_blocks.js:14091
+msgid "Plus"
+msgstr "Plusz"
+
+#. AI-generated
+#: js/editor_blocks.js:14102 js/editor_blocks.js:22071
+msgid "Arrow"
+msgstr "Nyíl"
+
+#. AI-generated
+#: js/editor_blocks.js:14113
+msgid "Cross"
+msgstr "Kereszten"
+
+#. AI-generated
+#: js/editor_blocks.js:14124
+msgid "Star"
+msgstr "Csillag"
+
+#. AI-generated
+#: js/editor_blocks.js:15023
+msgid "Highlight Text"
+msgstr "Szöveg Kiemelése"
+
+#. AI-generated
+#: js/editor_blocks.js:15052
+msgid "Color & Highlight"
+msgstr "Szín és Kiemelés"
+
+#. AI-generated
+#: js/editor_blocks.js:15068 js/editor_blocks.js:20839
+msgid "Highlight"
+msgstr "Kiemelés"
+
+#. AI-generated
+#: js/editor_blocks.js:15070
+msgid "Low"
+msgstr "Alacsony"
+
+#. AI-generated
+#: js/editor_blocks.js:15083
+msgid "Highlight Color"
+msgstr "Kiemelési szín"
+
+#. AI-generated
+#: js/editor_blocks.js:15819
+msgid "Style name"
+msgstr "Stílus neve"
+
+#. AI-generated
+#: js/editor_blocks.js:15844
+msgid "Delete color"
+msgstr "Szín törlése"
+
+#. AI-generated
+#: js/editor_blocks.js:15851
+msgid "Delete \"%s\""
+msgstr "\"%s\" törlése"
+
+#. AI-generated
+#: js/editor_blocks.js:15851
+msgid ""
+"Any blocks that use this color will become unlinked with this global color. "
+"Delete this color?"
+msgstr ""
+"Bármilyen ezeket a színeket használó blokkok szinkronizációját feloldja "
+"ezzel a globális színnel. Törli ezt a színt?"
+
+#. AI-generated
+#: js/editor_blocks.js:15864
+msgid "Add New Color"
+msgstr "Új szín hozzáadása"
+
+#. AI-generated
+#: js/editor_blocks.js:15881
+msgid "Reset Color Palette"
+msgstr "Színpaletták visszaállítása"
+
+#. AI-generated
+#: js/editor_blocks.js:15881
+msgid ""
+"Resetting the global colors will revert all colors to its original color "
+"palette. Any added colors will be deleted and will become unlinked. Proceed?"
+msgstr ""
+"A globális színek visszaállítása az eredeti színpalettra viszi vissza minden"
+" színt. Bármilyen hozzáadott szín törlődik és feloldódik a kapcsolata. "
+"Folytatja?"
+
+#. AI-generated
+#: js/editor_blocks.js:15983
+msgid "Custom Color %s"
+msgstr "Egyéni szín %s"
+
+#. AI-generated
+#: js/editor_blocks.js:16021
+msgid "Global Color Palette"
+msgstr "Globális színpaletták"
+
+#. AI-generated
+#: js/editor_blocks.js:16023
+msgid "Change your color palette for all your blocks across your site."
+msgstr "Választhasd a színpalettd a teljes webhelyed minden blokkjára."
+
+#. AI-generated
+#: js/editor_blocks.js:16026
+msgid "Learn more about Global Colors"
+msgstr "További információk a globális színekről"
+
+#. AI-generated
+#: js/editor_blocks.js:16031
+msgid "Use only Stackable colors"
+msgstr "Csak Stackable színeket használj"
+
+#. AI-generated
+#: js/editor_blocks.js:16266
+msgid "Reset %s Global Typography Style"
+msgstr "%s globális typográfiai stílus visszaállítása"
+
+#. AI-generated
+#: js/editor_blocks.js:16266 js/editor_blocks.js:16356
+msgid "Body Text"
+msgstr "Törzs szöveg"
+
+#. AI-generated
+#: js/editor_blocks.js:16267
+msgid ""
+"Resetting this typography style will revert all typography to its original "
+"style. Proceed?"
+msgstr ""
+"Ez a typográfiai stílus visszaállítása az eredeti formájára tér vissza "
+"minden typografikust. Folytatod?"
+
+#. AI-generated
+#: js/editor_blocks.js:16272 js/editor_blocks.js:16339
+#: js/editor_blocks.js:16342 js/editor_blocks.js:16345
+#: js/editor_blocks.js:16348 js/editor_blocks.js:16351
+#: js/editor_blocks.js:16354
+msgid "Heading %d"
+msgstr "Fejléc %d"
+
+#. AI-generated
+#: js/editor_blocks.js:16386
+msgid "Global Typography"
+msgstr "Globális typográfia"
+
+#. AI-generated
+#: js/editor_blocks.js:16388
+msgid ""
+"Change the typography of your headings for all your blocks in your site."
+msgstr ""
+"Változtassa meg a fejlécírek typográfiáját az oldalon lévő összes blokkban."
+
+#. AI-generated
+#: js/editor_blocks.js:16391
+msgid "Learn more about Global Typography"
+msgstr "További információk a globális typografianak"
+
+#. AI-generated
+#: js/editor_blocks.js:16392
+msgid "Apply Typography Styles to"
+msgstr "Typográfiai stílusok alkalmazása"
+
+#. AI-generated
+#: js/editor_blocks.js:16395
+msgid "Stackable and native blocks only"
+msgstr "Csak Stackable és natív blokkok"
+
+#. AI-generated
+#: js/editor_blocks.js:16396
+msgid "Stackable blocks only"
+msgstr "Csak Stackable blokkok"
+
+#. AI-generated
+#: js/editor_blocks.js:16398
+msgid "Stackable and all other blocks"
+msgstr "Stackable és minden más blokk"
+
+#. AI-generated
+#: js/editor_blocks.js:16460
+msgid "Get Premium"
+msgstr "Premium verzió beszerzése"
+
+#. AI-generated
+#: js/editor_blocks.js:16461
+msgid "Achieve More with Premium"
+msgstr "Többet érjen el a Premium segítségével"
+
+#. AI-generated
+#: js/editor_blocks.js:16462
+msgid ""
+"If you're enjoying Stackable blocks, we have a Premium version that lets you"
+" do so much more. Check it out now."
+msgstr ""
+"Ha élvezeti a Stackable blokkokat, akkor rendelkezésre áll egy olyan Premium"
+" verzió, amely még sokkal többet tesz lehetővé. Próbálja ki most!"
+
+#. AI-generated
+#: js/editor_blocks.js:16636
+msgid ""
+"When Stackable blocks are updated, block internal workings may change & "
+"editing existing blocks may result in errors if the changes are not backward"
+" compatible. This area tests multiple outdated blocks on whether they can "
+"migrate properly to newer versions."
+msgstr ""
+"Amikor frissítik a Stackable blokkokat, a blokkok belső működése változhat, "
+"és meglévő blokkok szerkesztése hibákat eredményezhet, ha a változások nem "
+"vissza kompatibilisek. Ez a terület teszteli, hogy az elavult blokkok "
+"megfelelően tudnak-e átmenetelni a frissebb verziókra."
+
+#. AI-generated
+#: js/editor_blocks.js:16644
+msgid "Load Tests from Server"
+msgstr "Készítések betöltése a szerverről"
+
+#. AI-generated
+#: js/editor_blocks.js:16648
+msgid "Run All Tests"
+msgstr "Összes készítés futtatása"
+
+#. AI-generated
+#: js/editor_blocks.js:16663
+msgid "%d / %d Tests"
+msgstr "%d / %d Készítés"
+
+#. AI-generated
+#: js/editor_blocks.js:16673
+msgid "Passed"
+msgstr "Sikeres"
+
+#. AI-generated
+#: js/editor_blocks.js:16673
+msgid "Failed"
+msgstr "Sikertelen"
+
+#. AI-generated
+#: js/editor_blocks.js:16673
+msgid "Skipped"
+msgstr "Kihagyva"
+
+#. AI-generated
+#: js/editor_blocks.js:16673
+msgid "v%s"
+msgstr "v%s"
+
+#. AI-generated
+#: js/editor_blocks.js:16677
+msgid "Copy code"
+msgstr "Kód másolása"
+
+#. AI-generated
+#: js/editor_blocks.js:16679
+msgid "Note"
+msgstr "Jegyzet"
+
+#. AI-generated
+#: js/editor_blocks.js:16746
+msgid ""
+"Enter some HTML below to see whether it renders correctly as a block. Check "
+"the browser console for block errors."
+msgstr ""
+"Írd be alább néhány HTML kódot, hogy megtegyeid, hogy helyesen-e jelenik-e "
+"meg blokkként. Ellenőrizd a böngésző konzolját a blokk hibáinak megtekintése"
+" érdekében."
+
+#. AI-generated
+#: js/editor_blocks.js:16752 js/editor_blocks.js:16753
+msgid "Valid"
+msgstr "Érvényes"
+
+#. AI-generated
+#: js/editor_blocks.js:16755 js/editor_blocks.js:16756
+msgid "Invalid"
+msgstr "Érvénytelen"
+
+#. AI-generated
+#: js/editor_blocks.js:16762 js/editor_blocks.js:16765
+msgid "Stackable Debugger"
+msgstr "Stackable Debugger"
+
+#. AI-generated
+#: js/editor_blocks.js:16766
+msgid ""
+"This area contains a number of testing and debugging tools made specifically"
+" for Stackable."
+msgstr ""
+"Ez a terület tartalmazza a Stackable-hez készített tesztelési és "
+"hibaelőírású eszközöket."
+
+#. AI-generated
+#: js/editor_blocks.js:16768
+msgid "Block Validity Checker"
+msgstr "Blokk Érvényesség-ellenőr"
+
+#. AI-generated
+#: js/editor_blocks.js:16771
+msgid "Block Migration Tests"
+msgstr "Blokk Átalakítási Tesztek"
+
+#. AI-generated
+#: js/editor_blocks.js:16813
+msgid "Full Height"
+msgstr "Teljes Magasság"
+
+#. AI-generated
+#: js/editor_blocks.js:16814
+msgid "Block height takes up the full height of the screen"
+msgstr "A blokk magassága teljesen kitölti a képernyő magasságát"
+
+#. AI-generated
+#: js/editor_blocks.js:16818 js/editor_blocks.js:28938
+msgid "Restrict to Content Width"
+msgstr ""
+"Szabályozza a tartalmat a szűkebb területre, amikor a blokk szélességét "
+"teljes szélességre állítják"
+
+#. AI-generated
+#: js/editor_blocks.js:16819
+msgid ""
+"Restricts content to a narrower space when block width is set to full width"
+msgstr ""
+"Szabályozza a tartalmat a szűkebb területre, amikor a blokk szélességét "
+"teljes szélességre állítják"
+
+#. AI-generated
+#: js/editor_blocks.js:16824
+msgid "Adjusts the radius of block corners to make them more rounded"
+msgstr "Állítja be a blokk sarkakérdemét, hogy kerekítse őket"
+
+#. AI-generated
+#: js/editor_blocks.js:16828
+msgid "Shadow/Outline"
+msgstr "Árnyék/Körvonal"
+
+#. AI-generated
+#: js/editor_blocks.js:16829
+msgid ""
+"Adjusts the intensity of the shadow/outline of the block and the appearance "
+"of the block border"
+msgstr ""
+"Állítja be az árnyék/körvonali erősítést a blokkban és a blokk keret "
+"megjelenését"
+
+#. AI-generated
+#: js/editor_blocks.js:16833
+msgid "Align (general / all)"
+msgstr "Szöveg igazítása (általános / összes)"
+
+#. AI-generated
+#: js/editor_blocks.js:16834
+msgid ""
+"Adjusts the placement of all content in the block to align left, center or "
+"right"
+msgstr ""
+"Állítja be az összes tartalom helyzetét a blokkban balra, középre vagy "
+"jobbra igazítva"
+
+#. AI-generated
+#: js/editor_blocks.js:16838 js/editor_blocks.js:23778
+#: js/editor_blocks.js:27848 js/editor_blocks.js:28323
+#: js/editor_blocks.js:28375 js/editor_blocks.js:29334
+msgid "Columns"
+msgstr "Oszlopok"
+
+#. AI-generated
+#: js/editor_blocks.js:16839
+msgid "Sets the number of columns"
+msgstr "Beállítja az oszlopok számát"
+
+#. AI-generated
+#: js/editor_blocks.js:16843
+msgid "Column / Container Background"
+msgstr "Oszlop / Tároló háttér"
+
+#. AI-generated
+#: js/editor_blocks.js:16844
+msgid "Background settings for the container or columns."
+msgstr "A tároló vagy az oszlopok háttérbeállításai"
+
+#. AI-generated
+#: js/editor_blocks.js:16849
+msgid "Change the shape of the image"
+msgstr "Változtassa meg a kép alakját"
+
+#. AI-generated
+#: js/editor_blocks.js:16853 js/editor_blocks.js:16858
+msgid "Image size"
+msgstr "Képméret"
+
+#. AI-generated
+#: js/editor_blocks.js:16854
+msgid ""
+"Sets the image display size to thumbnail, medium, large or full size. A "
+"smaller image size will also load faster."
+msgstr ""
+"Beállítja a kép megjelenési méretét kis, közepes, nagy vagy teljes méretre. "
+"Egy kisebb képméret gyorsabban töltődik be."
+
+#. AI-generated
+#: js/editor_blocks.js:16859
+msgid "Adjusts the image size / width while preseving the aspect ratio"
+msgstr ""
+"Állítja be a kép méretét / szélességét, fennmaradva a mélységtartalmat"
+
+#. AI-generated
+#: js/editor_blocks.js:16863 js/editor_blocks.js:17474
+msgid "Image width"
+msgstr "Képszélesség"
+
+#. AI-generated
+#: js/editor_blocks.js:16864 js/editor_blocks.js:17475
+msgid "Adjusts the image width"
+msgstr "Beállítja a kép szélességét"
+
+#. AI-generated
+#: js/editor_blocks.js:16868 js/editor_blocks.js:17479
+msgid "Image height"
+msgstr "Képmagasság"
+
+#. AI-generated
+#: js/editor_blocks.js:16869 js/editor_blocks.js:17480
+msgid "Adjusts the image height"
+msgstr "Beállítja a kép magasságát"
+
+#. AI-generated
+#: js/editor_blocks.js:16873
+msgid "Force Square Image"
+msgstr "Négyzetes kép erőltetése"
+
+#. AI-generated
+#: js/editor_blocks.js:16874
+msgid "Crops image into a square"
+msgstr "A képet négyzetre vágja"
+
+#. AI-generated
+#: js/editor_blocks.js:16878
+msgid "Border radius (of image)"
+msgstr "Vonalhalmozat sugara (a képen)"
+
+#. AI-generated
+#: js/editor_blocks.js:16879
+msgid "Adjusts the radius of image corners to make them more rounded"
+msgstr ""
+"Állítja be a kép élek körüljárását, hogy nagyobb kereklettel rendelkezzen"
+
+#. AI-generated
+#: js/editor_blocks.js:16883
+msgid "Shadow (of image)"
+msgstr "Árnyék (a kép árnyéka)"
+
+#. AI-generated
+#: js/editor_blocks.js:16884
+msgid "Adjusts the intensity of the image shadow"
+msgstr "Állítja be a kép árnyék erősségét"
+
+#. AI-generated
+#: js/editor_blocks.js:16889
+msgid ""
+"Change the font family, size, weight and spacing of the font of this text"
+msgstr ""
+"Módosítsa a betűtípus családját, méretét, súlyát és elhelyezését ebben a "
+"szövegben"
+
+#. AI-generated
+#: js/editor_blocks.js:16893
+msgid "Font family"
+msgstr "Betűtípuscsalád"
+
+#. AI-generated
+#: js/editor_blocks.js:16894
+msgid "Sets the font set to be used for the element"
+msgstr "Beállítja a használandó betűtípuskészletet az elemhez"
+
+#. AI-generated
+#: js/editor_blocks.js:16898
+msgid "Font size"
+msgstr "Betűméret"
+
+#. AI-generated
+#: js/editor_blocks.js:16899
+msgid "Sets the size of text characters"
+msgstr "Beállítja a szöveg karakterek méretét"
+
+#. AI-generated
+#: js/editor_blocks.js:16903
+msgid "Font weight"
+msgstr "Betűsúly"
+
+#. AI-generated
+#: js/editor_blocks.js:16904
+msgid "Sets the thinness or thickness of text characters"
+msgstr "Beállítja a szöveg karakterek finomságát vagy vastagságát"
+
+#. AI-generated
+#: js/editor_blocks.js:16909
+msgid "Sets the usage of upper or lower case"
+msgstr "Beállítja a nagybetűs vagy kisbetűs használatát"
+
+#. AI-generated
+#: js/editor_blocks.js:16913
+msgid "Line height"
+msgstr "Sor magasság"
+
+#. AI-generated
+#: js/editor_blocks.js:16914
+msgid "Sets the vertical distance between lines of text"
+msgstr "Beállítja a sorok közti függőleges távolságot"
+
+#. AI-generated
+#: js/editor_blocks.js:16918
+msgid "Letter spacing"
+msgstr "Betűszélesség"
+
+#. AI-generated
+#: js/editor_blocks.js:16919
+msgid "Sets the distance or space between letters"
+msgstr "Beállítja a betűk közötti távolságot vagy térközt"
+
+#. AI-generated
+#: js/editor_blocks.js:16923
+msgid "Image alignment"
+msgstr "Kép igazítása"
+
+#. AI-generated
+#: js/editor_blocks.js:16924 js/editor_blocks.js:17340
+msgid "Adjusts the placement of the image to align left, center or right"
+msgstr "Állítható a kép balra, középre vagy jobbra igazítása"
+
+#. AI-generated
+#: js/editor_blocks.js:16928
+msgid "Number alignment"
+msgstr "Szám igazítása"
+
+#. AI-generated
+#: js/editor_blocks.js:16929
+msgid "Adjusts the placement of the number to align left, center or right"
+msgstr "Állítható a szám balra, középre vagy jobbra igazítása"
+
+#. AI-generated
+#: js/editor_blocks.js:16933
+msgid "Icon alignment"
+msgstr "Ikon igazítása"
+
+#. AI-generated
+#: js/editor_blocks.js:16934
+msgid "Adjusts the placement of the icon to align left, center or right"
+msgstr "A ikon elhelyezésének igazítása balra, középre vagy jobbra"
+
+#. AI-generated
+#: js/editor_blocks.js:16938
+msgid "Title / subtitle alignment"
+msgstr "Cím / alacím igazítása"
+
+#. AI-generated
+#: js/editor_blocks.js:16939
+msgid ""
+"Adjusts the placement of the title or subtitle to align left, center or "
+"right"
+msgstr "A cím vagy alacím elhelyezésének igazítása balra, középre vagy jobbra"
+
+#. AI-generated
+#: js/editor_blocks.js:16943
+msgid "Name / position alignment"
+msgstr "Név / pozíció igazítása"
+
+#. AI-generated
+#: js/editor_blocks.js:16944
+msgid ""
+"Adjusts the placement of the name or position to align left, center or right"
+msgstr ""
+"A név vagy pozíció elhelyezésének igazítása balra, középre vagy jobbra"
+
+#. AI-generated
+#: js/editor_blocks.js:16948
+msgid "Description / text alignment"
+msgstr "Leírás / szöveg igazítása"
+
+#. AI-generated
+#: js/editor_blocks.js:16949
+msgid "Adjusts the placement of the text to align left, center or right"
+msgstr "A szöveg elhelyezésének igazítása balra, középre vagy jobbra"
+
+#. AI-generated
+#: js/editor_blocks.js:16953
+msgid "Button / link alignment"
+msgstr "Gomb / hivatkozás igazítása"
+
+#. AI-generated
+#: js/editor_blocks.js:16954
+msgid ""
+"Adjusts the placement of the button or link to align left, center or right"
+msgstr ""
+"A gomb vagy hivatkozás elhelyezésének igazítása balra, középre vagy jobbra"
+
+#. AI-generated
+#: js/editor_blocks.js:16958
+msgid "Button padding"
+msgstr "Gomb szélsőteli térköz"
+
+#. AI-generated
+#: js/editor_blocks.js:16959
+msgid "Adjusts the space between the button text and button borders"
+msgstr "Állítja be a gomb szövegének és a gomb keretének közti térzést"
+
+#. AI-generated
+#: js/editor_blocks.js:16963
+msgid "Button vertical padding"
+msgstr "Gomb függőleges kitöltése"
+
+#. AI-generated
+#: js/editor_blocks.js:16964
+msgid ""
+"Adjusts the space between the button text and button's top and bottom "
+"borders"
+msgstr ""
+"Állítja be a gomb szövegének és a gomb felső és alsó keretének közti térzést"
+
+#. AI-generated
+#: js/editor_blocks.js:16968
+msgid "Button horizontal padding"
+msgstr "Gomb vízszintes kitöltése"
+
+#. AI-generated
+#: js/editor_blocks.js:16969
+msgid "Adjusts the space between the button text and button's side borders"
+msgstr "Állítja be a gomb szövegének és a gomb oldali keretének közti térzést"
+
+#. AI-generated
+#: js/editor_blocks.js:16973
+msgid "Button size"
+msgstr "Gomb mérete"
+
+#. AI-generated
+#: js/editor_blocks.js:16974
+msgid ""
+"Sets the size of the button. Choose from tiny, small, normal, medium or "
+"large."
+msgstr ""
+"Beállítja a gomb méretét. Válasszon kisebb, kicsi, normál, közepes vagy nagy"
+" lehetőségek közül."
+
+#. AI-generated
+#: js/editor_blocks.js:16978 js/editor_blocks.js:17073
+msgid "Hover effect"
+msgstr "Eltolódási effektus"
+
+#. AI-generated
+#: js/editor_blocks.js:16979 js/editor_blocks.js:17074
+msgid "Triggers animation or effects when you mouse over"
+msgstr ""
+"Indít be az animációt vagy effektust, amikor a kurzort átmozgatja rajta"
+
+#. AI-generated
+#: js/editor_blocks.js:16983
+msgid "Hover opacity"
+msgstr "Eltolódási átlátszatlanság"
+
+#. AI-generated
+#: js/editor_blocks.js:16984
+msgid "Adjusts the transparency of the button when you mouse over"
+msgstr "Állítja be a gomb átlátszóságát, amikor a kurzort rámozdítja"
+
+#. AI-generated
+#: js/editor_blocks.js:16988
+msgid "Hover colors"
+msgstr "Áttétek színei"
+
+#. AI-generated
+#: js/editor_blocks.js:16989
+msgid "Triggers a change in color when you mouse over"
+msgstr "Színváltást okoz, amikor a kurzort rámozdítja"
+
+#. AI-generated
+#: js/editor_blocks.js:16993
+msgid "Button shadow"
+msgstr "Gomb árnyék"
+
+#. AI-generated
+#: js/editor_blocks.js:16994
+msgid "Adjusts the intensity of the button shadow"
+msgstr "Beállítja a gomb árnyék erősségét"
+
+#. AI-generated
+#: js/editor_blocks.js:16998
+msgid "Button border radius"
+msgstr "Gomb sarkköre"
+
+#. AI-generated
+#: js/editor_blocks.js:16999
+msgid "Adjusts the radius of button corners to make them more rounded"
+msgstr ""
+"Beállítja a gomb sarokkörüljárását, hogy nagyobb kereklettel rendelkezzen"
+
+#. AI-generated
+#: js/editor_blocks.js:17003
+msgid "Button color type"
+msgstr "Gomb szín típusa"
+
+#. AI-generated
+#: js/editor_blocks.js:17004
+msgid "Sets the button color type to single or gradient"
+msgstr "Beállítja a gomb szín típusát egyetlen színné vagy gradiensre"
+
+#. AI-generated
+#: js/editor_blocks.js:17008
+msgid "Change to normal button on hover"
+msgstr "Váltás normál gombra az áttéknél"
+
+#. AI-generated
+#: js/editor_blocks.js:17009
+msgid "Triggers change from ghost to normal button when you mouse over"
+msgstr "Lefelé gördítéskor a gém-eszközt normál gombra módosítja"
+
+#. AI-generated
+#: js/editor_blocks.js:17013
+msgid "Collapse buttons on"
+msgstr "Gombok összecsukása"
+
+#. AI-generated
+#: js/editor_blocks.js:17014
+msgid "Sets when buttons will be triggered to arrange vertically"
+msgstr "Beállítja, hogy mikor rendezzék függőlegesen a gombokat"
+
+#. AI-generated
+#: js/editor_blocks.js:17019
+msgid "Adjusts the space between block elements"
+msgstr "Állítja be az elemek közötti térközt"
+
+#. AI-generated
+#: js/editor_blocks.js:17023
+msgid "Block title spacing"
+msgstr "Cím terhelése"
+
+#. AI-generated
+#: js/editor_blocks.js:17024
+msgid "Adjusts the space below the block title"
+msgstr "Beállítja a cím alatti térközt"
+
+#. AI-generated
+#: js/editor_blocks.js:17028
+msgid "Block description spacing"
+msgstr "Leírás terhelése"
+
+#. AI-generated
+#: js/editor_blocks.js:17029
+msgid "Adjusts the space below the block description"
+msgstr "Beállítja a leírás alatti térközt"
+
+#. AI-generated
+#: js/editor_blocks.js:17033
+msgid "Image spacing"
+msgstr "Kép terhelése"
+
+#. AI-generated
+#: js/editor_blocks.js:17034 js/editor_blocks.js:17370
+msgid "Adjusts the space below the image"
+msgstr "Beállítja a kép alatti térközt"
+
+#. AI-generated
+#: js/editor_blocks.js:17038
+msgid "Number spacing"
+msgstr "Számeltolás"
+
+#. AI-generated
+#: js/editor_blocks.js:17039
+msgid "Adjusts the space below the number"
+msgstr "Állítja be a szám alatti helyzetet"
+
+#. AI-generated
+#: js/editor_blocks.js:17043
+msgid "Icon spacing"
+msgstr "Ikoneltolás"
+
+#. AI-generated
+#: js/editor_blocks.js:17044
+msgid "Adjusts the space below the icon"
+msgstr "Állítja be az ikon alatti helyzetet"
+
+#. AI-generated
+#: js/editor_blocks.js:17048
+msgid "Title spacing"
+msgstr "Címeltolás"
+
+#. AI-generated
+#: js/editor_blocks.js:17049 js/editor_blocks.js:17275
+#: js/editor_blocks.js:17375 js/editor_blocks.js:17425
+msgid "Adjusts the space below the title"
+msgstr "Állítja be a cím alatti helyzetet"
+
+#. AI-generated
+#: js/editor_blocks.js:17053
+msgid "Name / position spacing"
+msgstr "Név / pozíció eltolása"
+
+#. AI-generated
+#: js/editor_blocks.js:17054
+msgid "Adjusts the space below the name / position"
+msgstr "Állítja be a név / pozíció alatti helyzetet"
+
+#. AI-generated
+#: js/editor_blocks.js:17058 js/editor_blocks.js:17394
+#: js/editor_blocks.js:17434
+msgid "Description Spacing"
+msgstr "Leíráseltolás"
+
+#. AI-generated
+#: js/editor_blocks.js:17059 js/editor_blocks.js:17395
+#: js/editor_blocks.js:17435
+msgid "Adjusts the space below the description"
+msgstr "Állítja be a leírás alatti helyzetet"
+
+#. AI-generated
+#: js/editor_blocks.js:17063
+msgid "Button spacing"
+msgstr "Gombek közti tér"
+
+#. AI-generated
+#: js/editor_blocks.js:17064
+msgid "Adjusts the space beloe the button"
+msgstr "Állítja be a gomb alatti térzést"
+
+#. AI-generated
+#: js/editor_blocks.js:17068
+msgid "Button spacing gap"
+msgstr "Gombok közötti tér"
+
+#. AI-generated
+#: js/editor_blocks.js:17069
+msgid "Adjusts the gap between the buttons"
+msgstr "Állítja be a gombok közti térzést"
+
+#. AI-generated
+#: js/editor_blocks.js:17078
+msgid "Background Toggle On/Off"
+msgstr "Háttértoggle Be/Kikapcsolva"
+
+#. AI-generated
+#: js/editor_blocks.js:17079
+msgid ""
+"Turns the block background on/off. Turn on to enable different background "
+"settings."
+msgstr ""
+"Be- vagy kikapcsolja a blokk háttérét. Bekapcsolás esetén engedélyezheti a "
+"különböző háttérbeállításokat."
+
+#. AI-generated
+#: js/editor_blocks.js:17085
+msgid "Adjusts the transparency of the background color"
+msgstr "Állítja be a háttérszín átlátszatlanságát"
+
+#. AI-generated
+#: js/editor_blocks.js:17090
+msgid "Adjusts the intensity of the background media tint"
+msgstr "Állítja be a háttér média árnyalatának erősségét"
+
+#. AI-generated
+#: js/editor_blocks.js:17094
+msgid "Color type"
+msgstr "Színtípus"
+
+#. AI-generated
+#: js/editor_blocks.js:17095
+msgid "Sets the color to either a single color or a gradient"
+msgstr "Beállítja a színt egyetlen színre vagy gradiensre"
+
+#. AI-generated
+#: js/editor_blocks.js:17100
+msgid "Keeps the background image fixed in place while scrolling"
+msgstr "A háttérkép helyét megőrzi a görgetés közben"
+
+#. AI-generated
+#: js/editor_blocks.js:17104
+msgid "Gradient direction"
+msgstr "Gradient iránya"
+
+#. AI-generated
+#: js/editor_blocks.js:17105
+msgid "Sets the direction (in degrees) of the colors"
+msgstr "Beállítja a színek irányát (fokban)"
+
+#. AI-generated
+#: js/editor_blocks.js:17109
+msgid "Gradient Color location"
+msgstr "Gradient szín helyzete"
+
+#. AI-generated
+#: js/editor_blocks.js:17110
+msgid "Sets the placement of each color in relation to the other color"
+msgstr "Beállítja minden szín elhelyezkedését az egyes másik színhez képest"
+
+#. AI-generated
+#: js/editor_blocks.js:17115
+msgid "Chooses which part of the background image will be the focal point"
+msgstr "Kiválasztja a háttérkép fókusz pontját"
+
+#. AI-generated
+#: js/editor_blocks.js:17120
+msgid "Covers the background with tiled images"
+msgstr "Tegla alakú képekkel teliíta a háttérét"
+
+#. AI-generated
+#: js/editor_blocks.js:17125
+msgid "Sets the display image size"
+msgstr "Beállítja a megjelenítendő kép méretét"
+
+#. AI-generated
+#: js/editor_blocks.js:17130
+msgid ""
+"Sets how this background gradient/image blends into the other background"
+msgstr ""
+"Beállítja, hogyan keveredik össze ezt a háttérgradient/képet a másik "
+"háttérrel"
+
+#. AI-generated
+#: js/editor_blocks.js:17134
+msgid "Separator Top On and Off"
+msgstr "Elsődleges szeparátor be és kikapcsolása"
+
+#. AI-generated
+#: js/editor_blocks.js:17135
+msgid ""
+"Turns the top separator on/off. Turn on to enable different separator "
+"settings."
+msgstr ""
+"Bekapcsolja vagy kikapcsolja a felső szétválasztót. Kapcsolja be más "
+"szétválasztóbeállítások engedélyezéséhez."
+
+#. AI-generated
+#: js/editor_blocks.js:17139
+msgid "Separator Bottom On and Off"
+msgstr "Alsó szétválasztó bekapcsolása/kikapcsolása"
+
+#. AI-generated
+#: js/editor_blocks.js:17140
+msgid ""
+"Turns the bottom separator on/off. Turn on to enable different separator "
+"settings."
+msgstr ""
+"Be kapcsolja vagy kikapcsolja az alsó szétválasztót. Kapcsolja be más "
+"szétválasztóbeállítások engedélyezéséhez."
+
+#. AI-generated
+#: js/editor_blocks.js:17144
+msgid "Separator height"
+msgstr "Szétválasztó magasság"
+
+#. AI-generated
+#: js/editor_blocks.js:17145
+msgid "Adjusts the height of the separator to stretch or compress vertically"
+msgstr ""
+"Állíthatja a szétválasztó magasságát, hogy függőlegesen nyújtson ki vagy "
+"összeomljon."
+
+#. AI-generated
+#: js/editor_blocks.js:17149
+msgid "Separator width"
+msgstr "Szétválasztó szélesség"
+
+#. AI-generated
+#: js/editor_blocks.js:17150
+msgid "Adusts the width of the separator to stretch or compress horizantally"
+msgstr ""
+"Állítja be a szétválasztó szélességét, hogy vízszintesen nyújtson ki vagy "
+"összeomljon."
+
+#. AI-generated
+#: js/editor_blocks.js:17155
+msgid ""
+"Adjusts the intensity of the separator shadow and makes the separator more "
+"prominent"
+msgstr ""
+"Beállítja a szétválasztó árnyék erősségét és hangsúlyozza a szétválasztót."
+
+#. AI-generated
+#: js/editor_blocks.js:17159 js/editor_blocks.js:18835
+#: js/editor_blocks.js:18907
+msgid "Bring to Front"
+msgstr "Elhelyezés előtérbe"
+
+#. AI-generated
+#: js/editor_blocks.js:17160
+msgid "Brings the separator layer in front of other block elements"
+msgstr "Elhelyezi a szétválasztó réteget az egyéb blokk elemek előtt."
+
+#. AI-generated
+#: js/editor_blocks.js:17164
+msgid "Layer 2"
+msgstr "2. réteg"
+
+#. AI-generated
+#: js/editor_blocks.js:17165
+msgid ""
+"Turns a second separator layer on/off. Turn on to enable the separate layer "
+"settings."
+msgstr ""
+"Engedélyezi vagy letiltja a második elválasztó réteget. Engedélyezése a "
+"különálló rétegbeállítások engedélyezéséhez."
+
+#. AI-generated
+#: js/editor_blocks.js:17169
+msgid "Layer 3"
+msgstr "3. réteg"
+
+#. AI-generated
+#: js/editor_blocks.js:17170
+msgid ""
+"Turns a third separator layer on/off. Turn on to enable the separate layer "
+"settings."
+msgstr ""
+"Engedélyezi vagy letiltja a harmadik elválasztó réteget. Engedélyezése a "
+"különálló rétegbeállítások engedélyezéséhez."
+
+#. AI-generated
+#: js/editor_blocks.js:17174
+msgid "Layer Opacity"
+msgstr "Réteg átlátszatossága"
+
+#. AI-generated
+#: js/editor_blocks.js:17175
+msgid "Adjusts the transparency of the separator layer"
+msgstr "Állíthatja be az elválasztó réteg átlátszatosságát"
+
+#. AI-generated
+#: js/editor_blocks.js:17179
+msgid "Layer blend mode"
+msgstr "Réteg keverési mód"
+
+#. AI-generated
+#: js/editor_blocks.js:17180
+msgid "Sets how the sepator layer is blended into the background"
+msgstr ""
+"Meghatározza, hogy hogyan keveredik össze az elválasztó réteg a háttérrel"
+
+#. AI-generated
+#: js/editor_blocks.js:17185
+msgid "Adjusts the transparency of the entire block"
+msgstr "Állíthatja be az egész blokk átlátszatosságát"
+
+#. AI-generated
+#: js/editor_blocks.js:17189 js/editor_blocks.js:17829
+msgid "Z-Index"
+msgstr "Z-Index"
+
+#. AI-generated
+#: js/editor_blocks.js:17190
+msgid ""
+"Sets the stack order of different blocks to make one appear in front of "
+"another. A block with a higher z-index will show up on top of another block "
+"with a lower z-index."
+msgstr ""
+"Beállítja a különböző blokkok rétegeinek sorrendjét, hogy egyiket más előtt "
+"jelenjen meg. Egy magasabb z-index-ű blokk egy alacsonyabb z-index-ű blokk "
+"fölé jelenik meg."
+
+#. AI-generated
+#: js/editor_blocks.js:17194 js/editor_blocks.js:17934
+msgid "Block Spacing"
+msgstr "Blokk Távolság"
+
+#. AI-generated
+#: js/editor_blocks.js:17195
+msgid "Set margins, paddings and alignment of the block and its content"
+msgstr ""
+"Beállítja a blokk és annak tartalmának margóit, kitetételét és igazítását"
+
+#. AI-generated
+#: js/editor_blocks.js:17199 js/editor_blocks.js:18085
+#: js/editor_blocks.js:18115 js/editor_blocks.js:18143
+msgid "Block Margins"
+msgstr "Blokk Margók"
+
+#. AI-generated
+#: js/editor_blocks.js:17200
+msgid ""
+"Sets the block margin, i.e. the space outside the block between the block "
+"border and the next block"
+msgstr ""
+"Beállítja a blokk margóját, azaz a blokk határán kívüli területet a "
+"következő blokkhoz képest"
+
+#. AI-generated
+#: js/editor_blocks.js:17204
+msgid "Block Padding"
+msgstr "Blokk Kitetése"
+
+#. AI-generated
+#: js/editor_blocks.js:17205
+msgid ""
+"Sets the block padding, i.e. the space inside the block between the column "
+"container and the block border"
+msgstr ""
+"Beállítja a blokk kitetését, azaz a blokk határához képest a oszlop "
+"tartalékterületének területét"
+
+#. AI-generated
+#: js/editor_blocks.js:17209
+msgid "Min Block Height"
+msgstr "Minimális Blokk Magasság"
+
+#. AI-generated
+#: js/editor_blocks.js:17210
+msgid "Adjusts the minimum allowable height of the block"
+msgstr "Beállítja a blokk minimálisan elfogadható magasságát"
+
+#. AI-generated
+#: js/editor_blocks.js:17214 js/editor_blocks.js:17254
+#: js/editor_blocks.js:17987 js/editor_blocks.js:17995
+#: js/editor_blocks.js:18003 js/editor_blocks.js:28917
+#: js/editor_blocks.js:28924 js/editor_blocks.js:28931
+#: js/editor_blocks.js:29652
+msgid "Content Vertical Align"
+msgstr "Tartalom Függőleges Igazítása"
+
+#. AI-generated
+#: js/editor_blocks.js:17215
+msgid ""
+"Sets the placement of the column container to top, center or bottom. "
+"Available when the min. block height is set to higher than default."
+msgstr ""
+"Beállítja a oszlop-tartalék elhelyezését felsőre, középre vagy alsóra. "
+"Elérhető, ha a minimális blokk magasság alapértelmezett értéktől nagyobb."
+
+#. AI-generated
+#: js/editor_blocks.js:17219
+msgid "Max Content Width"
+msgstr "Max Tartalom Szelesseg"
+
+#. AI-generated
+#: js/editor_blocks.js:17220
+msgid ""
+"Adjusts the maximum allowable width of the block. The settings will depend "
+"on the block width you set on the toolbar."
+msgstr ""
+"Beállítja a blokk legnagyobb megengedett szélességét. A beállítások függnek "
+"a toolbaron beállított blokk szélességtől."
+
+#. AI-generated
+#: js/editor_blocks.js:17224 js/editor_blocks.js:18061
+#: js/editor_blocks.js:18069 js/editor_blocks.js:18077
+#: js/editor_blocks.js:28955 js/editor_blocks.js:28962
+#: js/editor_blocks.js:28969 js/editor_blocks.js:29703
+#: js/editor_blocks.js:29710 js/editor_blocks.js:29717
+msgid "Content Horizontal Align"
+msgstr "Tartalom Vízszintes Igazítása"
+
+#. AI-generated
+#: js/editor_blocks.js:17225
+msgid ""
+"Sets the placement of the column container to left, center or right. Not "
+"available when block width is set to full width."
+msgstr ""
+"Beállítja a oszlop-tartalék elhelyezését balra, középre vagy jobbra. Nem "
+"elérhető, ha a blokk szélessége teljes szélességre van beállítva."
+
+#. AI-generated
+#: js/editor_blocks.js:17229 js/editor_blocks.js:18410
+msgid "Column Spacing & More"
+msgstr "Oszlop Távolság és Továbbiak"
+
+#. AI-generated
+#: js/editor_blocks.js:17230
+msgid ""
+"Sets column paddings, the space inside the block between the block elements "
+"and the column container border"
+msgstr ""
+"Beállítja az oszlop bevágását, azaz a blokk elemei és az oszlop-tartalék "
+"határ közötti térközt a blokkon belül."
+
+#. AI-generated
+#: js/editor_blocks.js:17235
+msgid ""
+"Sets the column padding, the space inside the block between the block "
+"elements and the column container border"
+msgstr ""
+"Beállítja az oszlop bevágását, azaz a blokk elemei és az oszlop-tartalék "
+"határ közötti térközt a blokkon belül."
+
+#. AI-generated
+#: js/editor_blocks.js:17239
+msgid "Column Gap"
+msgstr "Oszlop Külsebbség"
+
+#. AI-generated
+#: js/editor_blocks.js:17240
+msgid "Sets the distance between two or more columns"
+msgstr "Beállítja a két vagy több oszlop közti távolságot."
+
+#. AI-generated
+#: js/editor_blocks.js:17244 js/editor_blocks.js:28479
+msgid "Column Vertical Align"
+msgstr "Oszlop függőleges igazítása"
+
+#. AI-generated
+#: js/editor_blocks.js:17245
+msgid ""
+"Sets the placement of the column container to top, center, bottom or "
+"stretch. Available when column heights are different."
+msgstr ""
+"Beállítja az oszlop konténer elhelyezését tetején, középsőben, alján vagy "
+"kiterjesztve. Elérhető, ha az oszlop magasságai eltérőek."
+
+#. AI-generated
+#: js/editor_blocks.js:17249
+msgid "Min Column Height"
+msgstr "Oszlop minimális magasság"
+
+#. AI-generated
+#: js/editor_blocks.js:17250
+msgid "Adjusts the minimum allowable height of the column container"
+msgstr "Állítja be az oszlop konténer minimális megengedett magasságát"
+
+#. AI-generated
+#: js/editor_blocks.js:17255
+msgid ""
+"Sets the placement of the block elements to top, center, bottom or stretch. "
+"Available when column heights are different or when min. column height is "
+"set to higher than default."
+msgstr ""
+"Beállítja a blokk elemek elhelyezését tetején, középsőben, alján vagy "
+"kiterjesztve. Elérhető, ha az oszlop magasságai eltérőek vagy ha az oszlop "
+"minimális magassága a alapértelmezett feletti értékbe van állítva."
+
+#. AI-generated
+#: js/editor_blocks.js:17259 js/editor_blocks.js:21933
+msgid "Close adjacent on open"
+msgstr "Szomszédos bezárása megnyitásra"
+
+#. AI-generated
+#: js/editor_blocks.js:17260
+msgid "Automatically closes adjacent accordion panels when clicked"
+msgstr ""
+"Automatikusan bezárja a szomszédos akkordiós panelleket, amikor "
+"rákattintanak rájuk"
+
+#. AI-generated
+#: js/editor_blocks.js:17264
+msgid "Closed state Background Color"
+msgstr "Zárt állapot háttérszíne"
+
+#. AI-generated
+#: js/editor_blocks.js:17265
+msgid "Sets color of the panel when closed"
+msgstr "Beállítja a panel háttérszínét, amikor zárva van"
+
+#. AI-generated
+#: js/editor_blocks.js:17269
+msgid "Accordion Padding"
+msgstr "Akkordiós kitettség"
+
+#. AI-generated
+#: js/editor_blocks.js:17270
+msgid ""
+"Sets the accordion padding, i.e. the space inside the block between the "
+"panel elements and the panel border"
+msgstr ""
+"Beállítja az accordió paddingját, azaz a blokkban lévő panel elemek és a "
+"panel keret közti térzést"
+
+#. AI-generated
+#: js/editor_blocks.js:17274
+msgid "Accordion Title Spacing"
+msgstr "Accordió címterhelés"
+
+#. AI-generated
+#: js/editor_blocks.js:17279 js/editor_blocks.js:22094
+#: js/editor_blocks.js:22739
+msgid "Border"
+msgstr "Keret"
+
+#. AI-generated
+#: js/editor_blocks.js:17280
+msgid ""
+"Adjusts the thickness and color of the border of a closed panel for the "
+"Lined to Colored layout"
+msgstr ""
+"Állítja be a zárt panel keret vastagságát és színét a vonalakról színekre "
+"átmenő elrendezésben"
+
+#. AI-generated
+#: js/editor_blocks.js:17284
+msgid "Border Size"
+msgstr "Keret Mérete"
+
+#. AI-generated
+#: js/editor_blocks.js:17285
+msgid ""
+"Adjusts the thickness of the border of a closed panel for the Lined to "
+"Colored layout"
+msgstr ""
+"Állítja be a zárt panel keret vastagságát a vonalakról színekre átmenő "
+"elrendezésben"
+
+#. AI-generated
+#: js/editor_blocks.js:17289
+msgid "Image Column Width"
+msgstr "Kép Oszlop Szelethe"
+
+#. AI-generated
+#: js/editor_blocks.js:17290
+msgid "Adjusts the width of the image"
+msgstr "Beállítja a kép szélességét"
+
+#. AI-generated
+#: js/editor_blocks.js:17294
+msgid "Container Width"
+msgstr "Tartó Szélessége"
+
+#. AI-generated
+#: js/editor_blocks.js:17295
+msgid "Adjusts the width of the text and button container"
+msgstr "Állítja be a szöveg és gomb tartó szélességét"
+
+#. AI-generated
+#: js/editor_blocks.js:17299
+msgid "Container Offset"
+msgstr "Tartalomkeret eltolása"
+
+#. AI-generated
+#: js/editor_blocks.js:17300
+msgid ""
+"Adjusts the relative arrangement of the image and the text and button "
+"contianer"
+msgstr ""
+"Állíthatja a kép és a szöveg- és gombtartalomkeret relatív elhelyezését"
+
+#. AI-generated
+#: js/editor_blocks.js:17304
+msgid "Display as a grid"
+msgstr "Rácsként jelenítés"
+
+#. AI-generated
+#: js/editor_blocks.js:17305
+msgid "Displays the list in an evenly-spaced grid arrangement"
+msgstr "A listát egyenletesen elosztott rácselrendezésben jeleníti meg"
+
+#. AI-generated
+#: js/editor_blocks.js:17309 js/editor_blocks.js:29351
+msgid "List Gap"
+msgstr "Lista széleségkülönbség"
+
+#. AI-generated
+#: js/editor_blocks.js:17310
+msgid "Adjusts the space between different list lines"
+msgstr "Állíthatja a különböző listaelemek közötti térközöt"
+
+#. AI-generated
+#: js/editor_blocks.js:17314 js/editor_blocks.js:18797
+#: js/editor_blocks.js:18869 js/editor_blocks.js:21493
+#: js/editor_blocks.js:26279 js/editor_blocks.js:26325
+#: js/editor_blocks.js:27928 js/editor_blocks.js:28415
+#: js/editor_blocks.js:28908 js/editor_blocks.js:30234
+#: js/editor_blocks.js:30250 js/editor_blocks.js:30265
+msgid "Height"
+msgstr "Magasság"
+
+#. AI-generated
+#: js/editor_blocks.js:17315
+msgid "Adjusts the height of the image box"
+msgstr "Állíthatja a képkocka magasságát"
+
+#. AI-generated
+#: js/editor_blocks.js:17319 js/editor_blocks.js:22873
+msgid "Dismissible"
+msgstr "Zárható"
+
+#. AI-generated
+#: js/editor_blocks.js:17320
+msgid "Provides option to close the notification"
+msgstr "Lehetőséget ad a figyelmeztetés bezárására"
+
+#. AI-generated
+#: js/editor_blocks.js:17324 js/editor_blocks.js:23804
+msgid "Content Order"
+msgstr "Tartalom sorrend"
+
+#. AI-generated
+#: js/editor_blocks.js:17325
+msgid ""
+"Sets the order of the items displayed (category, title, meta, excerpt) for "
+"each post"
+msgstr ""
+"Beállítja az elemek megjelenési sorrendjét (kategória, cím, metaadat, "
+"kivonat) minden bejegyzésre vonatkozóan"
+
+#. AI-generated
+#: js/editor_blocks.js:17329
+msgid "Meta Separator"
+msgstr "Metaelválasztó"
+
+#. AI-generated
+#: js/editor_blocks.js:17330
+msgid "Sets the separators between meta items (dot, space, comma, dash, pipe)"
+msgstr ""
+"Beállítja a metaelemek közti elválasztókat (pont, szóköz, vessza, "
+"kötőjellel, vertikális vonallal)"
+
+#. AI-generated
+#: js/editor_blocks.js:17334
+msgid "Vertical Margin"
+msgstr "Függőleges margó"
+
+#. AI-generated
+#: js/editor_blocks.js:17335
+msgid ""
+"Adjusts the space between the divider and the vertically adjacent blocks"
+msgstr ""
+"Állítja be a divider és a függőlegesen szomszédos blokkok közötti térközt"
+
+#. AI-generated
+#: js/editor_blocks.js:17339
+msgid "Image Align"
+msgstr "Kép igazítása"
+
+#. AI-generated
+#: js/editor_blocks.js:17344 js/editor_blocks.js:17449
+msgid "Title Align"
+msgstr "Cím igazítása"
+
+#. AI-generated
+#: js/editor_blocks.js:17345 js/editor_blocks.js:17450
+msgid "Adjusts the placement of the title to align left, center or right"
+msgstr "Beállítja a cím elhelyezését balra, középre vagy jobbra"
+
+#. AI-generated
+#: js/editor_blocks.js:17349
+msgid "Price Align"
+msgstr "Ár igazítása"
+
+#. AI-generated
+#: js/editor_blocks.js:17350
+msgid "Adjusts the placement of the price to align left, center or right"
+msgstr "Állíthatja a költség elhelyezését balra, középre vagy jobbra igazítva"
+
+#. AI-generated
+#: js/editor_blocks.js:17354
+msgid "Sub Price Align"
+msgstr "Ár Igazítása"
+
+#. AI-generated
+#: js/editor_blocks.js:17355 js/editor_blocks.js:17445
+msgid "Adjusts the placement of the subtitle to align left, center or right"
+msgstr ""
+"Állíthatja a almás cím elhelyezését balra, középre vagy jobbra igazítva"
+
+#. AI-generated
+#: js/editor_blocks.js:17359
+msgid "Button Align"
+msgstr "Gomb Igazítása"
+
+#. AI-generated
+#: js/editor_blocks.js:17360
+msgid "Adjusts the placement of the button to align left, center or right"
+msgstr "Állíthatja a gomb elhelyezését balra, középre vagy jobbra igazítva"
+
+#. AI-generated
+#: js/editor_blocks.js:17364 js/editor_blocks.js:17454
+msgid "Description Align"
+msgstr "Leírás Igazítása"
+
+#. AI-generated
+#: js/editor_blocks.js:17365 js/editor_blocks.js:17455
+msgid ""
+"Adjusts the placement of the description to align left, center or right"
+msgstr "Állíthatja a leírás elhelyezését balra, középre vagy jobbra igazítva"
+
+#. AI-generated
+#: js/editor_blocks.js:17369
+msgid "Image Spacing"
+msgstr "Kép Távolság"
+
+#. AI-generated
+#: js/editor_blocks.js:17374 js/editor_blocks.js:17424
+msgid "Title Spacing"
+msgstr "Cím Távolság"
+
+#. AI-generated
+#: js/editor_blocks.js:17379
+msgid "Price Spacing"
+msgstr "Ár Távolság"
+
+#. AI-generated
+#: js/editor_blocks.js:17380
+msgid "Adjusts the space below the price"
+msgstr "Állítja be az ár alatti térközt"
+
+#. AI-generated
+#: js/editor_blocks.js:17384
+msgid "Sub Price Spacing"
+msgstr "Ár Térköz"
+
+#. AI-generated
+#: js/editor_blocks.js:17385 js/editor_blocks.js:17420
+msgid "Adjusts the space below the subtitle"
+msgstr "Állítja be a felirat alatti térközt"
+
+#. AI-generated
+#: js/editor_blocks.js:17389
+msgid "Button Spacing"
+msgstr "Gomb Térköz"
+
+#. AI-generated
+#: js/editor_blocks.js:17390
+msgid "Adjusts the space below the button"
+msgstr "Állítja be a gomb alatti térközt"
+
+#. AI-generated
+#: js/editor_blocks.js:17399
+msgid "Overlay Color"
+msgstr "Á Overszimálápi Szín"
+
+#. AI-generated
+#: js/editor_blocks.js:17400
+msgid "Sets the overlay color of all image boxes"
+msgstr "Beállítja az összes kép doboz átmeneti színét"
+
+#. AI-generated
+#: js/editor_blocks.js:17404
+msgid "Overlay Hover Color"
+msgstr "Á Overszimálápi Átnéző Szín"
+
+#. AI-generated
+#: js/editor_blocks.js:17405
+msgid "Triggers change in overlay color when you mouse over"
+msgstr "Módosítja az átmeneti színt, amikor a kurzort rámozdítja"
+
+#. AI-generated
+#: js/editor_blocks.js:17409
+msgid "Image Hover Effect"
+msgstr "Kép Átnéző Effektus"
+
+#. AI-generated
+#: js/editor_blocks.js:17410
+msgid "Sets an effect that animates the image"
+msgstr "Beállít egy animációs effektet a kép számára"
+
+#. AI-generated
+#: js/editor_blocks.js:17414
+msgid "Box Hover Effect"
+msgstr "Kutyaábrának hover-effekta"
+
+#. AI-generated
+#: js/editor_blocks.js:17415
+msgid "Sets an effect that animates the container of the image"
+msgstr "Beállít egy animációs effektet a kép tartalmainak konténjerére"
+
+#. AI-generated
+#: js/editor_blocks.js:17419
+msgid "Subtitle Spacing"
+msgstr "Alcímeltávolság"
+
+#. AI-generated
+#: js/editor_blocks.js:17429
+msgid "Line Spacing"
+msgstr "Soreltávolság"
+
+#. AI-generated
+#: js/editor_blocks.js:17430
+msgid "Adjusts the space below the line"
+msgstr "Állítja be az alsó soreltávolságot"
+
+#. AI-generated
+#: js/editor_blocks.js:17439
+msgid "Arrow Spacing"
+msgstr "Nyíl-eltávolság"
+
+#. AI-generated
+#: js/editor_blocks.js:17440
+msgid "Adjusts the space below the arrow"
+msgstr "Állítja be a nyíl alatti távolságot"
+
+#. AI-generated
+#: js/editor_blocks.js:17444
+msgid "Subtitle Align"
+msgstr "Alcím igazítása"
+
+#. AI-generated
+#: js/editor_blocks.js:17459
+msgid "Arrow Align"
+msgstr "Nyíl igazítása"
+
+#. AI-generated
+#: js/editor_blocks.js:17460
+msgid "Adjusts the placement of the arrow to align left, center or right"
+msgstr "A nyíl elhelyezésének beállítása balra, középre vagy jobbra igazítva"
+
+#. AI-generated
+#: js/editor_blocks.js:17464
+msgid "Video popup width"
+msgstr "Videopup-up szélesség"
+
+#. AI-generated
+#: js/editor_blocks.js:17465
+msgid "Adjusts the width of the video popup container"
+msgstr "Beállítja a videopup-up tároló szélességét"
+
+#. AI-generated
+#: js/editor_blocks.js:17469
+msgid "Video popup height"
+msgstr "Videopup-up magasság"
+
+#. AI-generated
+#: js/editor_blocks.js:17470
+msgid "Adjusts the height of the video popup container"
+msgstr "Beállítja a videopup-up tároló magasságát"
+
+#. AI-generated
+#: js/editor_blocks.js:17484
+msgid "Row gap"
+msgstr "Sorköz"
+
+#. AI-generated
+#: js/editor_blocks.js:17485
+msgid "Adjusts the vertical row gap between columns"
+msgstr "Beállítja a sorok közötti függőleges távolságot"
+
+#. AI-generated
+#: js/editor_blocks.js:17489
+msgid "No paddings"
+msgstr "Nincs kitöltés"
+
+#. AI-generated
+#: js/editor_blocks.js:17490
+msgid "Removes all outer paddings of the block"
+msgstr "Eltávolítja az elem blokkának minden külső kitöltését"
+
+#. AI-generated
+#: js/editor_blocks.js:17494
+msgid "Column widths"
+msgstr "Oszlop szélességek"
+
+#. AI-generated
+#: js/editor_blocks.js:17495
+msgid "Adjust the individual widths of each column"
+msgstr "Állítsa be minden oszlop egyesével a szélességét"
+
+#. AI-generated
+#: js/editor_blocks.js:17499
+msgid "Column arrangement"
+msgstr "Oszlop elrendezés"
+
+#. AI-generated
+#: js/editor_blocks.js:17500
+msgid "Rearrange and move columns around by dragging each handle"
+msgstr ""
+"Húzza a kezelők segítségével át az oszlopokat, hogy újra elrendezze őket"
+
+#. AI-generated
+#: js/editor_blocks.js:17537
+msgid "Stop showing tooltips"
+msgstr "Ne jelenjenek meg a tippek"
+
+#. AI-generated
+#: js/editor_blocks.js:17549
+msgid "Help"
+msgstr "Segítség"
+
+#. AI-generated
+#: js/editor_blocks.js:17785 js/editor_blocks.js:20857
+#: js/editor_blocks.js:21404 js/editor_blocks.js:21930
+#: js/editor_blocks.js:22724 js/editor_blocks.js:23775
+#: js/editor_blocks.js:26193 js/editor_blocks.js:26639
+#: js/editor_blocks.js:27845 js/editor_blocks.js:28372
+#: js/editor_blocks.js:28901 js/editor_blocks.js:29327
+#: js/editor_blocks.js:29645 js/editor_blocks.js:30231
+msgid "General"
+msgstr "Általános"
+
+#. AI-generated
+#: js/editor_blocks.js:17788
+msgid "Block"
+msgstr "Blokk"
+
+#. AI-generated
+#: js/editor_blocks.js:17792
+msgctxt "HTML Tag"
+msgid "Div"
+msgstr "Div"
+
+#. AI-generated
+#: js/editor_blocks.js:17793
+msgctxt "HTML Tag"
+msgid "Blockquote"
+msgstr "Blockquote"
+
+#. AI-generated
+#: js/editor_blocks.js:17795
+msgctxt "HTML Tag"
+msgid "Section"
+msgstr "Section"
+
+#. AI-generated
+#: js/editor_blocks.js:17796
+msgctxt "HTML Tag"
+msgid "Article"
+msgstr "Cikk"
+
+#. AI-generated
+#: js/editor_blocks.js:17798
+msgctxt "HTML Tag"
+msgid "Aside"
+msgstr "Megjegyzés"
+
+#. AI-generated
+#: js/editor_blocks.js:17799
+msgctxt "HTML Tag"
+msgid "Main"
+msgstr "Fő tartalom"
+
+#. AI-generated
+#: js/editor_blocks.js:17801
+msgctxt "HTML Tag"
+msgid "Header"
+msgstr "Fejléc"
+
+#. AI-generated
+#: js/editor_blocks.js:17802
+msgctxt "HTML Tag"
+msgid "Footer"
+msgstr "Lábléc"
+
+#. AI-generated
+#: js/editor_blocks.js:17804
+msgctxt "HTML Tag"
+msgid "Nav"
+msgstr "Navigáció"
+
+#. AI-generated
+#: js/editor_blocks.js:17805
+msgctxt "HTML Tag"
+msgid "Address"
+msgstr "Cím"
+
+#. AI-generated
+#: js/editor_blocks.js:17807
+msgctxt "HTML Tag"
+msgid "Hgroup"
+msgstr "Hgroup"
+
+#. AI-generated
+#: js/editor_blocks.js:17938 js/editor_blocks.js:17955
+#: js/editor_blocks.js:17971
+msgid "Min. Block Height"
+msgstr "Min. blokk magasság"
+
+#. AI-generated
+#: js/editor_blocks.js:18011 js/editor_blocks.js:18029
+#: js/editor_blocks.js:18045
+msgid "Max. Content Width"
+msgstr "Max. tartalom szélesség"
+
+#. AI-generated
+#: js/editor_blocks.js:18171 js/editor_blocks.js:18200
+#: js/editor_blocks.js:18228
+msgid "Block Paddings"
+msgstr "Blokk Távolságok"
+
+#. AI-generated
+#: js/editor_blocks.js:18497
+msgid "Responsive"
+msgstr "Reagáló"
+
+#. AI-generated
+#: js/editor_blocks.js:18500
+msgid "Hide on Desktop"
+msgstr "Elrejtés Asztalon"
+
+#. AI-generated
+#: js/editor_blocks.js:18506
+msgid "Hide on Tablet"
+msgstr "Elrejtés Tablet-on"
+
+#. AI-generated
+#: js/editor_blocks.js:18512
+msgid "Hide on Mobile"
+msgstr "Elrejtés Mobilon"
+
+#. AI-generated
+#: js/editor_blocks.js:18644
+msgid "Block Background"
+msgstr "Blokk Hintergrund"
+
+#. AI-generated
+#: js/editor_blocks.js:18654 js/editor_blocks.js:28404
+msgid "No Paddings"
+msgstr "Nincs Távolság"
+
+#. AI-generated
+#: js/editor_blocks.js:18669
+msgid "Align center"
+msgstr "Középre igazítás"
+
+#. AI-generated
+#: js/editor_blocks.js:18676
+msgid "Wide width"
+msgstr "Széles szélesség"
+
+#. AI-generated
+#: js/editor_blocks.js:18683
+msgid "Full width"
+msgstr "Teljes szélesség"
+
+#. AI-generated
+#: js/editor_blocks.js:18696
+msgid "Change Alignment"
+msgstr "Rendezés megváltoztatása"
+
+#. AI-generated
+#: js/editor_blocks.js:18773
+msgid "Top Separator"
+msgstr "Felső szétválasztó"
+
+#. AI-generated
+#: js/editor_blocks.js:18804 js/editor_blocks.js:18876
+#: js/editor_blocks.js:21456 js/editor_blocks.js:21467
+#: js/editor_blocks.js:21478 js/editor_blocks.js:26263
+#: js/editor_blocks.js:26309 js/editor_blocks.js:27918
+msgid "Width"
+msgstr "Szélesség"
+
+#. AI-generated
+#: js/editor_blocks.js:18816 js/editor_blocks.js:18888
+msgid "Flip Horizontally"
+msgstr "Vízszintes tükrözés"
+
+#. AI-generated
+#: js/editor_blocks.js:18822 js/editor_blocks.js:18894
+msgid "Flip Vertically"
+msgstr "Függőleges tükrözés"
+
+#. AI-generated
+#: js/editor_blocks.js:18842 js/editor_blocks.js:18914
+#: js/editor_blocks.js:20226 js/editor_blocks.js:20233
+msgid "Say Hello to Gorgeous Separators 👋"
+msgstr "Üdvözöljük a szép szétválasztókat 👋"
+
+#. AI-generated
+#: js/editor_blocks.js:18843 js/editor_blocks.js:18915
+msgid ""
+"Add a second & third layer to this separator and make it look even sweeter. "
+"This feature is only available on Stackable Premium"
+msgstr ""
+"Adj hozzá egy második és harmadik réteget ehhez a szétválasztóhoz, hogy még "
+"finomabb legyen. Ez a funkció csak a Stackable Premium-ban érhető el"
+
+#. AI-generated
+#: js/editor_blocks.js:18845
+msgid "Bottom Separator"
+msgstr "Alsó szétválasztó"
+
+#. AI-generated
+#: js/editor_blocks.js:19062 js/editor_blocks.js:19308
+#: js/editor_blocks.js:28049
+msgid "Block Title"
+msgstr "Blokk címe"
+
+#. AI-generated
+#: js/editor_blocks.js:19068 js/editor_blocks.js:19234
+#: js/editor_blocks.js:19288 js/editor_blocks.js:19397
+#: js/editor_blocks.js:21692 js/editor_blocks.js:22170
+#: js/editor_blocks.js:23044 js/editor_blocks.js:23186
+#: js/editor_blocks.js:24600 js/editor_blocks.js:24963
+#: js/editor_blocks.js:25770 js/editor_blocks.js:26404
+msgid "Title for This Block"
+msgstr "Ez a blokk címe"
+
+#. AI-generated
+#: js/editor_blocks.js:19084 js/editor_blocks.js:22062
+#: js/editor_blocks.js:22958 js/editor_blocks.js:26217
+#: js/editor_blocks.js:26729 js/editor_blocks.js:27978
+msgid "Title Color"
+msgstr "Cím Színe"
+
+#. AI-generated
+#: js/editor_blocks.js:19086 js/editor_blocks.js:19102
+#: js/editor_blocks.js:19118 js/editor_blocks.js:19166
+#: js/editor_blocks.js:19182 js/editor_blocks.js:19198
+msgid "Max Width"
+msgstr "Max Szélesség"
+
+#. AI-generated
+#: js/editor_blocks.js:19134 js/editor_blocks.js:19214
+msgid "Horizontal Align"
+msgstr "Horizontális Igazítás"
+
+#. AI-generated
+#: js/editor_blocks.js:19145 js/editor_blocks.js:19225
+msgid "Text Align"
+msgstr "Szöveg Igazítás"
+
+#. AI-generated
+#: js/editor_blocks.js:19148 js/editor_blocks.js:19319
+msgid "Block Description"
+msgstr "Blokk Leírás"
+
+#. AI-generated
+#: js/editor_blocks.js:19164 js/editor_blocks.js:22982
+msgid "Description Color"
+msgstr "Leírás Színe"
+
+#. AI-generated
+#: js/editor_blocks.js:19439
+msgid "Designs"
+msgstr "Dизайн-ök"
+
+#. AI-generated
+#: js/editor_blocks.js:19441
+msgid "You will not lose your block content when changing designs."
+msgstr "Nem veszíted el blokkod tartalmát, amikor megváltoztatod a dizájnt."
+
+#. AI-generated
+#: js/editor_blocks.js:19522
+msgid "Custom CSS"
+msgstr "Egyéni CSS"
+
+#. AI-generated
+#: js/editor_blocks.js:19524
+msgid "Say Hello to Custom CSS 👋"
+msgstr "Üdvözöljük az Egyéni CSS-t 👋"
+
+#. AI-generated
+#: js/editor_blocks.js:19525
+msgid ""
+"Further tweak this block by adding guided custom CSS rules. This feature is "
+"only available on Stackable Premium"
+msgstr ""
+"További finomhangolás ezen a blokon guidet kustom CSS szabályok "
+"hozzáadásával. Ez a funkció csak a Stackable Premium rendelkezik"
+
+#. AI-generated
+#: js/editor_blocks.js:19654 js/editor_blocks.js:19665
+#: js/editor_blocks.js:29918
+msgid "Stackable"
+msgstr "Stackable"
+
+#. AI-generated
+#: js/editor_blocks.js:20223 js/editor_blocks.js:20230
+msgid "Layer"
+msgstr "Szint"
+
+#. AI-generated
+#: js/editor_blocks.js:20227
+msgid ""
+"Add a second layer to this separator and make it look even sweeter. This "
+"feature is only available on Stackable Premium"
+msgstr ""
+"Adj hozzá egy második szintet ehhez a szétválasztóhoz, és tegyél még "
+"finomabb nézővé. Ez a funkció csak a Stackable Premium rendelkezik"
+
+#. AI-generated
+#: js/editor_blocks.js:20234
+msgid ""
+"Add a third layer to this separator and make it look even sweeter. This "
+"feature is only available on Stackable Premium"
+msgstr ""
+"Adj hozzá egy harmadik szintet ehhez a szétválasztóhoz, és tegyél még "
+"finomabb nézővé. Ez a funkció csak a Stackable Premium rendelkezik"
+
+#. AI-generated
+#: js/editor_blocks.js:20475
+msgid "Round Thin"
+msgstr "Kerek Rendszeres"
+
+#. AI-generated
+#: js/editor_blocks.js:20476
+msgid "Round"
+msgstr "Kerek"
+
+#. AI-generated
+#: js/editor_blocks.js:20477
+msgid "Round Thick"
+msgstr "Kerek Vastag"
+
+#. AI-generated
+#: js/editor_blocks.js:20478
+msgid "Round Fat"
+msgstr "Kerek Nagyméretű"
+
+#. AI-generated
+#: js/editor_blocks.js:20479
+msgid "Square Thin"
+msgstr "Négyzetes Rendszeres"
+
+#. AI-generated
+#: js/editor_blocks.js:20481
+msgid "Square Simple"
+msgstr "Egyenes egyszerű"
+
+#. AI-generated
+#: js/editor_blocks.js:20482
+msgid "Square Modern"
+msgstr "Egyenes modern"
+
+#. AI-generated
+#: js/editor_blocks.js:20483
+msgid "Square Fat"
+msgstr "Egyenes vastag"
+
+#. AI-generated
+#: js/editor_blocks.js:20830
+msgid "Centered Quote"
+msgstr "Középre igazított idézet"
+
+#. AI-generated
+#: js/editor_blocks.js:20835
+msgid "Huge"
+msgstr "Nagy"
+
+#. AI-generated
+#: js/editor_blocks.js:20863 js/editor_blocks.js:21429
+#: js/editor_blocks.js:21955 js/editor_blocks.js:22767
+#: js/editor_blocks.js:23884 js/editor_blocks.js:28979
+#: js/editor_blocks.js:29727
+msgid "Container"
+msgstr "Tartó"
+
+#. AI-generated
+#: js/editor_blocks.js:20868 js/editor_blocks.js:20869
+#: js/editor_blocks.js:21432 js/editor_blocks.js:21433
+#: js/editor_blocks.js:21959 js/editor_blocks.js:21960
+#: js/editor_blocks.js:22772 js/editor_blocks.js:22773
+#: js/editor_blocks.js:23889 js/editor_blocks.js:23890
+#: js/editor_blocks.js:28984 js/editor_blocks.js:28985
+#: js/editor_blocks.js:29732 js/editor_blocks.js:29733
+msgid "Background"
+msgstr "Háttér"
+
+#. AI-generated
+#: js/editor_blocks.js:20921 js/editor_blocks.js:22825
+#: js/editor_blocks.js:23950 js/editor_blocks.js:26662
+#: js/editor_blocks.js:27870 js/editor_blocks.js:29037
+#: js/editor_blocks.js:29785
+msgid "Paddings"
+msgstr "Kitöltés"
+
+#. AI-generated
+#: js/editor_blocks.js:20925
+msgid "Quotation Mark"
+msgstr "Idézőjel"
+
+#. AI-generated
+#: js/editor_blocks.js:20965
+msgid "Horizontal Position"
+msgstr "Horizontális igazítás"
+
+#. AI-generated
+#: js/editor_blocks.js:20975
+msgid "Vertical Position"
+msgstr "Függőleges Pozíció"
+
+#. AI-generated
+#: js/editor_blocks.js:20981 js/editor_blocks.js:27900
+#: js/editor_blocks.js:27938
+msgid "Text"
+msgstr "Szöveg"
+
+#. AI-generated
+#: js/editor_blocks.js:21149 js/editor_blocks.js:21309
+msgid "Normal Play Button"
+msgstr "Normál Lejátszás Gomb"
+
+#. AI-generated
+#: js/editor_blocks.js:21149 js/editor_blocks.js:21311
+msgid "Play Button with Circle"
+msgstr "Körrel Lejátszás Gomb"
+
+#. AI-generated
+#: js/editor_blocks.js:21149 js/editor_blocks.js:21312
+msgid "Outline Play Button"
+msgstr "Ábrázolt Lejátszás Gomb"
+
+#. AI-generated
+#: js/editor_blocks.js:21407
+msgid "Popup Option #1: Upload Video"
+msgstr "Poppup Beállítás #1: Videó Feltöltése"
+
+#. AI-generated
+#: js/editor_blocks.js:21419
+msgid "Popup Option #2: Video URL"
+msgstr "Poppup Beállítás #2: Videó URL"
+
+#. AI-generated
+#: js/editor_blocks.js:21420
+msgid "Paste a Youtube / Vimeo URL"
+msgstr "Illessze be egy YouTube / Vimeo URL-t"
+
+#. AI-generated
+#: js/editor_blocks.js:21526
+msgid "Play Button"
+msgstr "Lejátszás Gomb"
+
+#. AI-generated
+#: js/editor_blocks.js:21530
+msgid "Button Style"
+msgstr "Gomb Stílus"
+
+#. AI-generated
+#: js/editor_blocks.js:21901
+msgid "Lined to Colored"
+msgstr "Vonalazott színezésű"
+
+#. AI-generated
+#: js/editor_blocks.js:21906
+msgid "Colored"
+msgstr "Színezett"
+
+#. AI-generated
+#: js/editor_blocks.js:21940
+msgid "Open at the start"
+msgstr "Nyissa meg a kezdésnél"
+
+#. AI-generated
+#: js/editor_blocks.js:21946
+msgid "Reverse arrow"
+msgstr "Fordított nyíl"
+
+#. AI-generated
+#: js/editor_blocks.js:22013
+msgid "Closed State Background Color"
+msgstr "Zárva állapot háttérszíne"
+
+#. AI-generated
+#: js/editor_blocks.js:22019
+msgid "Padding"
+msgstr "Kitöltés"
+
+#. AI-generated
+#: js/editor_blocks.js:22680
+msgid "Success"
+msgstr "Sikeres"
+
+#. AI-generated
+#: js/editor_blocks.js:22682
+msgid "Error"
+msgstr "Hiba"
+
+#. AI-generated
+#: js/editor_blocks.js:22683
+msgid "Warning"
+msgstr "Figyelmeztetés"
+
+#. AI-generated
+#: js/editor_blocks.js:22693
+msgid "Bordered"
+msgstr "Szegélyezett"
+
+#. AI-generated
+#: js/editor_blocks.js:22702
+msgid "Large Icon"
+msgstr "Nagy ikon"
+
+#. AI-generated
+#: js/editor_blocks.js:22727
+msgid "Notification Type"
+msgstr "Értesítési típus"
+
+#. AI-generated
+#: js/editor_blocks.js:22746
+msgid "Border Thickness"
+msgstr "Keret vastagság"
+
+#. AI-generated
+#: js/editor_blocks.js:22855 js/editor_blocks.js:22967
+#: js/editor_blocks.js:27195
+msgid "Description"
+msgstr "Leírás"
+
+#. AI-generated
+#: js/editor_blocks.js:22866 js/editor_blocks.js:22991
+msgid "Button"
+msgstr "Gomb"
+
+#. AI-generated
+#: js/editor_blocks.js:22917
+msgid "Icon Location"
+msgstr "Ikon helye"
+
+#. AI-generated
+#: js/editor_blocks.js:23586
+msgid "Post Type"
+msgstr "Bejegyzés típusa"
+
+#. AI-generated
+#: js/editor_blocks.js:23594
+msgid "Filter by Taxonomy"
+msgstr "Taxonómiai szűrő"
+
+#. AI-generated
+#: js/editor_blocks.js:23601
+msgid "Taxonomy Filter Type"
+msgstr "Taxonómiai szűrő típusa"
+
+#. AI-generated
+#: js/editor_blocks.js:23603
+msgid "Included In"
+msgstr "Beleértve"
+
+#. AI-generated
+#: js/editor_blocks.js:23605
+msgid "Not In"
+msgstr "Nem benne"
+
+#. AI-generated
+#: js/editor_blocks.js:23717
+msgid "List"
+msgstr "Lista"
+
+#. AI-generated
+#: js/editor_blocks.js:23718 js/editor_blocks.js:23723
+msgid "Portfolio"
+msgstr "Portfólió"
+
+#. AI-generated
+#: js/editor_blocks.js:23728 js/editor_blocks.js:23738
+msgid "Vertical Card"
+msgstr "Függőleges Kártya"
+
+#. AI-generated
+#: js/editor_blocks.js:23733
+msgid "Horizontal Card"
+msgstr "Vízszintes Kártya"
+
+#. AI-generated
+#: js/editor_blocks.js:23742
+msgid "Image Card"
+msgstr "Kép Kártya"
+
+#. AI-generated
+#: js/editor_blocks.js:23773 js/editor_blocks.js:24002
+#: js/editor_blocks.js:24171
+msgid "Meta"
+msgstr "Metaadatok"
+
+#. AI-generated
+#: js/editor_blocks.js:23773 js/editor_blocks.js:23991
+#: js/editor_blocks.js:24137
+msgid "Excerpt"
+msgstr "Rövidítés"
+
+#. AI-generated
+#: js/editor_blocks.js:23836
+msgid "Posts Settings"
+msgstr "Bejegyzések Beállításai"
+
+#. AI-generated
+#: js/editor_blocks.js:23839
+msgid "Number of items"
+msgstr "Elemek száma"
+
+#. AI-generated
+#: js/editor_blocks.js:23849
+msgid "Order by"
+msgstr "Rendezés"
+
+#. AI-generated
+#: js/editor_blocks.js:23851
+msgid "Newest to Oldest"
+msgstr "Legfrissebb a legidősebbig"
+
+#. AI-generated
+#: js/editor_blocks.js:23854
+msgid "Oldest to Newest"
+msgstr "Legidősebb a legfrissembig"
+
+#. AI-generated
+#: js/editor_blocks.js:23856
+msgid "A → Z"
+msgstr "A → Z"
+
+#. AI-generated
+#: js/editor_blocks.js:23857
+msgid "Z → A"
+msgstr "Z → A"
+
+#. AI-generated
+#: js/editor_blocks.js:23860
+msgid "Last Modified to Oldest"
+msgstr "Utolsó módosítás a legidősebbig"
+
+#. AI-generated
+#: js/editor_blocks.js:23863
+msgid "Oldest Modified to Last"
+msgstr "Legidősebb módosítás utolsóig"
+
+#. AI-generated
+#: js/editor_blocks.js:23866
+msgid "Menu Order"
+msgstr "Menü sorrend"
+
+#. AI-generated
+#: js/editor_blocks.js:23868
+msgid "Random"
+msgstr "Véletlenszerűen"
+
+#. AI-generated
+#: js/editor_blocks.js:24013
+msgid "Read More"
+msgstr "Tovább olvasás"
+
+#. AI-generated
+#: js/editor_blocks.js:24024
+msgid "Load More"
+msgstr "Több betöltése"
+
+#. AI-generated
+#: js/editor_blocks.js:24031
+msgid "Featured Image"
+msgstr "Kiemelt kép"
+
+#. AI-generated
+#: js/editor_blocks.js:24062
+msgid "Image Height"
+msgstr "Kép magasság"
+
+#. AI-generated
+#: js/editor_blocks.js:24083
+msgid "Highlighted"
+msgstr "Kiemelt"
+
+#. AI-generated
+#: js/editor_blocks.js:24095 js/editor_blocks.js:24128
+#: js/editor_blocks.js:24254
+msgid "Hover Color"
+msgstr "Áttessa szín"
+
+#. AI-generated
+#: js/editor_blocks.js:24146
+msgid "Excerpt Length"
+msgstr "Kivonat hossza"
+
+#. AI-generated
+#: js/editor_blocks.js:24180
+msgid "Show Author"
+msgstr "Szerző megjelenítése"
+
+#. AI-generated
+#: js/editor_blocks.js:24186
+msgid "Show Date"
+msgstr "Dátum megjelenítése"
+
+#. AI-generated
+#: js/editor_blocks.js:24192
+msgid "Show Comments"
+msgstr "Hozzászavazások megjelenítése"
+
+#. AI-generated
+#: js/editor_blocks.js:24207
+msgid "Separator"
+msgstr "Elválasztó"
+
+#. AI-generated
+#: js/editor_blocks.js:24208
+msgid "Default (Dot)"
+msgstr "Alapértelmezett (Pont)"
+
+#. AI-generated
+#: js/editor_blocks.js:24209
+msgid "Space"
+msgstr "Törles"
+
+#. AI-generated
+#: js/editor_blocks.js:24211
+msgid "Comma"
+msgstr "Vessző"
+
+#. AI-generated
+#: js/editor_blocks.js:24212
+msgid "Dash"
+msgstr "Lábatarkó"
+
+#. AI-generated
+#: js/editor_blocks.js:24214
+msgid "Pipe"
+msgstr "Csatorna"
+
+#. AI-generated
+#: js/editor_blocks.js:24228
+msgid "Read More Link"
+msgstr "Tovább Olvasás Hivatkozás"
+
+#. AI-generated
+#: js/editor_blocks.js:24237
+msgid "Customize Read More Link"
+msgstr "Tovább Olvasás Hivatkozás Testreszabása"
+
+#. AI-generated
+#: js/editor_blocks.js:24263
+msgid "Load More Button"
+msgstr "Többet Tölteni Gomb"
+
+#. AI-generated
+#: js/editor_blocks.js:24267
+msgid "Say Hello to More Options 👋"
+msgstr "Üdvözöljön több beállítással 👋"
+
+#. AI-generated
+#: js/editor_blocks.js:24268
+msgid ""
+"Get a load more button, more post options and Custom Post Types. This "
+"feature is only available on Stackable Premium"
+msgstr ""
+"Kapjon többet töltő gombot, több bejegyzési beállítást és Egyedi Bejegyzés "
+"Típusokat. Ez a funkció csak a Stackable Premium rendelkezésére áll"
+
+#. AI-generated
+#: js/editor_blocks.js:24315
+msgid "featured"
+msgstr "kiemelt"
+
+#. AI-generated
+#: js/editor_blocks.js:24320
+msgid "(Untitled)"
+msgstr "(Névtelen)"
+
+#. AI-generated
+#: js/editor_blocks.js:24337
+msgid "Continue reading"
+msgstr "Tovább olvasás"
+
+#. AI-generated
+#: js/editor_blocks.js:24378
+msgid "Posts"
+msgstr "Bejegyzések"
+
+#. AI-generated
+#: js/editor_blocks.js:24379
+msgid "No posts found."
+msgstr "Nincs találat a bejegyzések között."
+
+#. AI-generated
+#: js/editor_blocks.js:24968
+msgid "Subtitle for this block"
+msgstr "Ez a blokk alfejezet"
+
+#. AI-generated
+#: js/editor_blocks.js:26226 js/editor_blocks.js:26371
+#: js/editor_blocks.js:27889 js/editor_blocks.js:27994
+#: js/editor_blocks.js:28058
+msgid "Subtitle"
+msgstr "Alfejezet"
+
+#. AI-generated
+#: js/editor_blocks.js:26241 js/editor_blocks.js:28018
+msgid "Subtitle Color"
+msgstr "Alfejezet színe"
+
+#. AI-generated
+#: js/editor_blocks.js:26250 js/editor_blocks.js:26349
+msgid "Top Line"
+msgstr "Felső vonal"
+
+#. AI-generated
+#: js/editor_blocks.js:26261 js/editor_blocks.js:26307
+msgid "Line Color"
+msgstr "Vonal színe"
+
+#. AI-generated
+#: js/editor_blocks.js:26296 js/editor_blocks.js:26382
+msgid "Bottom Line"
+msgstr "Alapján"
+
+#. AI-generated
+#: js/editor_blocks.js:26642
+msgid "Number of Icons / Columns"
+msgstr "Ikonok / Oszlopok száma"
+
+#. AI-generated
+#: js/editor_blocks.js:26712
+msgid "Title on Top"
+msgstr "Cím felül"
+
+#. AI-generated
+#: js/editor_blocks.js:27816 js/editor_blocks.js:27820
+msgid "Side Title"
+msgstr "Oldali cím"
+
+#. AI-generated
+#: js/editor_blocks.js:27858
+msgid "Reverse Title"
+msgstr "Fordított cím"
+
+#. AI-generated
+#: js/editor_blocks.js:27906
+msgid "Column Rule"
+msgstr "Oszlop vonal"
+
+#. AI-generated
+#: js/editor_blocks.js:27980
+msgid "Vertical Align"
+msgstr "Függőleges igazítás"
+
+#. AI-generated
+#: js/editor_blocks.js:28003
+msgid "Subtitle on Top"
+msgstr "Alcím felül"
+
+#. AI-generated
+#: js/editor_blocks.js:28298
+msgid "Grid"
+msgstr "Rács"
+
+#. AI-generated
+#: js/editor_blocks.js:28302 js/editor_blocks.js:28307
+msgid "Uneven"
+msgstr "Egyenlét nélkül"
+
+#. AI-generated
+#: js/editor_blocks.js:28311
+msgid "Tiled"
+msgstr "Cserépeltetés"
+
+#. AI-generated
+#: js/editor_blocks.js:28355
+msgid "Layouts"
+msgstr "Elrendezések"
+
+#. AI-generated
+#: js/editor_blocks.js:28420 js/editor_blocks.js:28913
+msgid "Half-screen height"
+msgstr "Fél képernyő magasság"
+
+#. AI-generated
+#: js/editor_blocks.js:28423 js/editor_blocks.js:28915
+msgid "Full-screen height"
+msgstr "Teljes képernyő magasság"
+
+#. AI-generated
+#: js/editor_blocks.js:28425
+msgid "Custom height"
+msgstr "Egyéni magasság"
+
+#. AI-generated
+#: js/editor_blocks.js:28427 js/editor_blocks.js:28443
+#: js/editor_blocks.js:28459
+msgid "Custom Height"
+msgstr "Egyéni Magasság"
+
+#. AI-generated
+#: js/editor_blocks.js:28485
+msgid "Say Hello to More Column Options 👋"
+msgstr "Üdvözöljük több oszlopbeállítást 👋"
+
+#. AI-generated
+#: js/editor_blocks.js:28486
+msgid ""
+"Swap columns and adjust column gaps. This feature is only available on "
+"Stackable Premium"
+msgstr ""
+"Cserélje fel az oszlopot és szabályozza az oszlopközöket. Ez a funkció csak "
+"a Stackable Premium rendelkezésére áll"
+
+#. AI-generated
+#: js/editor_blocks.js:28488 js/editor_blocks.js:29041
+#: js/editor_blocks.js:29789
+msgid "Text Colors"
+msgstr "Szöveg Színei"
+
+#. AI-generated
+#: js/editor_blocks.js:28493 js/editor_blocks.js:29046
+#: js/editor_blocks.js:29794
+msgid "Heading Color"
+msgstr "Fejléc Színe"
+
+#. AI-generated
+#: js/editor_blocks.js:28501 js/editor_blocks.js:29054
+#: js/editor_blocks.js:29802
+msgid "Link Color"
+msgstr "Hivatkozás színe"
+
+#. AI-generated
+#: js/editor_blocks.js:28505 js/editor_blocks.js:29058
+#: js/editor_blocks.js:29806
+msgid "Link Hover Color"
+msgstr "Hivatkozás kijelölési színe"
+
+#. AI-generated
+#: js/editor_blocks.js:28506 js/editor_blocks.js:29059
+#: js/editor_blocks.js:29807
+msgid "The colors above might not apply to some nested blocks."
+msgstr "A fenti színek nem alkalmazhatók néhány ágyazott blokkra."
+
+#. AI-generated
+#: js/editor_blocks.js:28509
+msgid "Say Hello to More Responsive Options 👋"
+msgstr "Üdvözöljük a több funkcióval 👋"
+
+#. AI-generated
+#: js/editor_blocks.js:28510
+msgid ""
+"Adjust the arrangement of your columns when collapsed on mobile. This "
+"feature is only available on Stackable Premium"
+msgstr ""
+"Állítsa be az oszlopok elrendezését, amikor mobilon össze van zárva. Ez a "
+"funkció csak a Stackable Premium rendelkezik."
+
+#. AI-generated
+#: js/editor_blocks.js:28909
+msgid "Short"
+msgstr "Rövid"
+
+#. AI-generated
+#: js/editor_blocks.js:28912
+msgid "Tall"
+msgstr "Magas"
+
+#. AI-generated
+#: js/editor_blocks.js:28949 js/editor_blocks.js:29655
+#: js/editor_blocks.js:29671 js/editor_blocks.js:29687
+msgid "Content Width"
+msgstr "Tartalom szélesség"
+
+#. AI-generated
+#: js/editor_blocks.js:29338
+msgid "Display as a grid (left to right & evenly spaced)"
+msgstr "Megjelenítse rácsként (balról jobbra és egyenletesen elhelyezve)"
+
+#. AI-generated
+#: js/editor_blocks.js:29363
+msgid ""
+"You can click on each icon in the Icon List block to change them "
+"individually."
+msgstr ""
+"Kattintson minden ikonra az Ikonlista blokkban, hogy bármelyiket egyesével "
+"módosítsa."
+
+#. AI-generated
+#: js/editor_blocks.js:29402
+msgid "List Text"
+msgstr "Lista Téglalap"
+
+#. AI-generated
+#: js/editor_blocks.js:29448
+msgid "Text for this block"
+msgstr "Ez a blokk szövege"
+
+#. AI-generated
+#: js/editor_blocks.js:29913
+msgid "Advanced Column"
+msgstr "Speciális Oszlop"
+
+#. AI-generated
+#: js/editor_blocks.js:29914
+msgid ""
+"A single column within an advanced columns block. Get advanced options on "
+"how you want your column to look."
+msgstr ""
+"Egy speciális oszlopok blokk belül található oszlop. Választhasd a "
+"szeretnéd, hogy az oszlopod milyen nézzen ki."
+
+#. AI-generated
+#: js/editor_blocks.js:29918
+msgid "Advanced Columns"
+msgstr "Speciális Oszlopok"
+
+#. AI-generated
+#: js/editor_blocks.js:29918
+msgid "section rows"
+msgstr "Szakasz sorok"
+
+#. AI-generated
+#: js/editor_blocks.js:30030
+msgid "Show more"
+msgstr "Továbbiak megjelenítése"
+
+#. AI-generated
+#: js/editor_blocks.js:30035
+msgid "Show less"
+msgstr "Kevesebb megjelenítése"
+
+#. AI-generated
+#: js/gutenberg-script.js:29
+msgid "Updating language"
+msgstr "Nyelv frissítése"
+
+#. AI-generated
+#: js/gutenberg-script.js:41 js/gutenberg-script.js:211
+msgid "Edit for language"
+msgstr "Nyelv szerkesztése"
+
+#. AI-generated
+#: js/gutenberg-script.js:130
+msgid "Select Language"
+msgstr "Nyelv kiválasztása"

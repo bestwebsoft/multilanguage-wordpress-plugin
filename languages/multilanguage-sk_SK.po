@@ -1,0 +1,6443 @@
+# Copyright (C) 2026 BestWebSoft
+# This file is distributed under the GPLv3 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Multilanguage by BestWebSoft 1.5.3\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/src\n"
+"POT-Creation-Date: 2026-12-25T23:57:08+00:00\n"
+"PO-Revision-Date: 2026-12-25T23:57:08+00:00\n"
+"Last-Translator: Automatically generated\n"
+"Language-Team: none\n"
+"Language: sk\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
+"X-Generator: WP-CLI 3.0.1\n"
+
+#. Plugin Name of the plugin
+#: multilanguage.php:3
+msgid "Multilanguage by BestWebSoft"
+msgstr "Multilanguage by BestWebSoft"
+
+#. Plugin URI of the plugin
+#: multilanguage.php:4
+msgid "https://bestwebsoft.com/products/wordpress/plugins/multilanguage/"
+msgstr "https://bestwebsoft.com/products/wordpress/plugins/multilanguage/"
+
+#. Description of the plugin
+#. AI-generated
+#: multilanguage.php:5 bws_menu/product_list.php:158
+msgid ""
+"Translate WordPress website content to other languages manually. Create "
+"multilingual pages, posts, widgets, menus, etc."
+msgstr ""
+"Prekladajte obsah WordPress webových stránok do iných jazykov ručne. "
+"Vytvorte viacrozové stránky, príspevky, widgety, ponuky atď."
+
+#. Author of the plugin
+#: multilanguage.php:6
+msgid "BestWebSoft"
+msgstr "BestWebSoft"
+
+#. Author URI of the plugin
+#: multilanguage.php:10
+msgid "https://bestwebsoft.com/"
+msgstr "https://bestwebsoft.com/"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:95 bws_menu/bws_functions.php:298
+msgid "requires"
+msgstr "vyžaduje"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:97
+msgid ""
+"or higher, that is why it has been deactivated! Please upgrade WordPress and"
+" try again."
+msgstr ""
+"alebo vyššie, preto bolo deaktivované! Uprgradujte WordPress a skúste to "
+"znova."
+
+#. AI-generated
+#: bws_menu/bws_functions.php:98
+msgid "Back to the WordPress"
+msgstr "Späť na WordPress"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:100
+msgid "Plugins page"
+msgstr "Stránka s pluginmi"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:124
+msgid "Like the plugin?"
+msgstr "Vám plugin závidíte?"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:125
+#, php-format
+msgid "%s reviews"
+msgstr "%s hodnotení"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:126
+msgid "Rate it"
+msgstr "Ohodnotiť ho"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:135
+msgid "Need help?"
+msgstr "Potrebujete pomoc?"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:136 bws_menu/bws_functions.php:1264
+#: bws_menu/class-bws-settings.php:1216
+msgid "Visit Help Center"
+msgstr "Navštívte Centrum Pomoci"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:139
+msgid "Want to support the plugin?"
+msgstr "Chcete podporiť plugin?"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:140 bws_menu/bws_menu.php:708
+msgid "Donate"
+msgstr "Pridať darovný príspevok"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:170
+msgid "WARNING: Illegal use notification"
+msgstr "UPOMIENKA: Upozornenie na nezákonné použitie"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:170
+msgid ""
+"You can use one license of the Pro plugin for one domain only. Please check "
+"and edit your license or domain if necessary using your personal Client "
+"Area. We strongly recommend you to solve the problem within 24 hours, "
+"otherwise the Pro plugin will be deactivated."
+msgstr ""
+"Môžete použiť jednu licenciu Pro pluginu iba pre jeden doménny. Skontrolujte"
+" a upravte, ak je potrebné, vašu licenciu alebo doménu pomocou svojho "
+"osobného zákazníckeho priestoru. Silne vám odporúčame vyriešiť problém už v "
+"termíne 24 hodín, inak sa Pro plugin deaktivuje."
+
+#. AI-generated
+#: bws_menu/bws_functions.php:170 bws_menu/bws_functions.php:262
+#: bws_menu/bws_menu.php:805 bws_menu/class-bws-settings.php:194
+#: js/editor_blocks.js:3908 js/editor_blocks.js:7880 js/editor_blocks.js:7885
+#: js/editor_blocks.js:7890 js/editor_blocks.js:7895 js/editor_blocks.js:7900
+#: js/editor_blocks.js:7905 js/editor_blocks.js:12322
+#: js/editor_blocks.js:12323
+msgid "Learn More"
+msgstr "Zistiť viac"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:189
+msgid ""
+"Notice: Your Pro Trial license has expired. To continue using the plugin, "
+"you should buy a Pro license"
+msgstr ""
+"Upozornenie: Vaša zkušebná licencia Pro verzie expirovala. Ak chcete "
+"pokračovať v používaní pluginu, musíte si kúpiť licenciu Pro verzie."
+
+#. AI-generated
+#: bws_menu/bws_functions.php:191
+msgid ""
+"Your license has expired. To continue getting top-priority support and "
+"plugin updates, you should extend it."
+msgstr ""
+"Vaša licencia expirovala. Ak chcete pokračovať v získavaní prioritnej "
+"podpory a aktualizácií pluginu, musíte ju obnoviť."
+
+#. AI-generated
+#: bws_menu/bws_functions.php:191 bws_menu/bws_functions.php:282
+#: js/editor_blocks.js:17553
+msgid "Learn more"
+msgstr "Zistiť viac"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:211
+#, php-format
+msgid "Notice: You are using the Pro Trial license of %s plugin."
+msgstr "Upozornenie: Používate zkušebnú licenciu Pro verzie pluginu %s."
+
+#. AI-generated
+#: bws_menu/bws_functions.php:213
+msgid "Notice: You are using the Pro Trial license of plugin."
+msgstr "Upozornenie: Používate zkušebnú licenciu Pro verzie pluginu."
+
+#. AI-generated
+#: bws_menu/bws_functions.php:216
+msgid "The Pro Trial license will expire on"
+msgstr "Pro voľobná licencia expiruje dňa"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:253 bws_menu/bws_functions.php:278
+#: bws_menu/bws_functions.php:328 bws_menu/bws_functions.php:338
+#: bws_menu/bws_functions.php:596 bws_menu/bws_functions.php:629
+msgid "Close notice"
+msgstr "Zavrieť upozornenie"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:258
+msgid "It’s time to upgrade your"
+msgstr "Je čas upgradovať váš"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:258
+msgid "to"
+msgstr "na"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:258
+msgid "version!"
+msgstr "verziu!"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:259
+msgid "Extend standard plugin functionality with new great options."
+msgstr "Rozšírte štandardné funkcie pluginu novými vynikajúcimi možnosťami."
+
+#. AI-generated
+#: bws_menu/bws_functions.php:282
+#, php-format
+msgid ""
+"Your license key for %1$s expires on %2$s and you won't be granted TOP-"
+"PRIORITY SUPPORT or UPDATES."
+msgstr ""
+"Vaše licenčné číslo pre %1$s expiruje dňa %2$s a nebudete mať prístup k "
+"PRIORITÁTNEMU PODPORNÉMU SERVERU alebo AKTUALIZÁCIÁM."
+
+#. AI-generated
+#: bws_menu/bws_functions.php:300
+msgid ""
+"or higher! We do not guarantee that our plugin will work correctly. Please "
+"upgrade to WordPress latest version."
+msgstr ""
+"alebo vyššie! Nezaručujeme správne fungovanie našeho pluginu. Prosím, "
+"upgradujte na najnovšiu verziu WordPress."
+
+#. AI-generated
+#: bws_menu/bws_functions.php:318
+#, php-format
+msgid "Thank you for installing %s plugin!"
+msgstr "Ďakujeme za nainštalovanie pluginu %s!"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:320
+msgid "Let's get started"
+msgstr "Začnime"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:321 bws_menu/bws_functions.php:354
+#: bws_menu/bws_menu.php:714 bws_menu/bws_menu.php:716
+#: includes/class-mltlngg-settings.php:31 js/editor_blocks.js:3724
+msgid "Settings"
+msgstr "Nastavenia"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:323 bws_menu/bws_menu.php:417
+#: bws_menu/class-bws-settings.php:929 bws_menu/class-bws-settings.php:1219
+#: bws_menu/class-bws-settings.php:1232 bws_menu/deprecated.php:262
+msgid "or"
+msgstr "alebo"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:324 bws_menu/bws_functions.php:356
+#: includes/table.php:547
+msgid "Add New"
+msgstr "Pridať nové"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:343
+msgid "Thank you for installing plugins by BestWebSoft!"
+msgstr "Ďakujeme za nainštalovanie pluginov BestWebSoft!"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:345
+msgid "More Details"
+msgstr "Viac detailov"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:346
+msgid "Less Details"
+msgstr "Menej detailov"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:377
+msgid "Deprecated function(-s) is used on the site here:"
+msgstr "Zastaralá funkcia(-cie) sa na tejto stránke používa tu:"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:395
+msgid ""
+"This function(-s) will be removed over time. Please update the product(-s)."
+msgstr ""
+"Tieto funkcie budú v budúcnosti odstránené. Prosím, aktualizujte "
+"produkt(-y)."
+
+#. AI-generated
+#: bws_menu/bws_functions.php:591
+#, php-format
+msgid "Thank you for choosing %s plugin!"
+msgstr "Ďakujeme za vybratie pluginu %s!"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:592
+msgid ""
+"If you have a feature, suggestion or idea you'd like to see in the plugin, "
+"we'd love to hear about it!"
+msgstr ""
+"Ak máte nápad na novú funkciu alebo zlepšenie pre tento plugin, radi ho "
+"počujeme!"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:593
+msgid "Suggest a Feature"
+msgstr "Napovedať funkciu"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:634
+msgid "Affiliate Program"
+msgstr "Partnerstvo"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:635
+#, php-format
+msgid "Get %s"
+msgstr "Získať %s"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:636
+msgid "from each BestWebSoft plugin and theme sale you refer"
+msgstr "z každého predaja BestWebSoft pluginu a témy, ktoré odkážete"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:640
+msgid "Join affiliate program"
+msgstr "Pridať sa do partnerstva"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:644
+msgid "Promote and sell products"
+msgstr "Predávajte a propagujte produkty"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:648
+msgid "Get commission!"
+msgstr "Získať percento!"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:653
+msgid "Start Now"
+msgstr "Začať teraz"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:670 bws_menu/class-bws-settings.php:658
+#: bws_menu/class-bws-settings.php:663 bws_menu/class-bws-settings.php:734
+#: bws_menu/class-bws-settings.php:739
+msgid "Notice"
+msgstr "Upozornenie"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:670
+msgid "The plugin's settings have been changed."
+msgstr "Nastavenia pluginu boli zmenené."
+
+#. AI-generated
+#: bws_menu/bws_functions.php:671 bws_menu/class-bws-settings.php:240
+#: bws_menu/class-bws-settings.php:268
+msgid "Save Changes"
+msgstr "Uložiť zmeny"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:693
+msgid ""
+"You can always look at premium options by checking the \"Pro Options\" in "
+"the \"Misc\" tab."
+msgstr ""
+"Vždy sa môžete pozrieť na premium možnosti kliknutím na \"Pro Možnosti\" v "
+"záložke \"Rôzne\"."
+
+#. AI-generated
+#: bws_menu/bws_functions.php:895
+msgid "Add BWS Shortcode"
+msgstr "Pridať BWS Shortcode"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:896
+msgid "Add BWS Plugins Shortcode"
+msgstr "Pridať BWS Plugins Shortcode"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:918
+msgid "Add shortcode"
+msgstr "Pridať shortcode"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:918
+msgid "Add BestWebSoft plugins' shortcodes using this button."
+msgstr "Pridajte shortcodes BestWebSoft pluginov pomocou tohto tlačidla."
+
+#. AI-generated
+#: bws_menu/bws_functions.php:1034 includes/class-mltlngg-settings.php:146
+#: includes/class-mltlngg-settings.php:332 includes/table.php:489
+msgid "Close"
+msgstr "Zavrieť"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:1127
+msgid "Are you sure you want to restore default settings?"
+msgstr "Ste si istý, že chcete obnoviť predvolené nastavenia?"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:1130
+msgid "Yes, restore all settings"
+msgstr "Áno, obnoviť všetky nastavenia"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:1131
+msgid "No, go back to the settings page"
+msgstr "Nie, vrátiť sa na stránku s nastaveniami"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:1195
+msgid "Plugin"
+msgstr "Plugin"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:1204
+msgid "Shortcode settings"
+msgstr "Nastavenia shortcode"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:1214
+msgid "The shortcode will be inserted"
+msgstr "Shortcode sa bude vložený"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:1269
+msgid "FAQ"
+msgstr "Často kladené otázky"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:1275
+msgid "For more information:"
+msgstr "Pre viac informácií:"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:1276 bws_menu/bws_menu.php:518
+#: bws_menu/class-bws-settings.php:890
+msgid "Documentation"
+msgstr "Dokumentácia"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:1277 bws_menu/bws_menu.php:520
+#: bws_menu/class-bws-settings.php:892
+msgid "Video Instructions"
+msgstr "Video návod"
+
+#. AI-generated
+#: bws_menu/bws_functions.php:1278
+msgid "Submit a Request"
+msgstr "Odoslať žiadosť"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:125 bws_menu/class-bws-settings.php:994
+msgid "Wrong license key"
+msgstr "Nesprávny licenčný kľúč"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:147 bws_menu/class-bws-settings.php:1020
+#: bws_menu/class-bws-settings.php:1097 bws_menu/class-bws-settings.php:1136
+msgid ""
+"Something went wrong. Please try again later. If the error appears again, "
+"please contact us"
+msgstr ""
+"Nastala chyba. Skúste to prosím neskôr. Ak sa chyba opakuje, kontaktujte nás"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:147 bws_menu/class-bws-settings.php:1020
+#: bws_menu/class-bws-settings.php:1097 bws_menu/class-bws-settings.php:1136
+msgid "We are sorry for inconvenience."
+msgstr "Ľutujeme za neprijemnosti."
+
+#. AI-generated
+#: bws_menu/bws_menu.php:154 bws_menu/class-bws-settings.php:1026
+#: bws_menu/class-bws-settings.php:1142
+msgid "Wrong license key."
+msgstr "Nesprávny licenčný kľúč."
+
+#. AI-generated
+#: bws_menu/bws_menu.php:156
+msgid ""
+"This license key is bound to another site. Change it via personal Client "
+"Area."
+msgstr ""
+"Tento licenčný kľúč je priradený inému webu. Zmeniť ho môžete v osobnom "
+"Client Area."
+
+#. AI-generated
+#: bws_menu/bws_menu.php:156
+msgid "Log in"
+msgstr "Prihlásiť sa"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:158 bws_menu/bws_menu.php:425
+#: bws_menu/deprecated.php:174
+msgid ""
+"Unfortunately, you have exceeded the number of available tries per day."
+msgstr "Bohužiaľ, presiel ste počet dostupných pokusov na deň."
+
+#. AI-generated
+#: bws_menu/bws_menu.php:160
+#, php-format
+msgid ""
+"Unfortunately, Your license has expired. To continue getting top-priority "
+"support and plugin updates, you should extend it in your %s"
+msgstr ""
+"Bohužiaľ, vaša licencia vypršala. Ak chcete pokračovať v získavaní "
+"prioritnej podpory a aktualizácií pluginu, musíte ju obnoviť v vašej %s"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:162 bws_menu/class-bws-settings.php:1150
+msgid ""
+"Unfortunately, the Pro licence was already installed to this domain. The Pro"
+" Trial license can be installed only once."
+msgstr ""
+"Bohužiaľ, Pro licencie boli už nainštalované na túto doménu. Pro zkušebnú "
+"licenciu sa dá nainštalovať iba raz."
+
+#. AI-generated
+#: bws_menu/bws_menu.php:168 bws_menu/class-bws-settings.php:1041
+msgid "The license key is valid."
+msgstr "Licenčný kľúč je platný."
+
+#. AI-generated
+#: bws_menu/bws_menu.php:170 bws_menu/class-bws-settings.php:1045
+msgid "Your license will expire on"
+msgstr "Vaša licencia vyprší"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:173
+msgid "Congratulations! Pro Membership license is activated successfully."
+msgstr "Gratulujeme! Pro Membership licencia bola úspešne aktivovaná."
+
+#. AI-generated
+#: bws_menu/bws_menu.php:180 bws_menu/class-bws-settings.php:1160
+msgid ""
+"Something went wrong. Try again later or upload the plugin manually. We are "
+"sorry for inconvenience."
+msgstr ""
+"Niekde sa stalo niečo zlý. Skúste to neskôr alebo nahrajte plugin manuálne. "
+"Omluvime sa za nepriятnosti."
+
+#. AI-generated
+#: bws_menu/bws_menu.php:191
+msgid "Please enter your license key."
+msgstr "Zadajte, prosím, svoj licenčný kľúč."
+
+#. AI-generated
+#: bws_menu/bws_menu.php:203
+msgid "Not set"
+msgstr "Nie je nastavené"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:206
+msgid "On"
+msgstr "Zapnuté"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:206
+msgid "Off"
+msgstr "Vypnuté"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:207 bws_menu/bws_menu.php:208
+#: bws_menu/bws_menu.php:209 bws_menu/bws_menu.php:210
+#: bws_menu/bws_menu.php:211 bws_menu/bws_menu.php:212
+#: bws_menu/bws_menu.php:221
+msgid "N/A"
+msgstr "N/A"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:212
+msgid "Mb"
+msgstr "Mb"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:213 bws_menu/bws_menu.php:214
+#: bws_menu/bws_menu.php:215 bws_menu/bws_menu.php:219
+msgid "Yes"
+msgstr "Áno"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:213 bws_menu/bws_menu.php:214
+#: bws_menu/bws_menu.php:215 bws_menu/bws_menu.php:219
+msgid "No"
+msgstr "Nie"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:226
+msgid "WordPress Environment"
+msgstr "WordPress prostredie"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:228
+msgid "Home URL"
+msgstr "URL domovnej stránky"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:229
+msgid "Website URL"
+msgstr "URL webu"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:230
+msgid "WP Version"
+msgstr "Verzia WP"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:231
+msgid "WP Multisite"
+msgstr "WP Multisite"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:232
+msgid "WP Memory Limit"
+msgstr "Limit pamäte WP"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:233
+msgid "Active Theme"
+msgstr "Aktívny téma"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:233 bws_menu/bws_menu.php:278
+#: bws_menu/bws_menu.php:281
+#, php-format
+msgid "by %s"
+msgstr "od %s"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:237
+msgid "Server Environment"
+msgstr "Serverová prostredie"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:239
+msgid "Operating System"
+msgstr "Operačný systém"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:240
+msgid "Server"
+msgstr "Server"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:241
+msgid "PHP Version"
+msgstr "Verzia PHP"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:242
+msgid "PHP Allow URL fopen"
+msgstr "PHP Povolenie URL fopen"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:243
+msgid "PHP Memory Limit"
+msgstr "Limit pamäte PHP"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:244
+msgid "Memory Usage"
+msgstr "Použitie pamäte"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:245
+msgid "PHP Max Upload Size"
+msgstr "Maximálna veľkosť nahrávania PHP"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:246
+msgid "PHP Max Post Size"
+msgstr "Maximálna veľkosť príspevku PHP"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:247
+msgid "PHP Max Script Execute Time"
+msgstr "Maximálny čas spúšťania skriptu PHP"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:248
+msgid "PHP Exif support"
+msgstr "Podpora EXIF v PHP"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:249
+msgid "PHP IPTC support"
+msgstr "Podpora IPTC v PHP"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:250
+msgid "PHP XML support"
+msgstr "Podpora XML v PHP"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:256
+msgid "Database"
+msgstr "Databáza"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:258
+msgid "WP DB version"
+msgstr "Verzia WP DB"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:259
+msgid "MySQL version"
+msgstr "Verzia MySQL"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:260
+msgid "SQL Mode"
+msgstr "Režim SQL"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:264
+msgid "Active Plugins"
+msgstr "Aktívne pluginy"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:269
+msgid "Inactive Plugins"
+msgstr "Neaktívne pluginy"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:290
+msgid "Please enter a valid email address."
+msgstr "Prosím, zadajte platnú emailovú adresu."
+
+#. AI-generated
+#: bws_menu/bws_menu.php:292
+#, php-format
+msgid "Email with system info is sent to %s."
+msgstr "Email s informáciami o systéme bol odoslaný na %s."
+
+#. AI-generated
+#: bws_menu/bws_menu.php:296
+msgid "Thank you for contacting us."
+msgstr "Ďakujeme za kontakt s nami."
+
+#. AI-generated
+#: bws_menu/bws_menu.php:320
+msgid "Sorry, email message could not be delivered."
+msgstr "Sorry, emailová správa nemohla byť doručená."
+
+#. AI-generated
+#: bws_menu/bws_menu.php:345 bws_menu/bws_menu.php:376
+#: bws_menu/bws_menu.php:470 bws_menu/deprecated.php:29
+msgid "Plugins"
+msgstr "Pluginy"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:355 bws_menu/bws_menu.php:387
+#: bws_menu/bws_menu.php:790 bws_menu/deprecated.php:30
+msgid "Themes"
+msgstr "Témy"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:364 bws_menu/bws_menu.php:398
+#: bws_menu/bws_menu.php:826
+msgid "System status"
+msgstr "Stav systému"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:405
+msgid "Support"
+msgstr "Podpora"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:406
+msgid "Manage purchased licenses & subscriptions"
+msgstr "Spravovať zakúpené licencie a predplatné"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:415
+#, php-format
+msgid "Get Access to %s+ Premium Plugins"
+msgstr "Získať prístup k %s+ premium pluginom"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:417
+msgid "Subscribe to Pro Membership"
+msgstr "Prihlásiť sa na Pro členstvo"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:427 bws_menu/bws_menu.php:450
+#: bws_menu/class-bws-settings.php:946 bws_menu/deprecated.php:135
+msgid "Check license key"
+msgstr "Overiť licenčný kľúč"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:436
+msgid "Enter your license key"
+msgstr "Zadajte svoj licenčný kľúč"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:448 bws_menu/bws_menu.php:722
+#: bws_menu/bws_menu.php:731 bws_menu/class-bws-settings.php:919
+#: bws_menu/deprecated.php:172 bws_menu/deprecated.php:180
+#: bws_menu/deprecated.php:270 bws_menu/deprecated.php:283
+msgid "Activate"
+msgstr "Aktivovať"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:471
+msgid "Upload Plugin"
+msgstr "Nahrať plugin"
+
+#: bws_menu/bws_menu.php:476
+#, php-format
+msgid ""
+"The plugin generated %d characters of <strong>unexpected output</strong> "
+"during activation. If you notice &#8220;headers already sent&#8221; "
+"messages, problems with syndication feeds or other issues, try deactivating "
+"or removing this plugin."
+msgstr ""
+
+#. AI-generated
+#: bws_menu/bws_menu.php:478
+msgid ""
+"Plugin could not be activated because it triggered a <strong>fatal "
+"error</strong>."
+msgstr ""
+"Plugin sa nedal aktivovať, pretože spôsobil <strong>fatálnu chybu</strong>."
+
+#. AI-generated
+#: bws_menu/bws_menu.php:483
+msgid "Plugin <strong>activated</strong>."
+msgstr "Plugin <strong>aktivovaný</strong>."
+
+#. AI-generated
+#: bws_menu/bws_menu.php:500
+msgid "Download Pro Plugin"
+msgstr "Stiahnuť Pro plugin"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:502 bws_menu/class-bws-settings.php:873
+msgid "Your Pro plugin is ready"
+msgstr "Váš Pro plugin je pripravený"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:504 bws_menu/class-bws-settings.php:875
+msgid "Your plugin has been zipped, and now is ready to download."
+msgstr "Váš plugin bol zazipovaný a je teraz pripravený na stiahnutie."
+
+#. AI-generated
+#: bws_menu/bws_menu.php:507 bws_menu/class-bws-settings.php:878
+msgid "Download Now"
+msgstr "Stiahnuť teraz"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:511 bws_menu/class-bws-settings.php:882
+msgid "Need help installing the plugin?"
+msgstr "Potrebujete pomoc s inštaláciou pluginu?"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:513 bws_menu/class-bws-settings.php:884
+msgid ""
+"How to install WordPress plugin from your admin Dashboard (ZIP archive)"
+msgstr "Ako nainštalovať WordPress plugin z vášho admin panela (ZIP archív)"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:516 bws_menu/class-bws-settings.php:888
+msgid "Get Started"
+msgstr "Začať"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:522 bws_menu/class-bws-settings.php:894
+msgid "Knowledge Base"
+msgstr "znalostná báza"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:525
+msgid "Licenses & Domains"
+msgstr "Licencie & Domény"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:530
+msgid "Client Area"
+msgstr "Klientská oblasť"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:534
+msgid "Return to BestWebSoft Panel"
+msgstr "Späť na panel BestWebSoft"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:550 bws_menu/bws_menu.php:588
+#: bws_menu/bws_menu.php:764 includes/class-mltlngg-settings.php:299
+#: includes/table.php:587
+msgid "All"
+msgstr "Všetko"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:559 bws_menu/bws_menu.php:813
+msgid "Installed"
+msgstr "Nainštalované"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:568
+msgid "Not Installed"
+msgstr "Neinštalované"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:575
+msgid "Filter results"
+msgstr "Filtrovať výsledky"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:578 bws_menu/bws_menu.php:754
+#: js/editor_blocks.js:23772 js/editor_blocks.js:23969
+#: js/editor_blocks.js:24069
+msgid "Category"
+msgstr "Kategória"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:674
+msgid "Not installed"
+msgstr "Nie je nainštalované"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:678
+msgid "Renew to get updates"
+msgstr "Obnovte pre získanie aktualizácií"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:681
+#, php-format
+msgid "Update to v %s"
+msgstr "Aktualizovať na verziu %s"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:696 bws_menu/bws_menu.php:725
+msgid "Get Pro"
+msgstr "Získať Pro"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:702 bws_menu/class-bws-settings.php:207
+#: bws_menu/class-bws-settings.php:1229 includes/table.php:533
+msgid "Upgrade to Pro"
+msgstr "Upgradovať na Pro"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:722 bws_menu/bws_menu.php:731
+msgid "Activate this plugin"
+msgstr "Aktivovať tento plugin"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:736
+msgid "Install this plugin"
+msgstr "Nainštalovať tento plugin"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:736
+msgid "Install Now"
+msgstr "Nainštalovať teraz"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:749
+msgid "Nothing found. Try another criteria."
+msgstr "Nic nie je nájdené. Skúste iné kritériá."
+
+#. AI-generated
+#: bws_menu/bws_menu.php:802
+#, php-format
+msgid "By %s"
+msgstr "Od %s"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:811
+msgid "Already Installed"
+msgstr "Už nainštalované"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:823
+msgid "Browse More WordPress Themes"
+msgstr "Prehľad ďalších témat pre WordPress"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:844
+msgid "Send to support"
+msgstr "Odoslať podporovej službe"
+
+#. AI-generated
+#: bws_menu/bws_menu.php:851
+msgid "Send to custom email &#187;"
+msgstr "Odoslať na vlastnú e-mailovú adresu &#187;"
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:179 js/editor_blocks.js:22685
+msgid "Information"
+msgstr "Informácie"
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:194
+msgid "Inactive"
+msgstr "Neaktívne"
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:202
+msgid "Expired"
+msgstr "Platnosť expirovala"
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:205
+#, php-format
+msgid "%s day(-s) left"
+msgstr "%s deň(-ov) zostáva"
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:211
+#, php-format
+msgid "Expired on %s"
+msgstr "Platnosť expirovala %s"
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:211
+msgid "Renew Now"
+msgstr "Obnoviť teraz"
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:213 includes/table.php:594
+msgid "Active"
+msgstr "Aktívne"
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:219
+msgid "License"
+msgstr "Licencia"
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:222
+msgid "Status"
+msgstr "Stav"
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:226
+msgid "Version"
+msgstr "Verzia"
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:373
+msgid "All plugin settings were restored."
+msgstr "Všetky nastavenia pluginu boli obnovené."
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:544 includes/class-mltlngg-settings.php:33
+msgid "Custom Code"
+msgstr "Vlastný kód"
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:550
+msgid ""
+"The ability to add custom code is available in the Pro version. If the Pro "
+"version is not available please contact us via Help Center"
+msgstr ""
+"Možnosť pridávania vlastného kódu je dostupná v Pro verzií. Ak nie ste "
+"vlastník Pro verzie, kontaktujte nás cez Centrum pomoci."
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:561
+msgid "You do not have sufficient permissions to edit plugins for this site."
+msgstr "Nemáte dostatočné oprávnenia na úpravu pluginov pre túto stránku."
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:567
+msgid "These styles will be added to the header on all pages of your site."
+msgstr ""
+"Tieto štýly budú pridané do záhlavia na všetkých stránkach vašej stránky."
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:571
+#, php-format
+msgid ""
+"This PHP code will be hooked to the %s Action and will be printed on front "
+"end only."
+msgstr ""
+"Tento PHP kód bude pripojený k akcii %s a bude tlačený iba na predajnom "
+"mieste."
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:575
+msgid "These code will be added to the header on all pages of your site."
+msgstr ""
+"Tento kód bude pridaný do hlavičky na všetkých stránkach vašej stránky."
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:587
+msgid "Browsing"
+msgstr "Prehľadávanie"
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:601
+#, php-format
+msgid "Activate custom %s code."
+msgstr "Aktivovať vlastný %s kód."
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:612
+#, php-format
+msgid "Learn more about %s"
+msgstr "Zistiť viac o %s"
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:626
+msgid "Erase all custom code"
+msgstr "Vymazať všetky vlastné kódy"
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:626
+msgid "Are you sure you want to delete all custom code?"
+msgstr "Ste si istí, že chcete vymazať všetky vlastné kódy?"
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:647
+msgid "Miscellaneous Settings"
+msgstr "Rôzne nastavenia"
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:658 bws_menu/class-bws-settings.php:734
+#, php-format
+msgid ""
+"It is prohibited to change %1$s settings on this site in the %2$s network "
+"settings."
+msgstr ""
+"Zmena %1$s nastavení na tejto stránke v sieťových nastaveniach %2$s je "
+"zakázaná."
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:663 bws_menu/class-bws-settings.php:739
+#, php-format
+msgid ""
+"It is prohibited to view %1$s settings on this site in the %2$s network "
+"settings."
+msgstr ""
+"Zobrazenie %1$s nastavení na tejto stránke v sieťových nastaveniach %2$s je "
+"zakázané."
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:674
+msgid "Pro Options"
+msgstr "Pro možnosti"
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:684
+msgid "Enable to display plugin Pro options."
+msgstr "Povoliť zobrazenie možností pluginu Pro."
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:690
+msgid "Track Usage"
+msgstr "Sledovať využitie"
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:700
+msgid ""
+"Enable to allow tracking plugin usage anonymously in order to make it "
+"better."
+msgstr "Povoliť anonymné sledovanie využitia pluginu, aby bol lepší."
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:705
+msgid "Default Settings"
+msgstr "Predvolené nastavenia"
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:707
+msgid "Restore Settings"
+msgstr "Obnoviť nastavenia"
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:708
+msgid "This will restore plugin settings to defaults."
+msgstr "Toto obnoví nastavenia pluginu na predvolené hodnoty."
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:723
+msgid "Import / Export"
+msgstr "Import / Export"
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:857 includes/class-mltlngg-settings.php:34
+msgid "License Key"
+msgstr "Licenčný kľúč"
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:922
+#, php-format
+msgid "Enter your license key to activate %s and get premium plugin features."
+msgstr ""
+"Zadajte svoj licenčný kľúč pre aktiváciu %s a získanie premium funkcií "
+"pluginu."
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:925 bws_menu/class-bws-settings.php:1146
+#: bws_menu/deprecated.php:277
+msgid ""
+"Unfortunately, you have exceeded the number of available tries per day. "
+"Please, upload the plugin manually."
+msgstr ""
+"Bohužiaľ, presiahli ste počet dostupných pokusov na deň. Prosím, nahrajte "
+"plugin manuálne."
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:929 bws_menu/deprecated.php:262
+#, php-format
+msgid "Start Your Free %s-Day Trial Now"
+msgstr "Začnite Vašu bezplatnú %s-dennú skúšobnú verziu teraz"
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:948
+msgid ""
+"If necessary, you can check if the license key is correct or reenter it in "
+"the field below."
+msgstr ""
+"Ak je potrebné, môžete overiť, či je licenčný kľúč správny, alebo ho znovu "
+"zadajte do pola nižšie."
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:959
+msgid "Manage License Settings"
+msgstr "Spravovať nastavenia licencie"
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:961
+msgid "Login to Client Area"
+msgstr "Prihlásiť sa do zákazníckej sekcie"
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:963
+msgid ""
+"Manage active licenses, download BWS products, and view your payment history"
+" using BestWebSoft Client Area."
+msgstr ""
+"Spravujte aktívne licencie, stiahnite produkty BWS a zobraziť históriu "
+"platob v zákazníckej sekcii BestWebSoft."
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:987
+msgid "Security check"
+msgstr "Kontrola bezpečnosti"
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:1028 bws_menu/class-bws-settings.php:1144
+msgid "This license key is bound to another site."
+msgstr "Tento licenčný kľúč je priradený inému webstránke."
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:1030
+msgid ""
+"This license key is valid, but Your license has expired. If you want to "
+"update our plugin in future, you should extend the license."
+msgstr ""
+"Tento licenčný kľúč je platný, ale Vaša licencia vypršala. Ak chcete v "
+"budúcnosti aktualizovať našu plugin, musíte rozšíriť licenciu."
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:1032
+msgid "Unfortunately, you have exceeded the number of available tries."
+msgstr "Bohužiaľ, prekročili ste počet dostupných pokusov."
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:1034
+msgid ""
+"Unfortunately, the Pro Trial licence was already installed to this domain. "
+"The Pro Trial license can be installed only once."
+msgstr ""
+"Bohužiaľ, Pro Trial licencia bola už nainštalovaná na túto doménu. Pro Trial"
+" licenciu je možné nainštalovať iba raz."
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:1039
+msgid "The Pro Trial license key is valid."
+msgstr "Licencia preprobrnej verzie Pro je platná."
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:1052 bws_menu/deprecated.php:157
+#, php-format
+msgid ""
+"In order to continue using the plugin it is necessary to buy a %s license."
+msgstr ""
+"Pre pokračovanie v používaní pluginu je nevyhnutné zakúpiť %s licenciu."
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:1148
+#, php-format
+msgid ""
+"Unfortunately, Your license has expired. To continue getting top-priority "
+"support and plugin updates, you should extend it in your %s."
+msgstr ""
+"Bohužiaľ, vaša licencia vypršala. Pre pokračovanie v získavaní prioritnej "
+"podpory a aktualizácií pluginu by ste mali ju obnoviť vo vašej %s."
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:1197
+msgid "Please, enter Your license key"
+msgstr "Prosím, zadajte svoju licenčnú kľúč."
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:1212
+msgid "Need Help?"
+msgstr "Potrebujete Pomoc?"
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:1214
+msgid "Read the Instruction"
+msgstr "Prečítajte si Instrukcie"
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:1219
+msgid "Watch the Video"
+msgstr "Zobraziť Video"
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:1233
+msgid "Start Your Free Trial"
+msgstr "Začnite Vašu Bezplatnú Skúšobnú Obdobie"
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:1271
+msgid "Request a Feature"
+msgstr "Požiadať o Funkciu"
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:1277
+#, php-format
+msgid "How can we improve %s?"
+msgstr "Ako môžeme zlepšiť %s?"
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:1279
+msgid "We look forward to hear your ideas."
+msgstr "Sme zaženutí uvidieť vaše nápady."
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:1281
+msgid "Describe your idea"
+msgstr "Popíšte svoj nápad"
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:1284 bws_menu/deactivation-form.php:124
+msgid "Send website data and allow to contact me back"
+msgstr "Odoslať údaje o webe a dovoliť mi kontaktovať naspäť"
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:1289
+msgid "Submit"
+msgstr "Odoslať"
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:1290 bws_menu/deactivation-form.php:131
+msgid "Processing"
+msgstr "Spracovávanie"
+
+#. AI-generated
+#: bws_menu/class-bws-settings.php:1291
+msgid "Thank you!"
+msgstr "Ďakujeme!"
+
+#. AI-generated
+#: bws_menu/deactivation-form.php:26
+msgid "Need help? We are ready to answer your questions."
+msgstr "Potrebujete pomoc? Ste pripravení odpovedať na vaše otázky."
+
+#. AI-generated
+#: bws_menu/deactivation-form.php:26
+msgid "Contact Support"
+msgstr "Kontaktovať podporu"
+
+#. AI-generated
+#: bws_menu/deactivation-form.php:31
+msgid "The plugin is not working"
+msgstr "Plugin nefunguje"
+
+#. AI-generated
+#: bws_menu/deactivation-form.php:33
+msgid "Kindly share what didn't work so we can fix it in future updates..."
+msgstr ""
+"Svoľte, aby ste nám povedali, čo sa nestalo, aby sme to mohli opraviť v "
+"budúcnosti..."
+
+#. AI-generated
+#: bws_menu/deactivation-form.php:37
+msgid "The plugin didn't work as expected"
+msgstr "Plugin sa nezobral tak, ako som očakával"
+
+#. AI-generated
+#: bws_menu/deactivation-form.php:39
+msgid "What did you expect?"
+msgstr "Aké ste mali očakávania?"
+
+#. AI-generated
+#: bws_menu/deactivation-form.php:43
+msgid "The plugin suddenly stopped working"
+msgstr "Plugin náhle prestal fungovať"
+
+#. AI-generated
+#: bws_menu/deactivation-form.php:50
+msgid "The plugin broke my site"
+msgstr "Plugin zlomil môj web"
+
+#. AI-generated
+#: bws_menu/deactivation-form.php:57
+msgid "I couldn't understand how to get it work"
+msgstr "Nerozumel som, ako ho mám používať"
+
+#. AI-generated
+#: bws_menu/deactivation-form.php:64
+msgid "I found a better plugin"
+msgstr "Nášiel som lepší plugin"
+
+#. AI-generated
+#: bws_menu/deactivation-form.php:66
+msgid "What's the plugin name?"
+msgstr "Aké je názov pluginu?"
+
+#. AI-generated
+#: bws_menu/deactivation-form.php:70
+msgid ""
+"The plugin is great, but I need specific feature that you don't support"
+msgstr ""
+"Plugin je skvelý, ale potrebujem špecifickú funkciu, ktorú nepodporujete"
+
+#. AI-generated
+#: bws_menu/deactivation-form.php:72
+msgid "What feature?"
+msgstr "Aká funkcia?"
+
+#. AI-generated
+#: bws_menu/deactivation-form.php:76
+msgid "I no longer need the plugin"
+msgstr "Už nepotrebujem tento plugin"
+
+#. AI-generated
+#: bws_menu/deactivation-form.php:82
+msgid "It's a temporary deactivation, I'm just debugging an issue"
+msgstr "Je to dočasná deaktivácia, len debugujem problém"
+
+#. AI-generated
+#: bws_menu/deactivation-form.php:88
+msgid "Other"
+msgstr "Iné"
+
+#. AI-generated
+#: bws_menu/deactivation-form.php:97
+msgid "Quick Feedback"
+msgstr "Rýchla zpětná väzba"
+
+#. AI-generated
+#: bws_menu/deactivation-form.php:99
+msgid "If you have a moment, please let us know why you are deactivating"
+msgstr "Ak máte chvíľu, prosím, povedzte nám, prečo deaktivujete"
+
+#. AI-generated
+#: bws_menu/deactivation-form.php:129
+msgid "Submit and Deactivate"
+msgstr "Odoslať a deaktivovať"
+
+#. AI-generated
+#: bws_menu/deactivation-form.php:130
+msgid "Skip and Deactivate"
+msgstr "Preskočiť a deaktivovať"
+
+#. AI-generated
+#: bws_menu/deactivation-form.php:276
+msgid "Please tell us the reason so we can improve it."
+msgstr "Povedzte nám prosím dôvod, aby sme ho mohli zlepšiť."
+
+#. AI-generated
+#: bws_menu/deprecated.php:31
+msgid "System Status"
+msgstr "Stav systému"
+
+#. AI-generated
+#: bws_menu/deprecated.php:131
+msgid ""
+"If necessary, you can check if the license key is correct or reenter it in "
+"the field below. You can find your license key on your personal page - "
+"Client Area - on our website"
+msgstr ""
+"Ak je potrebné, môžete overiť, či je licenčný kľúč správny, alebo ho znovu "
+"zadajte do pola nižšie. Vašu licenčný kľúč nájdete na vašej osobnej stránke "
+"- Client Area - na našej webovej stránke"
+
+#. AI-generated
+#: bws_menu/deprecated.php:131
+msgid ""
+"(your username is the email address specified during the purchase). If "
+"necessary, please submit \"Lost your password?\" request."
+msgstr ""
+"(vaše používateľské meno je e-mailová adresa zadaná pri nákuppe). Ak je "
+"potrebné, odposlite prosím žiadosť \"Zabudli ste heslo?\"."
+
+#. AI-generated
+#: bws_menu/deprecated.php:157
+msgid "After that, you can activate it by entering your license key."
+msgstr "Po tom môžete jeho aktivovať zadáním licenčného kľúča."
+
+#. AI-generated
+#: bws_menu/deprecated.php:160 bws_menu/deprecated.php:255
+msgid "License key can be found in the"
+msgstr "Licenčný kľúč nájdete v"
+
+#. AI-generated
+#: bws_menu/deprecated.php:162 bws_menu/deprecated.php:257
+msgid "(your username is the email address specified during the purchase)."
+msgstr "(vaše používateľské meno je emailová adresa zadaná pri nákope)."
+
+#. AI-generated
+#: bws_menu/deprecated.php:189
+msgid ""
+"Congratulations! The Pro license of the plugin is activated successfully."
+msgstr "Gratulujeme! Pro verzia pluginu bola úspešne aktivovaná."
+
+#. AI-generated
+#: bws_menu/deprecated.php:191 bws_menu/deprecated.php:235
+msgid "Please, go to"
+msgstr "Prosím, prejdite na"
+
+#. AI-generated
+#: bws_menu/deprecated.php:191 bws_menu/deprecated.php:235
+msgid "the setting page"
+msgstr "stránku s nastaveniami"
+
+#. AI-generated
+#: bws_menu/deprecated.php:209
+msgid "Restore all plugin settings to defaults"
+msgstr "Obnoviť všetky nastavenia pluginu na predvolené hodnoty"
+
+#. AI-generated
+#: bws_menu/deprecated.php:211
+msgid "Restore settings"
+msgstr "Obnoviť nastavenia"
+
+#. AI-generated
+#: bws_menu/deprecated.php:233
+msgid ""
+"Congratulations! Pro version of the plugin is  installed and activated "
+"successfully."
+msgstr ""
+"Gratulujeme! Pro verzia pluginu bola úspešne nainštalovaná a aktivovaná."
+
+#. AI-generated
+#: bws_menu/deprecated.php:244
+msgid "Show Pro features"
+msgstr "Zobraziť funkcie Pro verzie"
+
+#. AI-generated
+#: bws_menu/deprecated.php:251
+msgid "Enter your license key to install and activate"
+msgstr "Zadajte svoj licenčný kľúč na inštaláciu a aktiváciu"
+
+#. AI-generated
+#: bws_menu/deprecated.php:253
+msgid "version of the plugin."
+msgstr "verzia pluginu."
+
+#. AI-generated
+#: bws_menu/product_list.php:13
+msgid "Admin Tools"
+msgstr "Admin nástroje"
+
+#. AI-generated
+#: bws_menu/product_list.php:14
+msgid "Content"
+msgstr "Obsah"
+
+#. AI-generated
+#: bws_menu/product_list.php:15
+msgid "eCommerce"
+msgstr "eCommerce"
+
+#. AI-generated
+#: bws_menu/product_list.php:16
+msgid "Marketing"
+msgstr "Marketing"
+
+#. AI-generated
+#: bws_menu/product_list.php:17
+msgid "Navigation"
+msgstr "Navigácia"
+
+#. AI-generated
+#: bws_menu/product_list.php:18 includes/class-mltlngg-settings.php:273
+msgid "Recommended"
+msgstr "Odporúčané"
+
+#. AI-generated
+#: bws_menu/product_list.php:19
+msgid "Security"
+msgstr "Bezpečnosť"
+
+#. AI-generated
+#: bws_menu/product_list.php:20
+msgid "SEO"
+msgstr "SEO"
+
+#. AI-generated
+#: bws_menu/product_list.php:27
+msgid ""
+"Detects adblocks and displays a non-closable popup banner asking users to "
+"turn off their adblocker."
+msgstr ""
+"Detekuje adbloky a zobrazuje nezatváraciu popup banner, ktorý žiada od "
+"používateľov, aby vypnuli svoje adbloky."
+
+#. AI-generated
+#: bws_menu/product_list.php:39
+msgid "Give a birth for your bike rental and booking WordPress website."
+msgstr ""
+"Vytvorte si najlepšie bike rental a rezervácia WordPress webové stránky."
+
+#. AI-generated
+#: bws_menu/product_list.php:51
+msgid "Best secure captcha plugin to protect your WordPress forms."
+msgstr ""
+"Najlepší bezpečnejší captcha plugin na ochranu formulárov na vašej WordPress"
+" webovej stránke."
+
+#. AI-generated
+#: bws_menu/product_list.php:61
+msgid ""
+"Allow customers to reach you using secure contact form plugin any website "
+"must have."
+msgstr ""
+"Umožnite zákazníkom, aby vás kontaktovali pomocou bezpečného kontaktového "
+"formuláru pluginu, ktorý musí mať každá webová stránka."
+
+#. AI-generated
+#: bws_menu/product_list.php:71
+msgid ""
+"Add custom post types and taxonomies to WordPress website search results."
+msgstr ""
+"Pridajte vlastné typy príspevkov a taksonomie do výsledkov vyhľadávania na "
+"vašej WordPress webovej stránke."
+
+#. AI-generated
+#: bws_menu/product_list.php:81
+msgid ""
+"Get latest error log messages to diagnose website problems. Define and fix "
+"issues faster."
+msgstr ""
+"Získajte najnovšie správy o chybách v logoch, aby ste mohli diagnostikovať "
+"problémy na webe. Definujte a vyriešte problémy rýchlejšie."
+
+#. AI-generated
+#: bws_menu/product_list.php:88
+msgid ""
+"Add beautiful galleries, albums & images to your WordPress website in a few "
+"clicks."
+msgstr ""
+"Pridajte krásne galérie, alba a obrázky na vašu WordPress webovú stránku za "
+"pár kliknutí."
+
+#. AI-generated
+#: bws_menu/product_list.php:98
+msgid ""
+"Stronger security solution which protects your WordPress website from hacks "
+"and unauthorized login attempts."
+msgstr ""
+"Silnejšia bezpečnostná riešenie, ktoré chráni vašu WordPress webovú stránku "
+"pred hackovacím a neoprávnenými pokusmi o prihlásenie."
+
+#. AI-generated
+#: bws_menu/product_list.php:108
+msgid "Protect WordPress website forms from spam entries with reCaptcha."
+msgstr ""
+"Chránite formuláre na vašej WordPress webovej stránke pred spamovými "
+"záznamami pomocou reCaptcha."
+
+#. AI-generated
+#: bws_menu/product_list.php:118
+msgid ""
+"Generate and add XML sitemap to WordPress website. Help search engines index"
+" your blog."
+msgstr ""
+"Generujte a pridávajte XML sitemapu na vašu WordPress webovú stránku. Pomôcť"
+" vyhľadávačom indexovať váš blog."
+
+#. AI-generated
+#: bws_menu/product_list.php:128
+msgid ""
+"Protect WordPress website – allow and deny access for certain IP addresses, "
+"hostnames, etc."
+msgstr ""
+"Zaškrtávajte WordPress webovú stránku – povolte a zamietnite prístup pre "
+"určité IP adresy, hosťové mená atď."
+
+#. AI-generated
+#: bws_menu/product_list.php:138
+msgid ""
+"Protect WordPress website against brute force attacks. Limit rate of login "
+"attempts."
+msgstr ""
+"Chránite WordPress webovú stránku pred brute force útokmi. Obmedzte rýchlosť"
+" pokusov o prihlásenie."
+
+#. AI-generated
+#: bws_menu/product_list.php:148
+msgid ""
+"Add LinkedIn Share and Follow buttons to WordPress posts, pages and widgets."
+" 5 plugins included – profile, insider, etc."
+msgstr ""
+"Pridajte tlačidlá pre zdieľanie a sledovanie na LinkedIn do príspevkov, "
+"stránok a widgetov WordPress. Spolu s 5 pluginami – profil, insider atď."
+
+#. AI-generated
+#: bws_menu/product_list.php:168
+msgid ""
+"Add customizable pagination to WordPress website. Split long content to "
+"multiple pages for better navigation."
+msgstr ""
+"Pridajte prispôsobiteľnú navigáciu na viaceré strany do webovej stránky "
+"WordPress. Rozdelte dlhý obsah na viacero stránok pre lepšiu navigáciu."
+
+#. AI-generated
+#: bws_menu/product_list.php:178
+msgid ""
+"Generate PDF files and print WordPress posts/pages. Customize document "
+"header/footer styles and appearance."
+msgstr ""
+"Generujte PDF súbory a tlačte príspevky/stránky WordPress. Prispôsobte štýl "
+"a vzhľad hlavičiek a pätičiek dokumentov."
+
+#. AI-generated
+#: bws_menu/product_list.php:188
+msgid ""
+"Add extra fields to default WordPress user profile. The easiest way to "
+"create and manage additional custom values."
+msgstr ""
+"Pridajte dodatočné polia do predvoleného profilu používateľa WordPress. "
+"Najjednoduchšie zpôsobenie vytvárania a správy dodatočných vlastností."
+
+#. AI-generated
+#: bws_menu/product_list.php:198
+msgid ""
+"Add customizable quotes and tips blocks to WordPress posts, pages and "
+"widgets."
+msgstr ""
+"Pridajte prispôsobiteľné bloky citátov a tipov do príspevkov, stránok a "
+"widgetov WordPress."
+
+#. AI-generated
+#: bws_menu/product_list.php:205
+msgid ""
+"Automatically check and update WordPress website core with all installed "
+"plugins and themes to the latest versions."
+msgstr ""
+"Automaticky skontrolujte a aktualizujte jadro WordPressu spolu s všetkými "
+"nainštalovanými pluginami a tématmi na najnovšie verzie."
+
+#. AI-generated
+#: bws_menu/product_list.php:215
+msgid ""
+"Powerful user role management plugin for WordPress website. Create, edit, "
+"copy, and delete user roles."
+msgstr ""
+"Vládajte rolom používateľov na webovej stránke WordPress. Vytvorte, upravte,"
+" skopírujte a vymažte role používateľov."
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:32
+msgid "Misc"
+msgstr "Rôzne"
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:54
+msgid "Drop-down list (flag + title)"
+msgstr "Rozbaľovacia zoznam (právo + názov)"
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:55
+msgid "Drop-down list (title)"
+msgstr "Rozbaľovacia zoznam (názov)"
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:56
+msgid "Drop-down list (flag)"
+msgstr "Rozbaľovacia zoznam (právo)"
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:57
+msgid "List (flag + title)"
+msgstr "Zoznam (právo + názov)"
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:58
+msgid "List (title)"
+msgstr "Zoznam (názov)"
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:59
+msgid "List (short title)"
+msgstr "Zoznam (krátky názov)"
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:60 includes/table.php:58
+msgid "Flag"
+msgstr "Právo"
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:61
+msgid "Google Auto Translate (drop-down only)"
+msgstr "Google Automatický preklad (iba rozbaľovacia zoznam)"
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:62
+msgid "Google Auto Translate (horizontal)"
+msgstr "Google Automatický preklad (vodorovný)"
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:63
+msgid "Google Auto Translate (vertical)"
+msgstr "Google Automatický preklad (smer zhora nadol)"
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:110 includes/table.php:426
+msgid "Settings saved."
+msgstr "Nastavenia uložené."
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:122
+msgid "Multilanguage Settings"
+msgstr "Nastavenia viacrozvojovosti"
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:127
+msgid "Google Auto Translate"
+msgstr "Automatický preklad Google"
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:129
+msgid ""
+"Enable to activate webpages auto translate. When google auto translate is "
+"enabled, a Google language switcher is displayed on the page allowing "
+"visitors to translate the page content automatically."
+msgstr ""
+"Povolenie aktivuje automatický preklad webových stránok. Ak je povolený "
+"automatický preklad Google, zobrazí sa na stránke prepínač jazyka Google, "
+"ktorým návštevníci môžu automaticky preložiť obsah stránky."
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:133
+msgid "Default Language Switcher Type (for shortcode only)"
+msgstr "Predvolený typ prepínača jazyka (iba pre krátky kód)"
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:150
+msgid "Switch Language Automatically"
+msgstr "Prepnúť jazyk automaticky"
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:152
+msgid ""
+"Enable to identify user IP and switch website language automatically based "
+"on the location."
+msgstr ""
+"Povolenie umožní identifikovať IP adresu používateľa a automaticky prepniť "
+"jazyk webu na základe umiestnenia."
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:156
+msgid "Slug Position in the URL"
+msgstr "Poloha slugu v URL"
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:181
+msgid "Before"
+msgstr "Pred"
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:197
+msgid "After"
+msgstr "Po"
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:208
+msgid "Permalink Translation"
+msgstr "Preklad trvalých odkazov"
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:210
+msgid ""
+"Enable to translate pages, posts, and custom posts slugs in different "
+"languages."
+msgstr ""
+"Povolenie prekladu stránok, príspevkov a vlastných typov príspevkov v "
+"rôznych jazykoch."
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:220
+msgid "Default Language Slug"
+msgstr "Predvolený jazykový slug"
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:222
+msgid "Enable to show default language slug in the URL."
+msgstr "Povolenie zobrazenia predvoleného jazykového slugu v URL."
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:226
+msgid "WordPress Language"
+msgstr "Jazyk WordPress"
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:228
+msgid ""
+"Enable to switch WordPress language automatically when the language is "
+"changed in the front-end. Installed WordPress language packs are required. "
+"To install a new language simply go to the Settings > General and choose it "
+"in the Site Language option."
+msgstr ""
+"Povolenie automatického prepnutia jazyka WordPress, keď sa jazyk zmení na "
+"predajnom mieste. Sú potrebné nainštalované balíčky jazykových packov "
+"WordPress. Na inštaláciu nového jazyka sa jednoducho presuňte do Nastavenia "
+"> Všeobecné a vyberte ho v možnosti Jazyk stránky."
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:232
+msgid "Open Graph Markup"
+msgstr "Otvorený grafický markup"
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:238
+#, php-format
+msgid "Enable to add the ability to translate %s."
+msgstr "Povolenie pridania schopnosti prekladu %s."
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:239
+msgid "open graph meta tags"
+msgstr "meta tagy otvoreného grafu"
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:242
+#, php-format
+msgid ""
+"This option automatically adds metadata for each language in the %s section."
+" Facebook and other social networks use this data when your pages are "
+"shared."
+msgstr ""
+"Táto možnosť automaticky pridáva metadáta pre každý jazyk v sekcií %s. "
+"Facebook a iné sociálne siete používajú tieto údaje, keď sa vaše stránky "
+"zdieľajú."
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:250
+msgid "Hreflang Attribute"
+msgstr "Atribút hreflang"
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:252
+#, php-format
+msgid ""
+"Enable to add hreflang attribute used by search engines and display the "
+"correct language or regional URL in search results. This option inserts "
+"automatically the respective link for each language within the %s section."
+msgstr ""
+"Povolenie pridá atribút hreflang, ktorý je používaný vyhľadávačmi a "
+"zobrazuje správnu jazykovú alebo regionálnu URL v výsledkoch vyhľadávania. "
+"Táto možnosť automaticky vloží odpovedajúci odkaz pre každý jazyk v sekcii "
+"%s."
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:256
+msgid "Translate Menu"
+msgstr "Preklad menu"
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:258
+#, php-format
+msgid ""
+"Enable to translation for the created menu on the page %s (only Pages, "
+"Posts, Categories, only if a translation has been made for the corresponding"
+" objects)"
+msgstr ""
+"Povolenie prekladu vytvoreného menu na stránke %s (iba Stránky, Príspevky, "
+"Kategórie, iba ak bol prepojený objekt preložený)."
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:258
+msgid "Menus"
+msgstr "Menú"
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:263
+msgid "Translation Saving Mode for Classic Editor"
+msgstr "Režim uloženia prekladu pre klasický editor"
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:268 js/editor_blocks.js:5347
+#: js/editor_blocks.js:6023 js/editor_blocks.js:6035 js/editor_blocks.js:6047
+msgid "Auto"
+msgstr "Automaticky"
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:268
+msgid ""
+"If this option is selected, there may be a problem with custom post types."
+msgstr ""
+"Ak je táto možnosť vybraná, môže byť problém s vlastnými typmi príspevkov."
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:273
+msgid "Manual (Save Changes button)"
+msgstr "Manuálne (tlačidlo Uložiť zmeny)"
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:276
+msgid ""
+"Enable Manual mode if you have some problems with translations saving using "
+"Auto mode."
+msgstr ""
+"Povolte manuálny režim, ak máte problémy s uložením prekladov v automatickom"
+" režime."
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:281
+msgid "Default Search by"
+msgstr "Predvolené vyhľadávanie podľa"
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:285
+msgid "Current language"
+msgstr "Aktuálny jazyk"
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:289
+msgid "All active languages"
+msgstr "Všetky aktívne jazyky"
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:295
+msgid "Enable translate for"
+msgstr "Povoliť preklad pre"
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:336
+msgid "Import Database"
+msgstr "Importovať databázu"
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:340
+#, php-format
+msgid ""
+"This option is common to all subdomains.%sWe recommend you do not change "
+"this option without the consent of the administrator of your network."
+msgstr ""
+"Táto možnosť je spoločná pre všetky poddomény.%sOdporúčame vám, aby ste túto"
+" možnosť nezmenili bez súhlasu správcu vašej siete."
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:342
+#, php-format
+msgid "Please upload the files manually using the following link %s."
+msgstr "Prosím nahrajte súbory ručne pomocou nasledujúceho odkazu %s."
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:347
+msgid "Import Now"
+msgstr "Importovať teraz"
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:350
+msgid ""
+"Receive an information about each IP address, and to which country it "
+"belongs to."
+msgstr "Dostaňte informácie o každej IP adrese a ktorému krajinám patrí."
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:353
+msgid "Follow this instruction to download or update the country table"
+msgstr ""
+"Postupujte podľa týchto pokynov na stiahnutie alebo aktualizáciu tabuľky "
+"krajín"
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:353
+msgid "How to import or update the Country Table"
+msgstr "Ako importovať alebo aktualizovať tabuľku krajín"
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:388
+msgid "Language Switcher"
+msgstr "Prepínač jazykov"
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:391
+msgid "Add \"Multilanguage Switcher\" to a widget."
+msgstr "Pridajte \"Multilanguage Switcher\" do widgetu."
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:391
+msgid "Navigate to Widgets"
+msgstr "Prejdite na Widgety"
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:392
+msgid "Add \"Multilanguage Switcher\" to a menu."
+msgstr "Pridajte \"Multilanguage Switcher\" do ponuky."
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:392
+msgid "Navigate to Menus"
+msgstr "Prejdite na Ponuky"
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:393
+msgid ""
+"Add a language switcher to your posts, pages or custom post types by using "
+"the following shortcode:"
+msgstr ""
+"Pridajte prepínač jazykov do príspevkov, stránok alebo vlastných typov "
+"príspevkov pomocou nasledujúceho shortcodu:"
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:395
+msgid ""
+"Add a language switcher to PHP template files by using the following code"
+msgstr ""
+"Pridajte prepínač jazykov do PHP šablónových súborov pomocou nasledujúceho "
+"kódu"
+
+#. AI-generated
+#: includes/class-mltlngg-settings.php:411
+msgid "Please enable JavaScript in your browser."
+msgstr "Prosím, povolenie JavaScript v vašom prehliadači."
+
+#. AI-generated
+#: includes/table.php:24
+msgid "language"
+msgstr "jazyk"
+
+#. AI-generated
+#: includes/table.php:25
+msgid "languages"
+msgstr "jazyky"
+
+#. AI-generated
+#: includes/table.php:56 includes/table.php:441 js/editor_blocks.js:9195
+#: js/editor_blocks.js:22040 js/editor_blocks.js:22047
+#: js/editor_blocks.js:22844 js/editor_blocks.js:22938
+#: js/editor_blocks.js:23772 js/editor_blocks.js:23980
+#: js/editor_blocks.js:24104 js/editor_blocks.js:25318
+#: js/editor_blocks.js:25323 js/editor_blocks.js:25328
+#: js/editor_blocks.js:26199 js/editor_blocks.js:26360
+#: js/editor_blocks.js:26677 js/editor_blocks.js:26703
+#: js/editor_blocks.js:26784 js/editor_blocks.js:26917
+#: js/editor_blocks.js:26922 js/editor_blocks.js:26927
+#: js/editor_blocks.js:27179 js/editor_blocks.js:27878
+#: js/editor_blocks.js:27957
+msgid "Title"
+msgstr "Názov"
+
+#. AI-generated
+#: includes/table.php:57 includes/table.php:493
+msgid "URL Slug"
+msgstr "URL slug"
+
+#. AI-generated
+#: includes/table.php:59 includes/table.php:479
+msgid "Order"
+msgstr "Poradie"
+
+#. AI-generated
+#: includes/table.php:88 includes/table.php:447 includes/table.php:457
+#: js/editor_blocks.js:2359 js/editor_blocks.js:5304 js/editor_blocks.js:5334
+#: js/editor_blocks.js:5346 js/editor_blocks.js:5507 js/editor_blocks.js:5518
+#: js/editor_blocks.js:5896 js/editor_blocks.js:5926 js/editor_blocks.js:5956
+#: js/editor_blocks.js:5986 js/editor_blocks.js:5998 js/editor_blocks.js:6010
+#: js/editor_blocks.js:6022 js/editor_blocks.js:6034 js/editor_blocks.js:6046
+#: js/editor_blocks.js:17790 js/editor_blocks.js:23806
+msgid "Default"
+msgstr "Predvolené"
+
+#. AI-generated
+#: includes/table.php:93 js/editor_blocks.js:5018
+msgid "Edit"
+msgstr "Upraviť"
+
+#. AI-generated
+#: includes/table.php:100 includes/table.php:114 includes/table.php:125
+msgid "Enable"
+msgstr "Povoliť"
+
+#. AI-generated
+#: includes/table.php:102 includes/table.php:115 includes/table.php:120
+msgid "Disable"
+msgstr "Zakázať"
+
+#. AI-generated
+#: includes/table.php:104 includes/table.php:116 includes/table.php:121
+#: includes/table.php:126 js/editor_blocks.js:15855
+msgid "Delete"
+msgstr "Zmazať"
+
+#. AI-generated
+#: includes/table.php:271 includes/table.php:546
+msgid "Languages"
+msgstr "Jazyky"
+
+#. AI-generated
+#: includes/table.php:317
+msgid "Language added"
+msgstr "Jazyk pridaný"
+
+#. AI-generated
+#: includes/table.php:319
+msgid "Incorrect language data."
+msgstr "Nesprávne jazykové dáta."
+
+#. AI-generated
+#: includes/table.php:388
+#, php-format
+msgid "Error: File size > %s."
+msgstr "Chyba: Veľkosť súboru > %s."
+
+#. AI-generated
+#: includes/table.php:390
+msgid "Error: Invalid file type."
+msgstr "Chyba: Neplatný typ súboru."
+
+#. AI-generated
+#: includes/table.php:402
+msgid "Error: Failed to move file."
+msgstr "Chyba: Nepodarilo sa presunúť súbor."
+
+#. AI-generated
+#: includes/table.php:405
+#, php-format
+msgid "Error: Image width and height should not exceed %s."
+msgstr "Chyba: Šírka a výška obrázku nemajú prekročiť %s."
+
+#. AI-generated
+#: includes/table.php:409
+msgid "Uploading Error: Check image properties."
+msgstr "Chyba pri nahrávaní: Skontrolujte vlastnosti obrázku."
+
+#. AI-generated
+#: includes/table.php:430
+msgid "Edit Language"
+msgstr "Upraviť jazyk"
+
+#. AI-generated
+#: includes/table.php:449
+msgid "Enable to use it as a default language."
+msgstr "Povolenie na použitie ako predvolený jazyk."
+
+#. AI-generated
+#: includes/table.php:453
+msgid "Flag Image"
+msgstr "Obrázok vlajky"
+
+#. AI-generated
+#: includes/table.php:460 js/editor_blocks.js:5352 js/editor_blocks.js:6028
+#: js/editor_blocks.js:6040 js/editor_blocks.js:6052
+msgid "Custom"
+msgstr "Vlastné"
+
+#. AI-generated
+#: includes/table.php:467
+msgid "Current flag"
+msgstr "Aktuálny príznak"
+
+#. AI-generated
+#: includes/table.php:475
+#, php-format
+msgid ""
+"Upload image of %1$s maximum dimensions in JPG, JPEG or PNG formats (maximum"
+" file size - %2$s)."
+msgstr ""
+"Nahrajte obrázok s maximálnymi rozmermi %1$s vo formátoch JPG, JPEG alebo "
+"PNG (maximálna veľkosť súboru - %2$s)."
+
+#. AI-generated
+#: includes/table.php:519
+msgid "Site Title"
+msgstr "Názov webu"
+
+#. AI-generated
+#: includes/table.php:525
+msgid "Tagline"
+msgstr "Štítek"
+
+#. AI-generated
+#: includes/table.php:540
+msgid "Save changes"
+msgstr "Uložiť zmeny"
+
+#. AI-generated
+#: includes/table.php:557
+msgid "You have the same order for two or more languages."
+msgstr "Máte rovnakú poradie pre dve alebo viac jazykov."
+
+#. AI-generated
+#: includes/table.php:601 js/editor_blocks.js:11225
+msgid "Disabled"
+msgstr "Zakázané"
+
+#. AI-generated
+#: includes/table.php:647
+msgctxt "plural"
+msgid "enabled"
+msgstr "povolené"
+
+#. AI-generated
+#: includes/table.php:647
+msgctxt "singular"
+msgid "enabled"
+msgstr "povolené"
+
+#. AI-generated
+#: includes/table.php:664
+msgctxt "plural"
+msgid "disabled"
+msgstr "zakázané"
+
+#. AI-generated
+#: includes/table.php:664
+msgctxt "singular"
+msgid "disabled"
+msgstr "zakázané"
+
+#. AI-generated
+#: includes/table.php:680
+msgctxt "plural"
+msgid "deleted"
+msgstr "vymazané"
+
+#. AI-generated
+#: includes/table.php:680
+msgctxt "singular"
+msgid "deleted"
+msgstr "vymazané"
+
+#. AI-generated
+#: includes/table.php:684
+msgid "Unknown action"
+msgstr "Neznámá akcia"
+
+#. AI-generated
+#: includes/table.php:708
+msgid "Choose a language"
+msgstr "Zvoľte jazyk"
+
+#. AI-generated
+#: includes/table.php:712
+msgid "Choose language from list below"
+msgstr "Zvoľte jazyk zo zoznamu nižšie"
+
+#. AI-generated
+#: includes/table.php:730
+#, php-format
+msgid ""
+"In order to add a language that is not in the list use %1$s the instruction."
+" %2$s"
+msgstr ""
+"Aby ste pridali jazyk, ktorý nie je v zozname, použite %1$s pokyny. %2$s"
+
+#. AI-generated
+#: includes/table.php:738 js/gutenberg-script.js:150
+msgid "Add Language"
+msgstr "Pridať jazyk"
+
+#. AI-generated
+#: js/editor_blocks.js:899 js/editor_blocks.js:13382 js/editor_blocks.js:24602
+#: js/editor_blocks.js:24982 js/editor_blocks.js:25390
+#: js/editor_blocks.js:25395 js/editor_blocks.js:25400
+#: js/editor_blocks.js:25780 js/editor_blocks.js:27199
+msgid "Button text"
+msgstr "Text tlačidla"
+
+#. AI-generated
+#: js/editor_blocks.js:1288
+msgid "Facebook"
+msgstr "Facebook"
+
+#. AI-generated
+#: js/editor_blocks.js:1292
+msgid "Twitter"
+msgstr "Twitter"
+
+#. AI-generated
+#: js/editor_blocks.js:1296
+msgid "Instagram"
+msgstr "Instagram"
+
+#. AI-generated
+#: js/editor_blocks.js:1300
+msgid "Pinterest"
+msgstr "Pinterest"
+
+#. AI-generated
+#: js/editor_blocks.js:1304
+msgid "LinkedIn"
+msgstr "LinkedIn"
+
+#. AI-generated
+#: js/editor_blocks.js:1308
+msgid "YouTube"
+msgstr "YouTube"
+
+#. AI-generated
+#: js/editor_blocks.js:1312
+msgid "Email"
+msgstr "E-mail"
+
+#. AI-generated
+#: js/editor_blocks.js:1714
+msgid ""
+"Description for this block. You can use this space for describing your "
+"block."
+msgstr ""
+"Popis pre tento blok. Túto miestňu môžete použiť na popis vašeho bloku."
+
+#. AI-generated
+#: js/editor_blocks.js:1714
+msgid ""
+"Description for this block. Use this space for describing your block. Any "
+"text will do."
+msgstr ""
+"Popis pre tento blok. Túto miestňu použite na popis vašeho bloku. Akýkoľvek "
+"text bude stačiť."
+
+#. AI-generated
+#: js/editor_blocks.js:2074
+msgid "URL"
+msgstr "URL"
+
+#. AI-generated
+#: js/editor_blocks.js:2077
+msgid "Opens in new tab"
+msgstr "Otvoriť v novom tabu"
+
+#. AI-generated
+#: js/editor_blocks.js:2079 js/editor_blocks.js:6390
+msgid "Nofollow link"
+msgstr "Nofollow odkaz"
+
+#. AI-generated
+#: js/editor_blocks.js:2111
+msgid "Search or type url"
+msgstr "Vyhľadajte alebo zadajte URL"
+
+#. AI-generated
+#: js/editor_blocks.js:2157
+msgid "(current %s: %s)"
+msgstr "(aktuálne %s: %s)"
+
+#. AI-generated
+#: js/editor_blocks.js:2173 js/editor_blocks.js:15906
+msgid "Untitled Color"
+msgstr "Bez názvu farba"
+
+#. AI-generated
+#: js/editor_blocks.js:2206 js/editor_blocks.js:5525 js/editor_blocks.js:6462
+#: js/editor_blocks.js:6866
+msgid "None"
+msgstr "Žiadne"
+
+#. AI-generated
+#: js/editor_blocks.js:2208 js/editor_blocks.js:5509 js/editor_blocks.js:6524
+#: js/editor_blocks.js:15067 js/editor_blocks.js:28417
+#: js/editor_blocks.js:28910
+msgid "Normal"
+msgstr "Normálne"
+
+#. AI-generated
+#: js/editor_blocks.js:2209
+msgid "Multiply"
+msgstr "Násobenie"
+
+#. AI-generated
+#: js/editor_blocks.js:2211
+msgid "Screen"
+msgstr "Obrazovka"
+
+#. AI-generated
+#: js/editor_blocks.js:2212
+msgid "Overlay"
+msgstr "Prekrytie"
+
+#. AI-generated
+#: js/editor_blocks.js:2214
+msgid "Darken"
+msgstr "Ztmavenie"
+
+#. AI-generated
+#: js/editor_blocks.js:2215
+msgid "Lighten"
+msgstr "Zjasnenie"
+
+#. AI-generated
+#: js/editor_blocks.js:2217
+msgid "Color Dodge"
+msgstr "Barvové vybíjenie"
+
+#. AI-generated
+#: js/editor_blocks.js:2218
+msgid "Color Burn"
+msgstr "Barvové spalnenie"
+
+#. AI-generated
+#: js/editor_blocks.js:2220
+msgid "Hard Light"
+msgstr "Ťažké svetlo"
+
+#. AI-generated
+#: js/editor_blocks.js:2221
+msgid "Soft Light"
+msgstr "Mäkké svetlo"
+
+#. AI-generated
+#: js/editor_blocks.js:2223
+msgid "Difference"
+msgstr "Rozdiel"
+
+#. AI-generated
+#: js/editor_blocks.js:2224
+msgid "Exclusion"
+msgstr "Vylúčenie"
+
+#. AI-generated
+#: js/editor_blocks.js:2226
+msgid "Hue"
+msgstr "Hlboť"
+
+#. AI-generated
+#: js/editor_blocks.js:2227
+msgid "Saturation"
+msgstr "Saturácia"
+
+#. AI-generated
+#: js/editor_blocks.js:2229 js/editor_blocks.js:18789
+#: js/editor_blocks.js:18861 js/editor_blocks.js:20945
+#: js/editor_blocks.js:21549 js/editor_blocks.js:22092
+#: js/editor_blocks.js:22116 js/editor_blocks.js:24091
+#: js/editor_blocks.js:27916 js/editor_blocks.js:29412
+msgid "Color"
+msgstr "Farba"
+
+#. AI-generated
+#: js/editor_blocks.js:2230
+msgid "Luminosity"
+msgstr "Luminositať"
+
+#. AI-generated
+#: js/editor_blocks.js:2232
+msgid "Initial"
+msgstr "Požanťč"
+
+#. AI-generated
+#: js/editor_blocks.js:2233
+msgid "Inherit"
+msgstr "Dediče"
+
+#. AI-generated
+#: js/editor_blocks.js:2235
+msgid "Unset"
+msgstr "Zrušiť"
+
+#. AI-generated
+#: js/editor_blocks.js:2240
+msgid "Mix Blend Mode"
+msgstr "Režimie zmesi farieb"
+
+#. AI-generated
+#: js/editor_blocks.js:2241
+msgid "Not supported in all browsers."
+msgstr "Nie je podporovanĕ vo vůsetkĺň prehliadačkách."
+
+#. AI-generated
+#: js/editor_blocks.js:2295
+msgid "preview"
+msgstr "nědzor"
+
+#. AI-generated
+#: js/editor_blocks.js:2327
+msgid "Describe the purpose of the image"
+msgstr "Popište čěl ofotografie"
+
+#. AI-generated
+#: js/editor_blocks.js:2327
+msgid "Leave empty if the image is purely decorative."
+msgstr "Nechajte prazdne, ak je obrázok len dekoratívny."
+
+#. AI-generated
+#: js/editor_blocks.js:2329
+msgid "Alt Text (Alternative Text)"
+msgstr "Náhradný text (Alt Text)"
+
+#. AI-generated
+#: js/editor_blocks.js:2363 js/editor_blocks.js:20480
+msgid "Square"
+msgstr "Kvader"
+
+#. AI-generated
+#: js/editor_blocks.js:2367
+msgid "Circle"
+msgstr "Kruh"
+
+#. AI-generated
+#: js/editor_blocks.js:2371
+msgid "Blob %s"
+msgstr "Blob %s"
+
+#. AI-generated
+#: js/editor_blocks.js:2377 js/editor_blocks.js:16848
+msgid "Shape"
+msgstr "Tvar"
+
+#. AI-generated
+#: js/editor_blocks.js:2385
+msgid "Flip Shape Horizontally"
+msgstr "Otočiť tvar vodorovne"
+
+#. AI-generated
+#: js/editor_blocks.js:2389
+msgid "Flip Shape Vertically"
+msgstr "Otočiť tvar zvisle"
+
+#. AI-generated
+#: js/editor_blocks.js:2393
+msgid "Stretch Shape Mask"
+msgstr "Rozetniť masku tvaru"
+
+#. AI-generated
+#: js/editor_blocks.js:2461 js/editor_blocks.js:5085 js/editor_blocks.js:5296
+#: js/editor_blocks.js:6021 js/editor_blocks.js:6033 js/editor_blocks.js:6045
+#: js/editor_blocks.js:17124 js/editor_blocks.js:24040
+msgid "Image Size"
+msgstr "Veľkosť obrázku"
+
+#. AI-generated
+#: js/editor_blocks.js:2536 js/editor_blocks.js:17234
+msgid "Column Paddings"
+msgstr "Padding stĺpcov"
+
+#. AI-generated
+#: js/editor_blocks.js:2629
+msgid "Desktop"
+msgstr "Stolný počítač"
+
+#. AI-generated
+#: js/editor_blocks.js:2630
+msgid "Tablet"
+msgstr "Tablet"
+
+#. AI-generated
+#: js/editor_blocks.js:2631
+msgid "Mobile"
+msgstr "Mobil"
+
+#. AI-generated
+#: js/editor_blocks.js:2831 js/editor_blocks.js:3480 js/editor_blocks.js:4525
+#: js/editor_blocks.js:4993 js/editor_blocks.js:5003 js/editor_blocks.js:8901
+#: js/editor_blocks.js:15875 js/editor_blocks.js:15885
+msgid "Reset"
+msgstr "Resetovať"
+
+#. AI-generated
+#: js/editor_blocks.js:3128 js/editor_blocks.js:4750
+msgid "No matches found"
+msgstr "Žiadne zhody nenájdené"
+
+#. AI-generated
+#: js/editor_blocks.js:3271 js/editor_blocks.js:9210
+msgid "Align Left"
+msgstr "Zarovnať vľavo"
+
+#. AI-generated
+#: js/editor_blocks.js:3275 js/editor_blocks.js:3284 js/editor_blocks.js:3298
+#: js/editor_blocks.js:9212
+msgid "Align Center"
+msgstr "Zarovnať na stred"
+
+#. AI-generated
+#: js/editor_blocks.js:3277 js/editor_blocks.js:9214
+msgid "Align Right"
+msgstr "Zarovnať vpravo"
+
+#. AI-generated
+#: js/editor_blocks.js:3280 js/editor_blocks.js:3294
+msgid "Align Top"
+msgstr "Zarovnať hore"
+
+#. AI-generated
+#: js/editor_blocks.js:3288 js/editor_blocks.js:3300
+msgid "Align Bottom"
+msgstr "Zarovnať dole"
+
+#. AI-generated
+#: js/editor_blocks.js:3290
+msgid "Stretch"
+msgstr "Roztelesť"
+
+#. AI-generated
+#: js/editor_blocks.js:3385
+msgid "Font Size"
+msgstr "Veľkosť písma"
+
+#. AI-generated
+#: js/editor_blocks.js:3407
+msgid "System Fonts"
+msgstr "Systémové písma"
+
+#. AI-generated
+#: js/editor_blocks.js:3409
+msgid "Sans-Serif"
+msgstr "Bezdeklinacie"
+
+#. AI-generated
+#: js/editor_blocks.js:3412
+msgid "Serif"
+msgstr "S deklináciami"
+
+#. AI-generated
+#: js/editor_blocks.js:3415
+msgid "Serif Alternative"
+msgstr "Alternatíva s deklináciami"
+
+#. AI-generated
+#: js/editor_blocks.js:3417
+msgid "Monospace"
+msgstr "Monospace"
+
+#. AI-generated
+#: js/editor_blocks.js:3418
+msgid "Google Fonts"
+msgstr "Písma Google"
+
+#. AI-generated
+#: js/editor_blocks.js:3430 js/editor_blocks.js:5470
+msgid "Font Family"
+msgstr "Rod písma"
+
+#. AI-generated
+#: js/editor_blocks.js:3508
+msgid "Column Arrangement"
+msgstr "Rozloženie stĺpcov"
+
+#. AI-generated
+#: js/editor_blocks.js:3717
+msgid "Simple"
+msgstr "Zjednodušené"
+
+#. AI-generated
+#: js/editor_blocks.js:3717 js/editor_blocks.js:4106
+msgid "Advanced"
+msgstr "Pokročilé"
+
+#. AI-generated
+#: js/editor_blocks.js:3750 js/editor_blocks.js:7615 js/editor_blocks.js:17018
+msgid "Spacing"
+msgstr "Odsadenie"
+
+#. AI-generated
+#: js/editor_blocks.js:3893
+msgid "Premium features"
+msgstr "Premiérové funkcie"
+
+#. AI-generated
+#: js/editor_blocks.js:3898 js/editor_blocks.js:3899
+msgid "Upgrade to Premium"
+msgstr "Upgradujte na Premiú"
+
+#. AI-generated
+#: js/editor_blocks.js:3902 js/editor_blocks.js:3903
+msgid "Try Premium Demo"
+msgstr "Vyskúšajte Demó Premií"
+
+#. AI-generated
+#: js/editor_blocks.js:3976
+msgid "Go Premium"
+msgstr "Staňte sa Premiálnym"
+
+#. AI-generated
+#: js/editor_blocks.js:4007
+msgid "No designs found"
+msgstr "Žiadne dizajny nenájdené"
+
+#. AI-generated
+#: js/editor_blocks.js:4096 js/editor_blocks.js:4283 js/editor_blocks.js:28321
+#: js/editor_blocks.js:29626
+msgid "Layout"
+msgstr "Rozloženie"
+
+#. AI-generated
+#: js/editor_blocks.js:4097
+msgid "Layout Tab"
+msgstr "Karta Rozloženie"
+
+#. AI-generated
+#: js/editor_blocks.js:4101 js/editor_blocks.js:4259
+msgid "Style"
+msgstr "Štýl"
+
+#. AI-generated
+#: js/editor_blocks.js:4102
+msgid "Style Tab"
+msgstr "Karta Štýl"
+
+#. AI-generated
+#: js/editor_blocks.js:4107
+msgid "Advanced Tab"
+msgstr "Karta Pokročilé"
+
+#. AI-generated
+#: js/editor_blocks.js:4208 js/editor_blocks.js:4244
+msgid "Edit Style"
+msgstr "Upraviť štýl"
+
+#. AI-generated
+#: js/editor_blocks.js:4251
+msgid "Unlink Style"
+msgstr "Odpojiť štýl"
+
+#. AI-generated
+#: js/editor_blocks.js:4411 js/editor_blocks.js:4415 js/editor_blocks.js:4419
+#: js/editor_blocks.js:4423 js/editor_blocks.js:4427 js/editor_blocks.js:4431
+#: js/editor_blocks.js:4435 js/editor_blocks.js:4439 js/editor_blocks.js:4443
+#: js/editor_blocks.js:4447 js/editor_blocks.js:4451 js/editor_blocks.js:4455
+#: js/editor_blocks.js:9169 js/editor_blocks.js:9173 js/editor_blocks.js:9177
+#: js/editor_blocks.js:9181 js/editor_blocks.js:9185 js/editor_blocks.js:9189
+#: js/editor_blocks.js:20223 js/editor_blocks.js:20230
+#: js/editor_blocks.js:23723 js/editor_blocks.js:23738
+#: js/editor_blocks.js:27816 js/editor_blocks.js:27820
+#: js/editor_blocks.js:28307 js/editor_blocks.js:28867
+#: js/editor_blocks.js:28872
+msgctxt "Nth Title"
+msgid "%s %d"
+msgstr "%s %d"
+
+#. AI-generated
+#: js/editor_blocks.js:4411 js/editor_blocks.js:4415 js/editor_blocks.js:4419
+#: js/editor_blocks.js:4423
+msgid "Wave"
+msgstr "Vlna"
+
+#. AI-generated
+#: js/editor_blocks.js:4413
+msgid "Straight"
+msgstr "Priamka"
+
+#. AI-generated
+#: js/editor_blocks.js:4427 js/editor_blocks.js:4431
+msgid "Slant"
+msgstr "Sklon"
+
+#. AI-generated
+#: js/editor_blocks.js:4435 js/editor_blocks.js:4439 js/editor_blocks.js:4443
+msgid "Curve"
+msgstr "Krivka"
+
+#. AI-generated
+#: js/editor_blocks.js:4447 js/editor_blocks.js:4451 js/editor_blocks.js:4455
+msgid "Rounded"
+msgstr "Zaoblené"
+
+#. AI-generated
+#: js/editor_blocks.js:4528 js/editor_blocks.js:6585 js/editor_blocks.js:7060
+#: js/editor_blocks.js:20934 js/editor_blocks.js:22833
+#: js/editor_blocks.js:22897 js/editor_blocks.js:26666
+#: js/editor_blocks.js:26684 js/editor_blocks.js:29355
+#: js/editor_blocks.js:29358
+msgid "Icon"
+msgstr "Ikona"
+
+#. AI-generated
+#: js/editor_blocks.js:4710
+msgid "Type to search icon"
+msgstr "Typ na vyhľadanie ikony"
+
+#. AI-generated
+#: js/editor_blocks.js:4717
+msgid "Icon Settings"
+msgstr "Nastavenia ikony"
+
+#. AI-generated
+#: js/editor_blocks.js:4737
+msgid "Upload SVG"
+msgstr "Nahrať SVG"
+
+#. AI-generated
+#: js/editor_blocks.js:4741
+msgid "Clear icon"
+msgstr "Vymazať ikonu"
+
+#. AI-generated
+#: js/editor_blocks.js:4753
+msgid "Drop your SVG here"
+msgstr "Použite svoj SVG sem"
+
+#. AI-generated
+#: js/editor_blocks.js:4770 js/editor_blocks.js:9227 js/editor_blocks.js:20997
+#: js/editor_blocks.js:22068 js/editor_blocks.js:22935
+#: js/editor_blocks.js:22964 js/editor_blocks.js:22988
+#: js/editor_blocks.js:23009 js/editor_blocks.js:24101
+#: js/editor_blocks.js:24134 js/editor_blocks.js:24168
+#: js/editor_blocks.js:24225 js/editor_blocks.js:24260
+#: js/editor_blocks.js:26223 js/editor_blocks.js:26247
+#: js/editor_blocks.js:26293 js/editor_blocks.js:26339
+#: js/editor_blocks.js:26700 js/editor_blocks.js:26735
+#: js/editor_blocks.js:27954 js/editor_blocks.js:27991
+#: js/editor_blocks.js:28024
+msgid "Align"
+msgstr "Zarovnanie"
+
+#. AI-generated
+#: js/editor_blocks.js:4807
+msgid "Selected color"
+msgstr "Vybraná farba"
+
+#. AI-generated
+#: js/editor_blocks.js:4840
+msgid "Selected image"
+msgstr "Vybrané obrázok"
+
+#. AI-generated
+#: js/editor_blocks.js:5007 js/editor_blocks.js:15859
+#: js/editor_blocks.js:15889
+msgid "Cancel"
+msgstr "Zrušiť"
+
+#. AI-generated
+#: js/editor_blocks.js:5056 js/editor_blocks.js:5285 js/editor_blocks.js:23958
+#: js/editor_blocks.js:28862 js/editor_blocks.js:28867
+#: js/editor_blocks.js:28872
+msgid "Image"
+msgstr "Obrázok"
+
+#. AI-generated
+#: js/editor_blocks.js:5092 js/editor_blocks.js:5104 js/editor_blocks.js:5112
+#: js/editor_blocks.js:24051
+msgid "Image Width"
+msgstr "Šírka obrázku"
+
+#. AI-generated
+#: js/editor_blocks.js:5120 js/editor_blocks.js:5125 js/editor_blocks.js:5130
+msgid "Force square image"
+msgstr "Vynútiť štvorec obrázku"
+
+#. AI-generated
+#: js/editor_blocks.js:5135 js/editor_blocks.js:6531 js/editor_blocks.js:16823
+#: js/editor_blocks.js:20896 js/editor_blocks.js:21504
+#: js/editor_blocks.js:21983 js/editor_blocks.js:22756
+#: js/editor_blocks.js:22800 js/editor_blocks.js:23782
+#: js/editor_blocks.js:23925 js/editor_blocks.js:29012
+#: js/editor_blocks.js:29760
+msgid "Border Radius"
+msgstr "Radiant okraja"
+
+#. AI-generated
+#: js/editor_blocks.js:5144 js/editor_blocks.js:7142 js/editor_blocks.js:20907
+#: js/editor_blocks.js:21515 js/editor_blocks.js:21998
+#: js/editor_blocks.js:22811 js/editor_blocks.js:23793
+#: js/editor_blocks.js:23936 js/editor_blocks.js:29023
+#: js/editor_blocks.js:29771
+msgid "Shadow / Outline"
+msgstr "Stín / Obrys"
+
+#. AI-generated
+#: js/editor_blocks.js:5153
+msgid "Blend Mode"
+msgstr "Režim zlúčenia"
+
+#. AI-generated
+#: js/editor_blocks.js:5303
+msgid "Background Image Position"
+msgstr "Poloha pozadievého obrázka"
+
+#. AI-generated
+#: js/editor_blocks.js:5305 js/editor_blocks.js:5897 js/editor_blocks.js:5927
+#: js/editor_blocks.js:5957
+msgid "Top Left"
+msgstr "Vľavo hore"
+
+#. AI-generated
+#: js/editor_blocks.js:5308 js/editor_blocks.js:5900 js/editor_blocks.js:5930
+#: js/editor_blocks.js:5960
+msgid "Top Center"
+msgstr "Uprostred hore"
+
+#. AI-generated
+#: js/editor_blocks.js:5311 js/editor_blocks.js:5903 js/editor_blocks.js:5933
+#: js/editor_blocks.js:5963
+msgid "Top Right"
+msgstr "Vpravo hore"
+
+#. AI-generated
+#: js/editor_blocks.js:5314 js/editor_blocks.js:5906 js/editor_blocks.js:5936
+#: js/editor_blocks.js:5966
+msgid "Center Left"
+msgstr "Vlavo uprostred"
+
+#. AI-generated
+#: js/editor_blocks.js:5317 js/editor_blocks.js:5909 js/editor_blocks.js:5939
+#: js/editor_blocks.js:5969
+msgid "Center Center"
+msgstr "Uprostred"
+
+#. AI-generated
+#: js/editor_blocks.js:5320 js/editor_blocks.js:5912 js/editor_blocks.js:5942
+#: js/editor_blocks.js:5972
+msgid "Center Right"
+msgstr "Vpravo uprostred"
+
+#. AI-generated
+#: js/editor_blocks.js:5323 js/editor_blocks.js:5915 js/editor_blocks.js:5945
+#: js/editor_blocks.js:5975
+msgid "Bottom Left"
+msgstr "Vlavo dole"
+
+#. AI-generated
+#: js/editor_blocks.js:5326 js/editor_blocks.js:5918 js/editor_blocks.js:5948
+#: js/editor_blocks.js:5978
+msgid "Bottom Center"
+msgstr "Dole uprostred"
+
+#. AI-generated
+#: js/editor_blocks.js:5328 js/editor_blocks.js:5920 js/editor_blocks.js:5950
+#: js/editor_blocks.js:5980
+msgid "Bottom Right"
+msgstr "Vpravo dole"
+
+#. AI-generated
+#: js/editor_blocks.js:5333
+msgid "Background Image Repeat"
+msgstr "Opakovanie pozadievého obrázku"
+
+#. AI-generated
+#: js/editor_blocks.js:5335 js/editor_blocks.js:5987 js/editor_blocks.js:5999
+#: js/editor_blocks.js:6011
+msgid "No-Repeat"
+msgstr "Bez opakovania"
+
+#. AI-generated
+#: js/editor_blocks.js:5337 js/editor_blocks.js:5989 js/editor_blocks.js:6001
+#: js/editor_blocks.js:6013
+msgid "Repeat"
+msgstr "Opakovať"
+
+#. AI-generated
+#: js/editor_blocks.js:5338 js/editor_blocks.js:5990 js/editor_blocks.js:6002
+#: js/editor_blocks.js:6014
+msgid "Repeat-X"
+msgstr "Opakovať-X"
+
+#. AI-generated
+#: js/editor_blocks.js:5340 js/editor_blocks.js:5992 js/editor_blocks.js:6004
+#: js/editor_blocks.js:6016
+msgid "Repeat-Y"
+msgstr "Opakovať-Y"
+
+#. AI-generated
+#: js/editor_blocks.js:5345
+msgid "Background Image Size"
+msgstr "Veľkosť pozadievkej obrázku"
+
+#. AI-generated
+#: js/editor_blocks.js:5349 js/editor_blocks.js:6025 js/editor_blocks.js:6037
+#: js/editor_blocks.js:6049
+msgid "Cover"
+msgstr "Prekrytie"
+
+#. AI-generated
+#: js/editor_blocks.js:5350 js/editor_blocks.js:6026 js/editor_blocks.js:6038
+#: js/editor_blocks.js:6050
+msgid "Contain"
+msgstr "Obsaď"
+
+#. AI-generated
+#: js/editor_blocks.js:5357 js/editor_blocks.js:6057 js/editor_blocks.js:6067
+#: js/editor_blocks.js:6077
+msgid "Custom Size"
+msgstr "Vlastná veľkosť"
+
+#. AI-generated
+#: js/editor_blocks.js:5475 js/editor_blocks.js:5485 js/editor_blocks.js:5492
+#: js/editor_blocks.js:5584 js/editor_blocks.js:5594 js/editor_blocks.js:5601
+#: js/editor_blocks.js:20951 js/editor_blocks.js:21543
+#: js/editor_blocks.js:22080 js/editor_blocks.js:22103
+msgid "Size"
+msgstr "Veľkosť"
+
+#. AI-generated
+#: js/editor_blocks.js:5499
+msgid "Weight"
+msgstr "Ťažkať"
+
+#. AI-generated
+#: js/editor_blocks.js:5510
+msgid "Bold"
+msgstr "Tučné"
+
+#. AI-generated
+#: js/editor_blocks.js:5517 js/editor_blocks.js:16908
+msgid "Transform"
+msgstr "Transformácia"
+
+#. AI-generated
+#: js/editor_blocks.js:5519
+msgid "Uppercase"
+msgstr "Veľké písmená"
+
+#. AI-generated
+#: js/editor_blocks.js:5522
+msgid "Lowercase"
+msgstr "Malé písmená"
+
+#. AI-generated
+#: js/editor_blocks.js:5524
+msgid "Capitalize"
+msgstr "Zväčšené písmeno"
+
+#. AI-generated
+#: js/editor_blocks.js:5532 js/editor_blocks.js:5546 js/editor_blocks.js:5560
+msgid "Line-Height"
+msgstr "Výška riadku"
+
+#. AI-generated
+#: js/editor_blocks.js:5574
+msgid "Letter Spacing"
+msgstr "Medzera medzi písmenami"
+
+#. AI-generated
+#: js/editor_blocks.js:5610 js/editor_blocks.js:16888
+msgid "Typography"
+msgstr "Typografia"
+
+#. AI-generated
+#: js/editor_blocks.js:5777 js/editor_blocks.js:6425 js/editor_blocks.js:7090
+#: js/editor_blocks.js:7112
+msgid "Single"
+msgstr "Jednoduchý"
+
+#. AI-generated
+#: js/editor_blocks.js:5778 js/editor_blocks.js:6426 js/editor_blocks.js:7093
+#: js/editor_blocks.js:7115
+msgid "Gradient"
+msgstr "Gradient"
+
+#. AI-generated
+#: js/editor_blocks.js:5784 js/editor_blocks.js:5798 js/editor_blocks.js:6432
+#: js/editor_blocks.js:6436 js/editor_blocks.js:6489 js/editor_blocks.js:6494
+msgctxt "Panel title"
+msgid "%s #%d"
+msgstr "%s #%d"
+
+#. AI-generated
+#: js/editor_blocks.js:5788 js/editor_blocks.js:17084
+msgid "Background Color Opacity"
+msgstr "Prehľadnosť farby pozadia"
+
+#. AI-generated
+#: js/editor_blocks.js:5802
+msgid "Adv. Gradient Color Settings"
+msgstr "Rozšírené nastavenie farie gradientu"
+
+#. AI-generated
+#: js/editor_blocks.js:5806 js/editor_blocks.js:6440 js/editor_blocks.js:6498
+msgid "Gradient Direction (degrees)"
+msgstr "Smernica gradientu (stupne)"
+
+#. AI-generated
+#: js/editor_blocks.js:5816 js/editor_blocks.js:5826
+msgid "Color %d Location"
+msgstr "Poloha farby %d"
+
+#. AI-generated
+#: js/editor_blocks.js:5836
+msgid "Background Gradient Blend Mode"
+msgstr "Zlúčenie gradientu pozadia"
+
+#. AI-generated
+#: js/editor_blocks.js:5841 js/editor_blocks.js:5851 js/editor_blocks.js:5861
+msgid "Background Image or Video"
+msgstr "Obrázok alebo video pozadia"
+
+#. AI-generated
+#: js/editor_blocks.js:5841 js/editor_blocks.js:5851 js/editor_blocks.js:5861
+msgid "Background Image"
+msgstr "Obrázok pozadia"
+
+#. AI-generated
+#: js/editor_blocks.js:5842 js/editor_blocks.js:5852 js/editor_blocks.js:5862
+#: js/editor_blocks.js:21408
+msgid "Use .mp4 format for videos"
+msgstr "Použite formát .mp4 pre videá"
+
+#. AI-generated
+#: js/editor_blocks.js:5871 js/editor_blocks.js:17089
+msgid "Background Media Tint Strength"
+msgstr "Intenzita odstínu pozadievého médiu"
+
+#. AI-generated
+#: js/editor_blocks.js:5886 js/editor_blocks.js:17099
+msgid "Fixed Background"
+msgstr "Statické pozadie"
+
+#. AI-generated
+#: js/editor_blocks.js:5891
+msgid "Adv. Background Image Settings"
+msgstr "Rozšírené nastavenie obrázku pozadia"
+
+#. AI-generated
+#: js/editor_blocks.js:5895 js/editor_blocks.js:5925 js/editor_blocks.js:5955
+#: js/editor_blocks.js:17114
+msgid "Image Position"
+msgstr "Pozícia obrázku"
+
+#. AI-generated
+#: js/editor_blocks.js:5985 js/editor_blocks.js:5997 js/editor_blocks.js:6009
+#: js/editor_blocks.js:17119
+msgid "Image Repeat"
+msgstr "Opakovanie obrázku"
+
+#. AI-generated
+#: js/editor_blocks.js:6087 js/editor_blocks.js:17129
+msgid "Image Blend Mode"
+msgstr "Režim zlúčenia obrázku"
+
+#. AI-generated
+#: js/editor_blocks.js:6126
+msgid "Background Color Type"
+msgstr "Typ pozadové farby"
+
+#. AI-generated
+#: js/editor_blocks.js:6127
+msgid "Background Color"
+msgstr "Pozadová farba"
+
+#. AI-generated
+#: js/editor_blocks.js:6381
+msgid "Link / URL"
+msgstr "Odkaz / URL"
+
+#. AI-generated
+#: js/editor_blocks.js:6386 js/editor_blocks.js:7465
+msgid "Open link in new tab"
+msgstr "Otvoriť odkaz v novom záložku"
+
+#. AI-generated
+#: js/editor_blocks.js:6394 js/editor_blocks.js:7064 js/editor_blocks.js:18783
+#: js/editor_blocks.js:18855
+msgid "Design"
+msgstr "Dizajn"
+
+#. AI-generated
+#: js/editor_blocks.js:6397 js/editor_blocks.js:20822
+#: js/editor_blocks.js:21893 js/editor_blocks.js:22688
+#: js/editor_blocks.js:23714 js/editor_blocks.js:28858
+#: js/editor_blocks.js:29617
+msgid "Basic"
+msgstr "Základné"
+
+#. AI-generated
+#: js/editor_blocks.js:6401
+msgid "Ghost"
+msgstr "Duch"
+
+#. AI-generated
+#: js/editor_blocks.js:6405 js/editor_blocks.js:7068 js/editor_blocks.js:20826
+#: js/editor_blocks.js:21897 js/editor_blocks.js:22690
+#: js/editor_blocks.js:27812 js/editor_blocks.js:28301
+#: js/editor_blocks.js:28861 js/editor_blocks.js:29620
+msgid "Plain"
+msgstr "Obyčajný"
+
+#. AI-generated
+#: js/editor_blocks.js:6409
+msgid "Link"
+msgstr "Odkaz"
+
+#. AI-generated
+#: js/editor_blocks.js:6416
+msgid "Use social colors"
+msgstr "Použiť sociálne farby"
+
+#. AI-generated
+#: js/editor_blocks.js:6432 js/editor_blocks.js:6436 js/editor_blocks.js:6489
+#: js/editor_blocks.js:6494
+msgid "Button Color"
+msgstr "Farba tlačidla"
+
+#. AI-generated
+#: js/editor_blocks.js:6450 js/editor_blocks.js:6508 js/editor_blocks.js:15077
+#: js/editor_blocks.js:20991 js/editor_blocks.js:24124
+#: js/editor_blocks.js:24162 js/editor_blocks.js:24205
+#: js/editor_blocks.js:24250 js/editor_blocks.js:27948
+#: js/editor_blocks.js:28497 js/editor_blocks.js:29050
+#: js/editor_blocks.js:29798
+msgid "Text Color"
+msgstr "Farba textu"
+
+#. AI-generated
+#: js/editor_blocks.js:6454
+msgid "Change to Normal Button on Hover"
+msgstr "Zmeniť na normálne tlačidlo pri prechode myšou"
+
+#. AI-generated
+#: js/editor_blocks.js:6459
+msgid "Hover Effect"
+msgstr "Efekt prechodu myšou"
+
+#. AI-generated
+#: js/editor_blocks.js:6464
+msgid "Lift"
+msgstr "Vznesenie"
+
+#. AI-generated
+#: js/editor_blocks.js:6465
+msgid "Scale"
+msgstr "Zväčšenie"
+
+#. AI-generated
+#: js/editor_blocks.js:6467
+msgid "Lift & Scale"
+msgstr "Vznesenie a zväčšenie"
+
+#. AI-generated
+#: js/editor_blocks.js:6468
+msgid "Scale More"
+msgstr "Štítok viac"
+
+#. AI-generated
+#: js/editor_blocks.js:6470
+msgid "Lift & Scale More"
+msgstr "Presuňte a štítok viac"
+
+#. AI-generated
+#: js/editor_blocks.js:6474
+msgid "Hover Opacity"
+msgstr "Průhlednost při použití ukazovátka"
+
+#. AI-generated
+#: js/editor_blocks.js:6484
+msgid "Hover Colors"
+msgstr "Barvy při použití ukazovátka"
+
+#. AI-generated
+#: js/editor_blocks.js:6519
+msgid "Button Size"
+msgstr "Veľkosť tlačidla"
+
+#. AI-generated
+#: js/editor_blocks.js:6521
+msgid "Tiny"
+msgstr "Malé"
+
+#. AI-generated
+#: js/editor_blocks.js:6523
+msgid "Small"
+msgstr "Stredne malé"
+
+#. AI-generated
+#: js/editor_blocks.js:6526
+msgid "Medium"
+msgstr "Stredné"
+
+#. AI-generated
+#: js/editor_blocks.js:6527
+msgid "Large"
+msgstr "Veľké"
+
+#. AI-generated
+#: js/editor_blocks.js:6540
+msgid "Vertical Padding"
+msgstr "Svislý odstup"
+
+#. AI-generated
+#: js/editor_blocks.js:6549
+msgid "Horizontal Padding"
+msgstr "Vodorovný odstup"
+
+#. AI-generated
+#: js/editor_blocks.js:6559 js/editor_blocks.js:6879
+msgid "Border Width"
+msgstr "Šírka obrysu"
+
+#. AI-generated
+#: js/editor_blocks.js:6567 js/editor_blocks.js:17154
+#: js/editor_blocks.js:18828 js/editor_blocks.js:18900
+msgid "Shadow"
+msgstr "Stín"
+
+#. AI-generated
+#: js/editor_blocks.js:6576 js/editor_blocks.js:17184
+#: js/editor_blocks.js:17817 js/editor_blocks.js:20957
+#: js/editor_blocks.js:21553
+msgid "Opacity"
+msgstr "Průhlednost"
+
+#. AI-generated
+#: js/editor_blocks.js:6589
+msgid "Adv. Icon Settings"
+msgstr "Rozšírené nastavenia ikony"
+
+#. AI-generated
+#: js/editor_blocks.js:6593 js/editor_blocks.js:7160 js/editor_blocks.js:7167
+#: js/editor_blocks.js:7174 js/editor_blocks.js:22887
+#: js/editor_blocks.js:29375
+msgid "Icon Size"
+msgstr "Veľkosť ikony"
+
+#. AI-generated
+#: js/editor_blocks.js:6601
+msgid "Icon Position"
+msgstr "Poloha ikony"
+
+#. AI-generated
+#: js/editor_blocks.js:6603 js/editor_blocks.js:8220 js/editor_blocks.js:8544
+msgid "Left"
+msgstr "Vľavo"
+
+#. AI-generated
+#: js/editor_blocks.js:6605 js/editor_blocks.js:8198 js/editor_blocks.js:8534
+msgid "Right"
+msgstr "Vpravo"
+
+#. AI-generated
+#: js/editor_blocks.js:6609
+msgid "Icon Spacing"
+msgstr "Odstup medzi ikonami"
+
+#. AI-generated
+#: js/editor_blocks.js:6865
+msgid "Borders"
+msgstr "Obrysy"
+
+#. AI-generated
+#: js/editor_blocks.js:6868
+msgid "Solid"
+msgstr "Ťažké"
+
+#. AI-generated
+#: js/editor_blocks.js:6869
+msgid "Dashed"
+msgstr "Prebíhanie"
+
+#. AI-generated
+#: js/editor_blocks.js:6871
+msgid "Dotted"
+msgstr "Bodkované"
+
+#. AI-generated
+#: js/editor_blocks.js:6942 js/editor_blocks.js:22744
+msgid "Border Color"
+msgstr "Farba obrysov"
+
+#. AI-generated
+#: js/editor_blocks.js:7072
+msgid "Shaped"
+msgstr "Formovitý"
+
+#. AI-generated
+#: js/editor_blocks.js:7076 js/editor_blocks.js:22698
+msgid "Outlined"
+msgstr "Ohraničený"
+
+#. AI-generated
+#: js/editor_blocks.js:7082
+msgid "Say Hello to Gorgeous Icons 👋"
+msgstr "Vitajte krásnym ikonám 👋"
+
+#. AI-generated
+#: js/editor_blocks.js:7083
+msgid ""
+"Liven up your icons with gradient fills, multiple colors and background "
+"shapes. This feature is only available on Stackable Premium"
+msgstr ""
+"Oživte svoje ikony gradientnými vyplneniami, viacerými farbami a "
+"pozadialovými tvarami. Táto funkcia je k dispozícii iba v Stackable Premium"
+
+#. AI-generated
+#: js/editor_blocks.js:7085
+msgid "Icon Color Type"
+msgstr "Typ farby ikony"
+
+#. AI-generated
+#: js/editor_blocks.js:7098
+msgid "Multicolor"
+msgstr "Mnohočierťový"
+
+#. AI-generated
+#: js/editor_blocks.js:7103 js/editor_blocks.js:22895
+#: js/editor_blocks.js:29365
+msgid "Icon Color"
+msgstr "Farba ikony"
+
+#. AI-generated
+#: js/editor_blocks.js:7107 js/editor_blocks.js:7120
+msgid "Icon Shape / Outline Color"
+msgstr "Tvar / Obrys farby ikony"
+
+#. AI-generated
+#: js/editor_blocks.js:7124
+msgid "Icon Shape Border Radius"
+msgstr "Zaoblenie okraja tvaru ikony"
+
+#. AI-generated
+#: js/editor_blocks.js:7124
+msgid "Outline Border Radius"
+msgstr "Zaoblenie obrysu"
+
+#. AI-generated
+#: js/editor_blocks.js:7133
+msgid "Icon Shape Padding"
+msgstr "Odsadenie tvaru ikony"
+
+#. AI-generated
+#: js/editor_blocks.js:7133
+msgid "Outline Padding"
+msgstr "Odsadenie obrysu"
+
+#. AI-generated
+#: js/editor_blocks.js:7151
+msgid "Outline Width"
+msgstr "Šírka obrysu"
+
+#. AI-generated
+#: js/editor_blocks.js:7181 js/editor_blocks.js:29381
+msgid "Icon Opacity"
+msgstr "Prehľadnosť ikony"
+
+#. AI-generated
+#: js/editor_blocks.js:7190 js/editor_blocks.js:29392
+msgid "Icon Rotation"
+msgstr "Rotácia ikony"
+
+#. AI-generated
+#: js/editor_blocks.js:7459
+msgctxt "name"
+msgid "%s Link"
+msgstr "%s odkaz"
+
+#. AI-generated
+#: js/editor_blocks.js:7878
+msgid "Say Hello to More Layouts 👋"
+msgstr "Ako sa pozrieš na viac rozložení 👋"
+
+#. AI-generated
+#: js/editor_blocks.js:7879
+msgid ""
+"Get more layouts for this block. This feature is only available on Stackable"
+" Premium."
+msgstr ""
+"Získať viac rozložení pre tento blok. Táto funkcia je k dispozícii iba v "
+"Stackable Premium."
+
+#. AI-generated
+#: js/editor_blocks.js:7883
+msgid "Say Hello to More Designs 👋"
+msgstr "Ako sa pozrieš na viac dizajnov 👋"
+
+#. AI-generated
+#: js/editor_blocks.js:7884
+msgid ""
+"Get more pre-set sections / designs for this block. This feature is only "
+"available on Stackable Premium."
+msgstr ""
+"Získať viac prednastavených sekcií / dizajnov pre tento blok. Táto funkcia "
+"je k dispozícii iba v Stackable Premium."
+
+#. AI-generated
+#: js/editor_blocks.js:7888
+msgid "Say Hello to More Shapes 👋"
+msgstr "Ako sa pozrieš na viac tvarov 👋"
+
+#. AI-generated
+#: js/editor_blocks.js:7889
+msgid ""
+"Get more cool shapes for your images. This feature is only available on "
+"Stackable Premium."
+msgstr ""
+"Získať viac cool tvarov pre vaše obrázky. Táto funkcia je k dispozícii iba v"
+" Stackable Premium."
+
+#. AI-generated
+#: js/editor_blocks.js:7893
+msgid "Say Hello to More Effects 👋"
+msgstr "Ako sa pozrieš na viac efektov 👋"
+
+#. AI-generated
+#: js/editor_blocks.js:7894
+msgid ""
+"Get more flashy image & hover effects. This feature is only available on "
+"Stackable Premium."
+msgstr ""
+"Získať viac nápadných efektov obrázkov a nadchytávania. Táto funkcia je k "
+"dispozícii iba v Stackable Premium."
+
+#. AI-generated
+#: js/editor_blocks.js:7898
+msgid "Say Hello to Fine-Grained Controls 👋"
+msgstr "Ako sa pozrieš na jemné ovládanie 👋"
+
+#. AI-generated
+#: js/editor_blocks.js:7899
+msgid ""
+"Get column spacing options, column colors and more. This feature is only "
+"available on Stackable Premium."
+msgstr ""
+"Získať možnosti medzery stĺpcov, farby stĺpcov a viac. Táto funkcia je k "
+"dispozícii iba v Stackable Premium."
+
+#. AI-generated
+#: js/editor_blocks.js:7903
+msgid "Say Hello to More Post Controls 👋"
+msgstr "Poďte si povedať Ahoj k viac ovládaniach príspevkov 👋"
+
+#. AI-generated
+#: js/editor_blocks.js:7904
+msgid ""
+"Get a load more button, more post options and Custom Post Types. This "
+"feature is only available on Stackable Premium."
+msgstr ""
+"Získať tlačidlo na načítanie viacerých príspevkov, viac možností príspevkov "
+"a vlastné typy príspevkov. Táto funkcia je k dispozícii iba v Stackable "
+"Premium."
+
+#. AI-generated
+#: js/editor_blocks.js:7917 js/editor_blocks.js:12458
+msgid "You can hide premium hints in the settings"
+msgstr "V nastaveniach môžete skryť nápady pre premium"
+
+#. AI-generated
+#: js/editor_blocks.js:8183 js/editor_blocks.js:8187 js/editor_blocks.js:8529
+msgid "Top"
+msgstr "Hore"
+
+#. AI-generated
+#: js/editor_blocks.js:8185 js/editor_blocks.js:8196 js/editor_blocks.js:8207
+#: js/editor_blocks.js:8218
+msgid "auto"
+msgstr "auto"
+
+#. AI-generated
+#: js/editor_blocks.js:8209 js/editor_blocks.js:8539
+msgid "Bottom"
+msgstr "Dole"
+
+#. AI-generated
+#: js/editor_blocks.js:8932
+msgid "Column Widths"
+msgstr "Šírky stĺpcov"
+
+#. AI-generated
+#: js/editor_blocks.js:9169 js/editor_blocks.js:9173 js/editor_blocks.js:9177
+#: js/editor_blocks.js:9181 js/editor_blocks.js:9185 js/editor_blocks.js:9189
+msgid "Heading"
+msgstr "Nadpis"
+
+#. AI-generated
+#: js/editor_blocks.js:9195 js/editor_blocks.js:17788
+msgctxt "component"
+msgid "%s HTML Tag"
+msgstr "%s HTML Štítok"
+
+#. AI-generated
+#: js/editor_blocks.js:9216
+msgid "Justified"
+msgstr "Vyvážený"
+
+#. AI-generated
+#: js/editor_blocks.js:10547
+msgid "Group into Container"
+msgstr "Skupina do kontajnera"
+
+#. AI-generated
+#: js/editor_blocks.js:10551
+msgid "Ungroup from Container"
+msgstr "Rozskupiť z kontajnera"
+
+#. AI-generated
+#: js/editor_blocks.js:10656
+msgid "Stackable Welcome Guide"
+msgstr "Vitajte v Stackable"
+
+#. AI-generated
+#: js/editor_blocks.js:10661
+msgid ""
+"Hello there 👋 I see you might be new to Stackable, we've made a short "
+"3-minute video so you can make the most out of our unique blocks."
+msgstr ""
+"Ahojte 👋 Vidíme, že ste možno noví v Stackable. Vytvorili sme krátky "
+"3-minútový video tutoriál, aby ste mohli maximalizovať využitie našich "
+"jedinečných blokov."
+
+#. AI-generated
+#: js/editor_blocks.js:10662
+msgid "Video Tutorial"
+msgstr "Video Tutoriál"
+
+#. AI-generated
+#: js/editor_blocks.js:10673
+msgid "Close it, I'm good"
+msgstr "Zavrieť, už viem"
+
+#. AI-generated
+#: js/editor_blocks.js:10835
+msgid "UI Kits"
+msgstr "UI Kiti"
+
+#. AI-generated
+#: js/editor_blocks.js:10836
+msgid "Block Designs"
+msgstr "Dizajny Blokov"
+
+#. AI-generated
+#: js/editor_blocks.js:10873
+msgid "All Block Designs"
+msgstr "Všetky Dizajny Blokov"
+
+#. AI-generated
+#: js/editor_blocks.js:10888
+msgid "Free Designs"
+msgstr "Bezplatné dizajny"
+
+#. AI-generated
+#: js/editor_blocks.js:10903
+msgid "Premium Designs"
+msgstr "Premiérové dizajny"
+
+#. AI-generated
+#: js/editor_blocks.js:11003
+msgid "E.g. light, dark, red, minimalist..."
+msgstr "Napr. svetlo, tmavo, červené, minimalistické..."
+
+#. AI-generated
+#: js/editor_blocks.js:11031
+msgid "Refresh Library"
+msgstr "Obnov knižnicu"
+
+#. AI-generated
+#: js/editor_blocks.js:11039
+msgid "Large preview"
+msgstr "Veľký náhľad"
+
+#. AI-generated
+#: js/editor_blocks.js:11046
+msgid "Medium preview"
+msgstr "Stredný náhľad"
+
+#. AI-generated
+#: js/editor_blocks.js:11053
+msgid "Small preview"
+msgstr "Malý náhľad"
+
+#. AI-generated
+#: js/editor_blocks.js:11225
+msgid "Enabled"
+msgstr "Povolené"
+
+#. AI-generated
+#: js/editor_blocks.js:12408
+msgid "Pick a layout or design"
+msgstr "Výber rozloženia alebo dizajnu"
+
+#. AI-generated
+#: js/editor_blocks.js:12443
+msgid "Select a variation to start with."
+msgstr "Vyberte variaciu, s ktorou chcete začať."
+
+#. AI-generated
+#: js/editor_blocks.js:12443
+msgid "Or pick from our Design Library."
+msgstr "Alebo vyberte z našej knižnice dizajnov."
+
+#. AI-generated
+#: js/editor_blocks.js:12443
+msgid "Select a design from our library to start with."
+msgstr "Vyberte si dizajn z našej knižnice, s ktorým chcete začať."
+
+#. AI-generated
+#: js/editor_blocks.js:12454
+msgid "Skip"
+msgstr "Preskočiť"
+
+#. AI-generated
+#: js/editor_blocks.js:14080
+msgid "Check"
+msgstr "Overiť"
+
+#. AI-generated
+#: js/editor_blocks.js:14091
+msgid "Plus"
+msgstr "Plus"
+
+#. AI-generated
+#: js/editor_blocks.js:14102 js/editor_blocks.js:22071
+msgid "Arrow"
+msgstr "Šípka"
+
+#. AI-generated
+#: js/editor_blocks.js:14113
+msgid "Cross"
+msgstr "Križík"
+
+#. AI-generated
+#: js/editor_blocks.js:14124
+msgid "Star"
+msgstr "Hviezda"
+
+#. AI-generated
+#: js/editor_blocks.js:15023
+msgid "Highlight Text"
+msgstr "Zvýrazni text"
+
+#. AI-generated
+#: js/editor_blocks.js:15052
+msgid "Color & Highlight"
+msgstr "Farba & Zvýraznenie"
+
+#. AI-generated
+#: js/editor_blocks.js:15068 js/editor_blocks.js:20839
+msgid "Highlight"
+msgstr "Zvýraznenie"
+
+#. AI-generated
+#: js/editor_blocks.js:15070
+msgid "Low"
+msgstr "Nízky"
+
+#. AI-generated
+#: js/editor_blocks.js:15083
+msgid "Highlight Color"
+msgstr "Farba zvýraznenia"
+
+#. AI-generated
+#: js/editor_blocks.js:15819
+msgid "Style name"
+msgstr "Názov štýlu"
+
+#. AI-generated
+#: js/editor_blocks.js:15844
+msgid "Delete color"
+msgstr "Odstrániť farbu"
+
+#. AI-generated
+#: js/editor_blocks.js:15851
+msgid "Delete \"%s\""
+msgstr "Odstrániť \"%s\""
+
+#. AI-generated
+#: js/editor_blocks.js:15851
+msgid ""
+"Any blocks that use this color will become unlinked with this global color. "
+"Delete this color?"
+msgstr ""
+"Akékoľvek bloky, ktoré používajú túto farbu, budú odpojené od tejto "
+"globálnej farby. Chcete odstrániť túto farbu?"
+
+#. AI-generated
+#: js/editor_blocks.js:15864
+msgid "Add New Color"
+msgstr "Pridať novú farbu"
+
+#. AI-generated
+#: js/editor_blocks.js:15881
+msgid "Reset Color Palette"
+msgstr "Resetovať paletu farieb"
+
+#. AI-generated
+#: js/editor_blocks.js:15881
+msgid ""
+"Resetting the global colors will revert all colors to its original color "
+"palette. Any added colors will be deleted and will become unlinked. Proceed?"
+msgstr ""
+"Resetovanie globálnych farieb vráti všetky farby do pôvodnej palety farieb. "
+"Všetky pridané farby budú odstránené a odpojené. Chcete pokračovať?"
+
+#. AI-generated
+#: js/editor_blocks.js:15983
+msgid "Custom Color %s"
+msgstr "Vlastné farby %s"
+
+#. AI-generated
+#: js/editor_blocks.js:16021
+msgid "Global Color Palette"
+msgstr "Globálna paleta farieb"
+
+#. AI-generated
+#: js/editor_blocks.js:16023
+msgid "Change your color palette for all your blocks across your site."
+msgstr "Zmenite svoju paletu farieb pre vety na celom vašom web strane."
+
+#. AI-generated
+#: js/editor_blocks.js:16026
+msgid "Learn more about Global Colors"
+msgstr "Zistiť viac o globálnych farbách"
+
+#. AI-generated
+#: js/editor_blocks.js:16031
+msgid "Use only Stackable colors"
+msgstr "Použite iba farby Stackable"
+
+#. AI-generated
+#: js/editor_blocks.js:16266
+msgid "Reset %s Global Typography Style"
+msgstr "Resetovať %s globálny typografický štyle"
+
+#. AI-generated
+#: js/editor_blocks.js:16266 js/editor_blocks.js:16356
+msgid "Body Text"
+msgstr "Text tela"
+
+#. AI-generated
+#: js/editor_blocks.js:16267
+msgid ""
+"Resetting this typography style will revert all typography to its original "
+"style. Proceed?"
+msgstr ""
+"Resetovanie tohoto typografického štyle obnoví vsetky typografie na ich "
+"pôvodný štyle. Chcete pokračovať?"
+
+#. AI-generated
+#: js/editor_blocks.js:16272 js/editor_blocks.js:16339
+#: js/editor_blocks.js:16342 js/editor_blocks.js:16345
+#: js/editor_blocks.js:16348 js/editor_blocks.js:16351
+#: js/editor_blocks.js:16354
+msgid "Heading %d"
+msgstr "Nadpis %d"
+
+#. AI-generated
+#: js/editor_blocks.js:16386
+msgid "Global Typography"
+msgstr "Globálna typografia"
+
+#. AI-generated
+#: js/editor_blocks.js:16388
+msgid ""
+"Change the typography of your headings for all your blocks in your site."
+msgstr ""
+"Zmeniť typografické vlastnosti nadpisov pre všetky bloky na vašej stránke."
+
+#. AI-generated
+#: js/editor_blocks.js:16391
+msgid "Learn more about Global Typography"
+msgstr "Zistiť viac o globálnej typografii"
+
+#. AI-generated
+#: js/editor_blocks.js:16392
+msgid "Apply Typography Styles to"
+msgstr "Použiť typografické štýly pre"
+
+#. AI-generated
+#: js/editor_blocks.js:16395
+msgid "Stackable and native blocks only"
+msgstr "Iba Stackable a natívne bloky"
+
+#. AI-generated
+#: js/editor_blocks.js:16396
+msgid "Stackable blocks only"
+msgstr "Iba Stackable bloky"
+
+#. AI-generated
+#: js/editor_blocks.js:16398
+msgid "Stackable and all other blocks"
+msgstr "Stackable a všetky ostatné bloky"
+
+#. AI-generated
+#: js/editor_blocks.js:16460
+msgid "Get Premium"
+msgstr "Získať Premium"
+
+#. AI-generated
+#: js/editor_blocks.js:16461
+msgid "Achieve More with Premium"
+msgstr "Dosiahnuť viac s Premium"
+
+#. AI-generated
+#: js/editor_blocks.js:16462
+msgid ""
+"If you're enjoying Stackable blocks, we have a Premium version that lets you"
+" do so much more. Check it out now."
+msgstr ""
+"Ak si užívaš Stackable bloky, máme verziu Premium, ktorá ti umožní veľa "
+"ďalších vecí. Prečítaj si o nej teraz."
+
+#. AI-generated
+#: js/editor_blocks.js:16636
+msgid ""
+"When Stackable blocks are updated, block internal workings may change & "
+"editing existing blocks may result in errors if the changes are not backward"
+" compatible. This area tests multiple outdated blocks on whether they can "
+"migrate properly to newer versions."
+msgstr ""
+"Keď sa Stackable bloky aktualizujú, ich interné funkcie sa môžu zmeniť a "
+"úprava existujúcich blokov môže spôsobiť chyby, ak sú tieto zmeny nezväzné. "
+"Táto oblasť testuje viaceré zastaralé bloky na to, či sa môžu správne "
+"migrovat do novších verzií."
+
+#. AI-generated
+#: js/editor_blocks.js:16644
+msgid "Load Tests from Server"
+msgstr "Načítať testy zo servera"
+
+#. AI-generated
+#: js/editor_blocks.js:16648
+msgid "Run All Tests"
+msgstr "Spustiť všetky testy"
+
+#. AI-generated
+#: js/editor_blocks.js:16663
+msgid "%d / %d Tests"
+msgstr "%d / %d Testov"
+
+#. AI-generated
+#: js/editor_blocks.js:16673
+msgid "Passed"
+msgstr "Prešiel"
+
+#. AI-generated
+#: js/editor_blocks.js:16673
+msgid "Failed"
+msgstr "Neúspešný"
+
+#. AI-generated
+#: js/editor_blocks.js:16673
+msgid "Skipped"
+msgstr "Preskočené"
+
+#. AI-generated
+#: js/editor_blocks.js:16673
+msgid "v%s"
+msgstr "v%s"
+
+#. AI-generated
+#: js/editor_blocks.js:16677
+msgid "Copy code"
+msgstr "Kopírovať kód"
+
+#. AI-generated
+#: js/editor_blocks.js:16679
+msgid "Note"
+msgstr "Poznámka"
+
+#. AI-generated
+#: js/editor_blocks.js:16746
+msgid ""
+"Enter some HTML below to see whether it renders correctly as a block. Check "
+"the browser console for block errors."
+msgstr ""
+"Zadajte niektorý HTML nižšie, aby ste zistili, či sa správne zobrazi ako "
+"blok. Skontrolujte konzolu prehliadača na chyby blokov."
+
+#. AI-generated
+#: js/editor_blocks.js:16752 js/editor_blocks.js:16753
+msgid "Valid"
+msgstr "Platný"
+
+#. AI-generated
+#: js/editor_blocks.js:16755 js/editor_blocks.js:16756
+msgid "Invalid"
+msgstr "Neplatný"
+
+#. AI-generated
+#: js/editor_blocks.js:16762 js/editor_blocks.js:16765
+msgid "Stackable Debugger"
+msgstr "Ladič Stackable"
+
+#. AI-generated
+#: js/editor_blocks.js:16766
+msgid ""
+"This area contains a number of testing and debugging tools made specifically"
+" for Stackable."
+msgstr ""
+"Táto oblasť obsahuje množstvo nástrojov na testovanie a ladenie vytvorených "
+"špeciálne pre Stackable."
+
+#. AI-generated
+#: js/editor_blocks.js:16768
+msgid "Block Validity Checker"
+msgstr "Kontrola platnosti bloku"
+
+#. AI-generated
+#: js/editor_blocks.js:16771
+msgid "Block Migration Tests"
+msgstr "Testy migrovania blokov"
+
+#. AI-generated
+#: js/editor_blocks.js:16813
+msgid "Full Height"
+msgstr "Celá výška"
+
+#. AI-generated
+#: js/editor_blocks.js:16814
+msgid "Block height takes up the full height of the screen"
+msgstr "Výška bloku obsahuje celú výšku obrazovky"
+
+#. AI-generated
+#: js/editor_blocks.js:16818 js/editor_blocks.js:28938
+msgid "Restrict to Content Width"
+msgstr "Obmedziť na šírku obsahu"
+
+#. AI-generated
+#: js/editor_blocks.js:16819
+msgid ""
+"Restricts content to a narrower space when block width is set to full width"
+msgstr ""
+"Obmedzuje obsah na úzkerej priestor, keď je šírka bloku nastavená na celú "
+"šírku."
+
+#. AI-generated
+#: js/editor_blocks.js:16824
+msgid "Adjusts the radius of block corners to make them more rounded"
+msgstr "Upravuje polomer rohov bloku, aby boli viac zaoblené"
+
+#. AI-generated
+#: js/editor_blocks.js:16828
+msgid "Shadow/Outline"
+msgstr "Stín/Obrubnik"
+
+#. AI-generated
+#: js/editor_blocks.js:16829
+msgid ""
+"Adjusts the intensity of the shadow/outline of the block and the appearance "
+"of the block border"
+msgstr "Upravuje intenzitu stínu/obrubnika bloku a výskumu obrubníka bloku"
+
+#. AI-generated
+#: js/editor_blocks.js:16833
+msgid "Align (general / all)"
+msgstr "Zarovnanie (všeobecné / všetko)"
+
+#. AI-generated
+#: js/editor_blocks.js:16834
+msgid ""
+"Adjusts the placement of all content in the block to align left, center or "
+"right"
+msgstr ""
+"Upravuje umiestnenie všetkého obsahu v bloku na zarovnanie vľavo, uprostred "
+"alebo vpravo"
+
+#. AI-generated
+#: js/editor_blocks.js:16838 js/editor_blocks.js:23778
+#: js/editor_blocks.js:27848 js/editor_blocks.js:28323
+#: js/editor_blocks.js:28375 js/editor_blocks.js:29334
+msgid "Columns"
+msgstr "Stĺpce"
+
+#. AI-generated
+#: js/editor_blocks.js:16839
+msgid "Sets the number of columns"
+msgstr "Nastavuje počet stĺpcov"
+
+#. AI-generated
+#: js/editor_blocks.js:16843
+msgid "Column / Container Background"
+msgstr "Pozadie stĺpca / kontajnera"
+
+#. AI-generated
+#: js/editor_blocks.js:16844
+msgid "Background settings for the container or columns."
+msgstr "Nastavenia pozadia pre kontajner alebo stĺpce."
+
+#. AI-generated
+#: js/editor_blocks.js:16849
+msgid "Change the shape of the image"
+msgstr "Zmeni tvar obrázku"
+
+#. AI-generated
+#: js/editor_blocks.js:16853 js/editor_blocks.js:16858
+msgid "Image size"
+msgstr "Veľkosť obrázku"
+
+#. AI-generated
+#: js/editor_blocks.js:16854
+msgid ""
+"Sets the image display size to thumbnail, medium, large or full size. A "
+"smaller image size will also load faster."
+msgstr ""
+"Nastaví veľkosť zobrazenia obrázku na náhľad, strednú veľkosť, veľký obrázok"
+" alebo plnú veľkosť. Menšia veľkosť obrázku sa tiež načítava rýchlejšie."
+
+#. AI-generated
+#: js/editor_blocks.js:16859
+msgid "Adjusts the image size / width while preseving the aspect ratio"
+msgstr "Upravuje veľkosť / šírku obrázku s zachováním pomeru strán."
+
+#. AI-generated
+#: js/editor_blocks.js:16863 js/editor_blocks.js:17474
+msgid "Image width"
+msgstr "Šírka obrázku"
+
+#. AI-generated
+#: js/editor_blocks.js:16864 js/editor_blocks.js:17475
+msgid "Adjusts the image width"
+msgstr "Upravuje šírku obrázku"
+
+#. AI-generated
+#: js/editor_blocks.js:16868 js/editor_blocks.js:17479
+msgid "Image height"
+msgstr "Výška obrázku"
+
+#. AI-generated
+#: js/editor_blocks.js:16869 js/editor_blocks.js:17480
+msgid "Adjusts the image height"
+msgstr "Upravuje výšku obrázku"
+
+#. AI-generated
+#: js/editor_blocks.js:16873
+msgid "Force Square Image"
+msgstr "Núti štvorec obrázku"
+
+#. AI-generated
+#: js/editor_blocks.js:16874
+msgid "Crops image into a square"
+msgstr "Orezáva obrázok na štvorec"
+
+#. AI-generated
+#: js/editor_blocks.js:16878
+msgid "Border radius (of image)"
+msgstr "Polomer rohu (obrázku)"
+
+#. AI-generated
+#: js/editor_blocks.js:16879
+msgid "Adjusts the radius of image corners to make them more rounded"
+msgstr "Upravuje polomer rohov obrázku, aby boli viac zaoblené"
+
+#. AI-generated
+#: js/editor_blocks.js:16883
+msgid "Shadow (of image)"
+msgstr "Stín (obrázku)"
+
+#. AI-generated
+#: js/editor_blocks.js:16884
+msgid "Adjusts the intensity of the image shadow"
+msgstr "Upravuje intenzitu stínu obrázku"
+
+#. AI-generated
+#: js/editor_blocks.js:16889
+msgid ""
+"Change the font family, size, weight and spacing of the font of this text"
+msgstr "Zmeni štýl písma, veľkosť, hrúbku a medzipísňovú medzeru tohto textu"
+
+#. AI-generated
+#: js/editor_blocks.js:16893
+msgid "Font family"
+msgstr "Rod písma"
+
+#. AI-generated
+#: js/editor_blocks.js:16894
+msgid "Sets the font set to be used for the element"
+msgstr "Nastavuje sadu písm, ktorá sa použije pre prvok"
+
+#. AI-generated
+#: js/editor_blocks.js:16898
+msgid "Font size"
+msgstr "Veľkosť písma"
+
+#. AI-generated
+#: js/editor_blocks.js:16899
+msgid "Sets the size of text characters"
+msgstr "Nastavuje veľkosť znakov textu"
+
+#. AI-generated
+#: js/editor_blocks.js:16903
+msgid "Font weight"
+msgstr "Hrúbka písma"
+
+#. AI-generated
+#: js/editor_blocks.js:16904
+msgid "Sets the thinness or thickness of text characters"
+msgstr "Nastavuje tenkost alebo hrúbku znakov textu"
+
+#. AI-generated
+#: js/editor_blocks.js:16909
+msgid "Sets the usage of upper or lower case"
+msgstr "Nastavuje použitie veľkých alebo malých písmen"
+
+#. AI-generated
+#: js/editor_blocks.js:16913
+msgid "Line height"
+msgstr "Výška riadku"
+
+#. AI-generated
+#: js/editor_blocks.js:16914
+msgid "Sets the vertical distance between lines of text"
+msgstr "Nastavuje vertikálnu vzdialenosť medzi riadkami textu"
+
+#. AI-generated
+#: js/editor_blocks.js:16918
+msgid "Letter spacing"
+msgstr "Odsadenie medzi písmenami"
+
+#. AI-generated
+#: js/editor_blocks.js:16919
+msgid "Sets the distance or space between letters"
+msgstr "Nastavuje vzdialenosť alebo priestor medzi písmenami"
+
+#. AI-generated
+#: js/editor_blocks.js:16923
+msgid "Image alignment"
+msgstr "Zarovnanie obrázku"
+
+#. AI-generated
+#: js/editor_blocks.js:16924 js/editor_blocks.js:17340
+msgid "Adjusts the placement of the image to align left, center or right"
+msgstr ""
+"Upravuje umiestnenie obrázku na zarovnanie vľavo, na stred alebo vpravo"
+
+#. AI-generated
+#: js/editor_blocks.js:16928
+msgid "Number alignment"
+msgstr "Zarovnanie čísel"
+
+#. AI-generated
+#: js/editor_blocks.js:16929
+msgid "Adjusts the placement of the number to align left, center or right"
+msgstr "Upravuje umiestnenie čísla na zarovnanie vľavo, na stred alebo vpravo"
+
+#. AI-generated
+#: js/editor_blocks.js:16933
+msgid "Icon alignment"
+msgstr "Zarovnanie ikony"
+
+#. AI-generated
+#: js/editor_blocks.js:16934
+msgid "Adjusts the placement of the icon to align left, center or right"
+msgstr "Upravuje umiestnenie ikony na zarovnanie vľavo, na stred alebo vpravo"
+
+#. AI-generated
+#: js/editor_blocks.js:16938
+msgid "Title / subtitle alignment"
+msgstr "Zarovnanie nadpisu/podnadpisu"
+
+#. AI-generated
+#: js/editor_blocks.js:16939
+msgid ""
+"Adjusts the placement of the title or subtitle to align left, center or "
+"right"
+msgstr ""
+"Upravuje umiestnenie nadpisu alebo podnadpisu na zarovnanie vľavo, na stred "
+"alebo vpravo"
+
+#. AI-generated
+#: js/editor_blocks.js:16943
+msgid "Name / position alignment"
+msgstr "Zarovnanie mena/ pozície"
+
+#. AI-generated
+#: js/editor_blocks.js:16944
+msgid ""
+"Adjusts the placement of the name or position to align left, center or right"
+msgstr ""
+"Upravuje umiestnenie mena alebo pozície na zarovnanie vľavo, na stred alebo "
+"vpravo"
+
+#. AI-generated
+#: js/editor_blocks.js:16948
+msgid "Description / text alignment"
+msgstr "Zarovnanie popisu/textu"
+
+#. AI-generated
+#: js/editor_blocks.js:16949
+msgid "Adjusts the placement of the text to align left, center or right"
+msgstr "Upravuje umiestnenie textu na zarovnanie vľavo, na stred alebo vpravo"
+
+#. AI-generated
+#: js/editor_blocks.js:16953
+msgid "Button / link alignment"
+msgstr "Zarovnanie tlačidla/odkazu"
+
+#. AI-generated
+#: js/editor_blocks.js:16954
+msgid ""
+"Adjusts the placement of the button or link to align left, center or right"
+msgstr ""
+"Upravuje umiestnenie tlačidla alebo odkazu na zarovnanie vľavo, na stred "
+"alebo vpravo"
+
+#. AI-generated
+#: js/editor_blocks.js:16958
+msgid "Button padding"
+msgstr "Padding tlačidla"
+
+#. AI-generated
+#: js/editor_blocks.js:16959
+msgid "Adjusts the space between the button text and button borders"
+msgstr "Upravuje priestor medzi textom tlačidla a okrajmi tlačidla"
+
+#. AI-generated
+#: js/editor_blocks.js:16963
+msgid "Button vertical padding"
+msgstr "Vodorovné vyplnenie tlačidla"
+
+#. AI-generated
+#: js/editor_blocks.js:16964
+msgid ""
+"Adjusts the space between the button text and button's top and bottom "
+"borders"
+msgstr ""
+"Upravuje priestor medzi textom tlačidla a hornými a dolnými okrajmi tlačidla"
+
+#. AI-generated
+#: js/editor_blocks.js:16968
+msgid "Button horizontal padding"
+msgstr "Vodorovné vyplnenie tlačidla"
+
+#. AI-generated
+#: js/editor_blocks.js:16969
+msgid "Adjusts the space between the button text and button's side borders"
+msgstr "Upravuje priestor medzi textom tlačidla a bočnými okrajmi tlačidla"
+
+#. AI-generated
+#: js/editor_blocks.js:16973
+msgid "Button size"
+msgstr "Veľkosť tlačidla"
+
+#. AI-generated
+#: js/editor_blocks.js:16974
+msgid ""
+"Sets the size of the button. Choose from tiny, small, normal, medium or "
+"large."
+msgstr ""
+"Nastaví veľkosť tlačidla. Vyberte z malé, malé, normálne, stredné alebo "
+"veľké."
+
+#. AI-generated
+#: js/editor_blocks.js:16978 js/editor_blocks.js:17073
+msgid "Hover effect"
+msgstr "Efekt na prechádzanie"
+
+#. AI-generated
+#: js/editor_blocks.js:16979 js/editor_blocks.js:17074
+msgid "Triggers animation or effects when you mouse over"
+msgstr "Spúšťa animáciu alebo efekt pri prechádzaní myšou"
+
+#. AI-generated
+#: js/editor_blocks.js:16983
+msgid "Hover opacity"
+msgstr "Průhľadnosť na prechádzanie"
+
+#. AI-generated
+#: js/editor_blocks.js:16984
+msgid "Adjusts the transparency of the button when you mouse over"
+msgstr "Upravuje průhlednost tlačítka při přejíždění myší"
+
+#. AI-generated
+#: js/editor_blocks.js:16988
+msgid "Hover colors"
+msgstr "Barvy při přejíždění myší"
+
+#. AI-generated
+#: js/editor_blocks.js:16989
+msgid "Triggers a change in color when you mouse over"
+msgstr "Způsobuje změnu barvy při přejíždění myší"
+
+#. AI-generated
+#: js/editor_blocks.js:16993
+msgid "Button shadow"
+msgstr "Stín tlačítka"
+
+#. AI-generated
+#: js/editor_blocks.js:16994
+msgid "Adjusts the intensity of the button shadow"
+msgstr "Upravuje intenzitu stínu tlačítka"
+
+#. AI-generated
+#: js/editor_blocks.js:16998
+msgid "Button border radius"
+msgstr "Poloměr rohu tlačítka"
+
+#. AI-generated
+#: js/editor_blocks.js:16999
+msgid "Adjusts the radius of button corners to make them more rounded"
+msgstr "Upravuje poloměr rohů tlačítka, aby byly hladší"
+
+#. AI-generated
+#: js/editor_blocks.js:17003
+msgid "Button color type"
+msgstr "Typ barvy tlačítka"
+
+#. AI-generated
+#: js/editor_blocks.js:17004
+msgid "Sets the button color type to single or gradient"
+msgstr "Nastaví typ barvy tlačítka na jednoduchou nebo gradient"
+
+#. AI-generated
+#: js/editor_blocks.js:17008
+msgid "Change to normal button on hover"
+msgstr "Změnit na běžné tlačítko při přejíždění myší"
+
+#. AI-generated
+#: js/editor_blocks.js:17009
+msgid "Triggers change from ghost to normal button when you mouse over"
+msgstr ""
+"Spustí zmeny od stínovej verzie tlačidla na normálnu pri prechode myšou"
+
+#. AI-generated
+#: js/editor_blocks.js:17013
+msgid "Collapse buttons on"
+msgstr "Zbali tlačidlá na"
+
+#. AI-generated
+#: js/editor_blocks.js:17014
+msgid "Sets when buttons will be triggered to arrange vertically"
+msgstr "Nastavuje, keď budú tlačidlá spustené na vertikálne usporiadanie"
+
+#. AI-generated
+#: js/editor_blocks.js:17019
+msgid "Adjusts the space between block elements"
+msgstr "Upravuje priestor medzi blokovými prvkom"
+
+#. AI-generated
+#: js/editor_blocks.js:17023
+msgid "Block title spacing"
+msgstr "Odsadenie nadpisu bloku"
+
+#. AI-generated
+#: js/editor_blocks.js:17024
+msgid "Adjusts the space below the block title"
+msgstr "Upravuje priestor pod nadpisom bloku"
+
+#. AI-generated
+#: js/editor_blocks.js:17028
+msgid "Block description spacing"
+msgstr "Odsadenie popisu bloku"
+
+#. AI-generated
+#: js/editor_blocks.js:17029
+msgid "Adjusts the space below the block description"
+msgstr "Upravuje priestor pod popisom bloku"
+
+#. AI-generated
+#: js/editor_blocks.js:17033
+msgid "Image spacing"
+msgstr "Odsadenie obrázka"
+
+#. AI-generated
+#: js/editor_blocks.js:17034 js/editor_blocks.js:17370
+msgid "Adjusts the space below the image"
+msgstr "Upravuje priestor pod obrázkom"
+
+#. AI-generated
+#: js/editor_blocks.js:17038
+msgid "Number spacing"
+msgstr "Oddelenie čísel"
+
+#. AI-generated
+#: js/editor_blocks.js:17039
+msgid "Adjusts the space below the number"
+msgstr "Upravuje priestor pod číslom"
+
+#. AI-generated
+#: js/editor_blocks.js:17043
+msgid "Icon spacing"
+msgstr "Oddelenie ikon"
+
+#. AI-generated
+#: js/editor_blocks.js:17044
+msgid "Adjusts the space below the icon"
+msgstr "Upravuje priestor pod ikonou"
+
+#. AI-generated
+#: js/editor_blocks.js:17048
+msgid "Title spacing"
+msgstr "Oddelenie nadpisu"
+
+#. AI-generated
+#: js/editor_blocks.js:17049 js/editor_blocks.js:17275
+#: js/editor_blocks.js:17375 js/editor_blocks.js:17425
+msgid "Adjusts the space below the title"
+msgstr "Upravuje priestor pod nadpisom"
+
+#. AI-generated
+#: js/editor_blocks.js:17053
+msgid "Name / position spacing"
+msgstr "Oddelenie mena / pozície"
+
+#. AI-generated
+#: js/editor_blocks.js:17054
+msgid "Adjusts the space below the name / position"
+msgstr "Upravuje priestor pod menom / pozíciou"
+
+#. AI-generated
+#: js/editor_blocks.js:17058 js/editor_blocks.js:17394
+#: js/editor_blocks.js:17434
+msgid "Description Spacing"
+msgstr "Oddelenie popisu"
+
+#. AI-generated
+#: js/editor_blocks.js:17059 js/editor_blocks.js:17395
+#: js/editor_blocks.js:17435
+msgid "Adjusts the space below the description"
+msgstr "Upravuje priestor pod popisom"
+
+#. AI-generated
+#: js/editor_blocks.js:17063
+msgid "Button spacing"
+msgstr "Odsadenie tlačidiel"
+
+#. AI-generated
+#: js/editor_blocks.js:17064
+msgid "Adjusts the space beloe the button"
+msgstr "Upravuje odsadenie pod tlačidlom"
+
+#. AI-generated
+#: js/editor_blocks.js:17068
+msgid "Button spacing gap"
+msgstr "Medzera medzi tlačidlami"
+
+#. AI-generated
+#: js/editor_blocks.js:17069
+msgid "Adjusts the gap between the buttons"
+msgstr "Upravuje medzeru medzi tlačidlami"
+
+#. AI-generated
+#: js/editor_blocks.js:17078
+msgid "Background Toggle On/Off"
+msgstr "Prepnutie pozadie On/Off"
+
+#. AI-generated
+#: js/editor_blocks.js:17079
+msgid ""
+"Turns the block background on/off. Turn on to enable different background "
+"settings."
+msgstr "Zapne/vypne pozadie bloku. Zapnutie umožní rôzne nastavenia pozadia."
+
+#. AI-generated
+#: js/editor_blocks.js:17085
+msgid "Adjusts the transparency of the background color"
+msgstr "Upravuje prehľadnosť farby pozadia"
+
+#. AI-generated
+#: js/editor_blocks.js:17090
+msgid "Adjusts the intensity of the background media tint"
+msgstr "Upravuje intenzitu odstínu pozadievých médií"
+
+#. AI-generated
+#: js/editor_blocks.js:17094
+msgid "Color type"
+msgstr "Typ farby"
+
+#. AI-generated
+#: js/editor_blocks.js:17095
+msgid "Sets the color to either a single color or a gradient"
+msgstr "Nastavuje farbu buď na jednotlivú farbu alebo gradient"
+
+#. AI-generated
+#: js/editor_blocks.js:17100
+msgid "Keeps the background image fixed in place while scrolling"
+msgstr "Udržiava obrázok na pozadí na mieste počas posúvania"
+
+#. AI-generated
+#: js/editor_blocks.js:17104
+msgid "Gradient direction"
+msgstr "Smernica gradientu"
+
+#. AI-generated
+#: js/editor_blocks.js:17105
+msgid "Sets the direction (in degrees) of the colors"
+msgstr "Nastavuje smer (v stupeňoch) farieb"
+
+#. AI-generated
+#: js/editor_blocks.js:17109
+msgid "Gradient Color location"
+msgstr "Umiestnenie farieb gradientu"
+
+#. AI-generated
+#: js/editor_blocks.js:17110
+msgid "Sets the placement of each color in relation to the other color"
+msgstr "Nastavuje umiestnenie každej farby vzhľadom na inú farbu"
+
+#. AI-generated
+#: js/editor_blocks.js:17115
+msgid "Chooses which part of the background image will be the focal point"
+msgstr "Určuje, ktorá časť obrázku na pozadí bude bodom zamerania"
+
+#. AI-generated
+#: js/editor_blocks.js:17120
+msgid "Covers the background with tiled images"
+msgstr "Pokryje pozadie opakovanými obrázkami"
+
+#. AI-generated
+#: js/editor_blocks.js:17125
+msgid "Sets the display image size"
+msgstr "Nastavuje veľkosť zobrazeného obrázka"
+
+#. AI-generated
+#: js/editor_blocks.js:17130
+msgid ""
+"Sets how this background gradient/image blends into the other background"
+msgstr "Nastavuje, ako sa tento gradient/pozadie pripája k inému pozadí"
+
+#. AI-generated
+#: js/editor_blocks.js:17134
+msgid "Separator Top On and Off"
+msgstr "Oddelovač Horný Zapnutý a Vypnutý"
+
+#. AI-generated
+#: js/editor_blocks.js:17135
+msgid ""
+"Turns the top separator on/off. Turn on to enable different separator "
+"settings."
+msgstr ""
+"Zapne/vypne hornú oddelovaciu čiaru. Zapnite, aby ste povolili rôzne "
+"nastavenia oddelovacej čiary."
+
+#. AI-generated
+#: js/editor_blocks.js:17139
+msgid "Separator Bottom On and Off"
+msgstr "Oddelenie spodnej čiary zapnuté a vypnuté"
+
+#. AI-generated
+#: js/editor_blocks.js:17140
+msgid ""
+"Turns the bottom separator on/off. Turn on to enable different separator "
+"settings."
+msgstr ""
+"Zapne/vypne spodnú oddelovaciu čiaru. Zapnite, aby ste povolili rôzne "
+"nastavenia oddelovacej čiary."
+
+#. AI-generated
+#: js/editor_blocks.js:17144
+msgid "Separator height"
+msgstr "Výška oddelovacej čiary"
+
+#. AI-generated
+#: js/editor_blocks.js:17145
+msgid "Adjusts the height of the separator to stretch or compress vertically"
+msgstr ""
+"Upravuje výšku oddelovacej čiary na zväčšenie alebo zmenešenie vertikálne"
+
+#. AI-generated
+#: js/editor_blocks.js:17149
+msgid "Separator width"
+msgstr "Šírka oddelovacej čiary"
+
+#. AI-generated
+#: js/editor_blocks.js:17150
+msgid "Adusts the width of the separator to stretch or compress horizantally"
+msgstr ""
+"Upravuje šírku oddelovacej čiary na zväčšenie alebo zmenešenie vodorovne"
+
+#. AI-generated
+#: js/editor_blocks.js:17155
+msgid ""
+"Adjusts the intensity of the separator shadow and makes the separator more "
+"prominent"
+msgstr "Upravuje intenzitu stínu oddelovacej čiary a urobí ju výraznejšou"
+
+#. AI-generated
+#: js/editor_blocks.js:17159 js/editor_blocks.js:18835
+#: js/editor_blocks.js:18907
+msgid "Bring to Front"
+msgstr "Presunúť na prednú plochu"
+
+#. AI-generated
+#: js/editor_blocks.js:17160
+msgid "Brings the separator layer in front of other block elements"
+msgstr ""
+"Presunie vrstvu oddelovacej čiary na prednú stranu iných blokových prvkov"
+
+#. AI-generated
+#: js/editor_blocks.js:17164
+msgid "Layer 2"
+msgstr "Vrstva 2"
+
+#. AI-generated
+#: js/editor_blocks.js:17165
+msgid ""
+"Turns a second separator layer on/off. Turn on to enable the separate layer "
+"settings."
+msgstr ""
+"Povolenie/zakázanie druhej vrstvy oddeľovača. Zapnite pre povolenie "
+"nastavení tejto vrstvy."
+
+#. AI-generated
+#: js/editor_blocks.js:17169
+msgid "Layer 3"
+msgstr "Vrstva 3"
+
+#. AI-generated
+#: js/editor_blocks.js:17170
+msgid ""
+"Turns a third separator layer on/off. Turn on to enable the separate layer "
+"settings."
+msgstr ""
+"Povolenie/zakázanie tretieho vrstvy oddeľovača. Zapnite pre povolenie "
+"nastavení tejto vrstvy."
+
+#. AI-generated
+#: js/editor_blocks.js:17174
+msgid "Layer Opacity"
+msgstr "Prehľadnosť vrstvy"
+
+#. AI-generated
+#: js/editor_blocks.js:17175
+msgid "Adjusts the transparency of the separator layer"
+msgstr "Nastavuje prehľadnosť vrstvy oddeľovača"
+
+#. AI-generated
+#: js/editor_blocks.js:17179
+msgid "Layer blend mode"
+msgstr "Režim zlúčenia vrstvy"
+
+#. AI-generated
+#: js/editor_blocks.js:17180
+msgid "Sets how the sepator layer is blended into the background"
+msgstr "Nastavuje, ako sa vrstva oddeľovača zlúči s pozadím"
+
+#. AI-generated
+#: js/editor_blocks.js:17185
+msgid "Adjusts the transparency of the entire block"
+msgstr "Nastavuje prehľadnosť celého bloku"
+
+#. AI-generated
+#: js/editor_blocks.js:17189 js/editor_blocks.js:17829
+msgid "Z-Index"
+msgstr "Z-Index"
+
+#. AI-generated
+#: js/editor_blocks.js:17190
+msgid ""
+"Sets the stack order of different blocks to make one appear in front of "
+"another. A block with a higher z-index will show up on top of another block "
+"with a lower z-index."
+msgstr ""
+"Nastavuje poradie vrstiev rôznych blokov, aby sa jeden z nich zobrazoval "
+"pred iným. Blok s vyšším z-indexom sa zobrazí nad blokom s nižším z-indexom."
+
+#. AI-generated
+#: js/editor_blocks.js:17194 js/editor_blocks.js:17934
+msgid "Block Spacing"
+msgstr "Odsadenie bloku"
+
+#. AI-generated
+#: js/editor_blocks.js:17195
+msgid "Set margins, paddings and alignment of the block and its content"
+msgstr ""
+"Nastavuje okrajové odsadenia, vnořené odsadenia a zarovnanie bloku a jeho "
+"obsahu"
+
+#. AI-generated
+#: js/editor_blocks.js:17199 js/editor_blocks.js:18085
+#: js/editor_blocks.js:18115 js/editor_blocks.js:18143
+msgid "Block Margins"
+msgstr "Okrajové odsadenia bloku"
+
+#. AI-generated
+#: js/editor_blocks.js:17200
+msgid ""
+"Sets the block margin, i.e. the space outside the block between the block "
+"border and the next block"
+msgstr ""
+"Nastavuje okrajové odsadenie bloku, t.j. priestor vonkajšie od bloku medzi "
+"okrajom bloku a najbližším blokom"
+
+#. AI-generated
+#: js/editor_blocks.js:17204
+msgid "Block Padding"
+msgstr "Vnořené odsadenia bloku"
+
+#. AI-generated
+#: js/editor_blocks.js:17205
+msgid ""
+"Sets the block padding, i.e. the space inside the block between the column "
+"container and the block border"
+msgstr ""
+"Nastavuje vnořené odsadenie bloku, t.j. priestor vnútri bloku medzi "
+"kontajnerom stĺpcov a okrajom bloku"
+
+#. AI-generated
+#: js/editor_blocks.js:17209
+msgid "Min Block Height"
+msgstr "Minimálna výška bloku"
+
+#. AI-generated
+#: js/editor_blocks.js:17210
+msgid "Adjusts the minimum allowable height of the block"
+msgstr "Upravuje minimálnu povolenú výšku bloku"
+
+#. AI-generated
+#: js/editor_blocks.js:17214 js/editor_blocks.js:17254
+#: js/editor_blocks.js:17987 js/editor_blocks.js:17995
+#: js/editor_blocks.js:18003 js/editor_blocks.js:28917
+#: js/editor_blocks.js:28924 js/editor_blocks.js:28931
+#: js/editor_blocks.js:29652
+msgid "Content Vertical Align"
+msgstr "Svislé zarovnanie obsahu"
+
+#. AI-generated
+#: js/editor_blocks.js:17215
+msgid ""
+"Sets the placement of the column container to top, center or bottom. "
+"Available when the min. block height is set to higher than default."
+msgstr ""
+"Nastavuje umiestnenie kontajnera stĺpca na vrch, stredu alebo spodok. K "
+"dispozícii je, keď je minimálna výška bloku nastavená vyššie ako predvolené."
+
+#. AI-generated
+#: js/editor_blocks.js:17219
+msgid "Max Content Width"
+msgstr "Maximálna šírka obsahu"
+
+#. AI-generated
+#: js/editor_blocks.js:17220
+msgid ""
+"Adjusts the maximum allowable width of the block. The settings will depend "
+"on the block width you set on the toolbar."
+msgstr ""
+"Upravuje maximálnu povolenú šírku bloku. Nastavenia závisia od šírky bloku, "
+"ktorú nastavíte na paneli nástrojov."
+
+#. AI-generated
+#: js/editor_blocks.js:17224 js/editor_blocks.js:18061
+#: js/editor_blocks.js:18069 js/editor_blocks.js:18077
+#: js/editor_blocks.js:28955 js/editor_blocks.js:28962
+#: js/editor_blocks.js:28969 js/editor_blocks.js:29703
+#: js/editor_blocks.js:29710 js/editor_blocks.js:29717
+msgid "Content Horizontal Align"
+msgstr "Vodorovné zarovnanie obsahu"
+
+#. AI-generated
+#: js/editor_blocks.js:17225
+msgid ""
+"Sets the placement of the column container to left, center or right. Not "
+"available when block width is set to full width."
+msgstr ""
+"Nastavuje umiestnenie kontajnera stĺpca naľavo, do stredu alebo napravo. Nie"
+" je k dispozícii, keď je šírka bloku nastavená na celú šírku."
+
+#. AI-generated
+#: js/editor_blocks.js:17229 js/editor_blocks.js:18410
+msgid "Column Spacing & More"
+msgstr "Rozteky stĺpcov a viac"
+
+#. AI-generated
+#: js/editor_blocks.js:17230
+msgid ""
+"Sets column paddings, the space inside the block between the block elements "
+"and the column container border"
+msgstr ""
+"Nastavuje paddingy stĺpcov, medzery vnútri bloku medzi prvkom bloku a "
+"okrajom kontajnera stĺpca"
+
+#. AI-generated
+#: js/editor_blocks.js:17235
+msgid ""
+"Sets the column padding, the space inside the block between the block "
+"elements and the column container border"
+msgstr ""
+"Nastavuje padding stĺpca, medzeru vnútri bloku medzi prvkom bloku a okrajom "
+"kontajnera stĺpca"
+
+#. AI-generated
+#: js/editor_blocks.js:17239
+msgid "Column Gap"
+msgstr "Rozteky stĺpcov"
+
+#. AI-generated
+#: js/editor_blocks.js:17240
+msgid "Sets the distance between two or more columns"
+msgstr "Nastavuje vzdialenosť medzi dvoma alebo viacerými stĺpcami"
+
+#. AI-generated
+#: js/editor_blocks.js:17244 js/editor_blocks.js:28479
+msgid "Column Vertical Align"
+msgstr "Zarovnanie stĺpca vertikálne"
+
+#. AI-generated
+#: js/editor_blocks.js:17245
+msgid ""
+"Sets the placement of the column container to top, center, bottom or "
+"stretch. Available when column heights are different."
+msgstr ""
+"Nastavuje umiestnenie kontajnera stĺpca na vrch, stredu, spodok alebo "
+"natiahnutie. K dispozícii je, keď sú rôzne výšky stĺpcov."
+
+#. AI-generated
+#: js/editor_blocks.js:17249
+msgid "Min Column Height"
+msgstr "Minimálna výška stĺpca"
+
+#. AI-generated
+#: js/editor_blocks.js:17250
+msgid "Adjusts the minimum allowable height of the column container"
+msgstr "Upravuje minimálnu povolenú výšku kontajnera stĺpca"
+
+#. AI-generated
+#: js/editor_blocks.js:17255
+msgid ""
+"Sets the placement of the block elements to top, center, bottom or stretch. "
+"Available when column heights are different or when min. column height is "
+"set to higher than default."
+msgstr ""
+"Nastavuje umiestnenie prvkov bloku na vrch, stredu, spodok alebo "
+"natiahnutie. K dispozícii je, keď sú rôzne výšky stĺpcov alebo keď je "
+"minimálna výška stĺpca nastavená vyššie ako predvolené."
+
+#. AI-generated
+#: js/editor_blocks.js:17259 js/editor_blocks.js:21933
+msgid "Close adjacent on open"
+msgstr "Zavrie príležité po otvorení"
+
+#. AI-generated
+#: js/editor_blocks.js:17260
+msgid "Automatically closes adjacent accordion panels when clicked"
+msgstr "Automaticky zavrie príležité panely akordiálu po kliknutí"
+
+#. AI-generated
+#: js/editor_blocks.js:17264
+msgid "Closed state Background Color"
+msgstr "Farba pozadia v zatvorenom stave"
+
+#. AI-generated
+#: js/editor_blocks.js:17265
+msgid "Sets color of the panel when closed"
+msgstr "Nastavuje farbu panelu v zatvorenom stave"
+
+#. AI-generated
+#: js/editor_blocks.js:17269
+msgid "Accordion Padding"
+msgstr "Odsadenie akordiálu"
+
+#. AI-generated
+#: js/editor_blocks.js:17270
+msgid ""
+"Sets the accordion padding, i.e. the space inside the block between the "
+"panel elements and the panel border"
+msgstr ""
+"Nastavuje padding akordu, t.j. priestor vo vnútri bloku medzi prvkom panely "
+"a okrajom panely"
+
+#. AI-generated
+#: js/editor_blocks.js:17274
+msgid "Accordion Title Spacing"
+msgstr "Rozmernosť medzery nadpisu akordu"
+
+#. AI-generated
+#: js/editor_blocks.js:17279 js/editor_blocks.js:22094
+#: js/editor_blocks.js:22739
+msgid "Border"
+msgstr "Okraje"
+
+#. AI-generated
+#: js/editor_blocks.js:17280
+msgid ""
+"Adjusts the thickness and color of the border of a closed panel for the "
+"Lined to Colored layout"
+msgstr ""
+"Upravuje hrúbku a farbu okraja zatvoreného panelu pre rozloženie Spojené na "
+"farbiste"
+
+#. AI-generated
+#: js/editor_blocks.js:17284
+msgid "Border Size"
+msgstr "Rozmer okraja"
+
+#. AI-generated
+#: js/editor_blocks.js:17285
+msgid ""
+"Adjusts the thickness of the border of a closed panel for the Lined to "
+"Colored layout"
+msgstr ""
+"Upravuje hrúbku okraja zatvoreného panelu pre rozloženie Spojené na farbiste"
+
+#. AI-generated
+#: js/editor_blocks.js:17289
+msgid "Image Column Width"
+msgstr "Šírka stĺpca obrázku"
+
+#. AI-generated
+#: js/editor_blocks.js:17290
+msgid "Adjusts the width of the image"
+msgstr "Upravuje šírku obrázku"
+
+#. AI-generated
+#: js/editor_blocks.js:17294
+msgid "Container Width"
+msgstr "Šírka kontajnera"
+
+#. AI-generated
+#: js/editor_blocks.js:17295
+msgid "Adjusts the width of the text and button container"
+msgstr "Upravuje šírku kontajneru textu a tlačidla"
+
+#. AI-generated
+#: js/editor_blocks.js:17299
+msgid "Container Offset"
+msgstr "Posun kontajnera"
+
+#. AI-generated
+#: js/editor_blocks.js:17300
+msgid ""
+"Adjusts the relative arrangement of the image and the text and button "
+"contianer"
+msgstr "Upravuje relatívnu pozíciu obrázka a kontajnera s textom a tlačidlom"
+
+#. AI-generated
+#: js/editor_blocks.js:17304
+msgid "Display as a grid"
+msgstr "Zobraziť ako sieť"
+
+#. AI-generated
+#: js/editor_blocks.js:17305
+msgid "Displays the list in an evenly-spaced grid arrangement"
+msgstr "Zobrazuje zoznam vo voľne rozmiestenej sieťovej útvoru"
+
+#. AI-generated
+#: js/editor_blocks.js:17309 js/editor_blocks.js:29351
+msgid "List Gap"
+msgstr "Medzera v zozname"
+
+#. AI-generated
+#: js/editor_blocks.js:17310
+msgid "Adjusts the space between different list lines"
+msgstr "Upravuje priestor medzi rôznymi riadkami zoznamu"
+
+#. AI-generated
+#: js/editor_blocks.js:17314 js/editor_blocks.js:18797
+#: js/editor_blocks.js:18869 js/editor_blocks.js:21493
+#: js/editor_blocks.js:26279 js/editor_blocks.js:26325
+#: js/editor_blocks.js:27928 js/editor_blocks.js:28415
+#: js/editor_blocks.js:28908 js/editor_blocks.js:30234
+#: js/editor_blocks.js:30250 js/editor_blocks.js:30265
+msgid "Height"
+msgstr "Výška"
+
+#. AI-generated
+#: js/editor_blocks.js:17315
+msgid "Adjusts the height of the image box"
+msgstr "Upravuje výšku obrázkovej šachtice"
+
+#. AI-generated
+#: js/editor_blocks.js:17319 js/editor_blocks.js:22873
+msgid "Dismissible"
+msgstr "Zatváratelné"
+
+#. AI-generated
+#: js/editor_blocks.js:17320
+msgid "Provides option to close the notification"
+msgstr "Poskytuje možnosť zavrieť upozornenie"
+
+#. AI-generated
+#: js/editor_blocks.js:17324 js/editor_blocks.js:23804
+msgid "Content Order"
+msgstr "Pośorovanie obsahu"
+
+#. AI-generated
+#: js/editor_blocks.js:17325
+msgid ""
+"Sets the order of the items displayed (category, title, meta, excerpt) for "
+"each post"
+msgstr ""
+"Nastavuje pośoro vanie zobrazenžých položk (kategória, názov, meta, "
+"vylíšenie) pre každý prispevok"
+
+#. AI-generated
+#: js/editor_blocks.js:17329
+msgid "Meta Separator"
+msgstr "Oddeľk medzi meta položkami"
+
+#. AI-generated
+#: js/editor_blocks.js:17330
+msgid "Sets the separators between meta items (dot, space, comma, dash, pipe)"
+msgstr ""
+"Nastavuje oddeľky medzi položkami meta (tešěňka, medzera, čiarka, pomlčka, "
+"hranica)"
+
+#. AI-generated
+#: js/editor_blocks.js:17334
+msgid "Vertical Margin"
+msgstr "Vodorovná margina"
+
+#. AI-generated
+#: js/editor_blocks.js:17335
+msgid ""
+"Adjusts the space between the divider and the vertically adjacent blocks"
+msgstr "Upravuje priestor medzi oddielenžiom a susediacimi blokmi vodorovne"
+
+#. AI-generated
+#: js/editor_blocks.js:17339
+msgid "Image Align"
+msgstr "Zarovnanie obrázkov"
+
+#. AI-generated
+#: js/editor_blocks.js:17344 js/editor_blocks.js:17449
+msgid "Title Align"
+msgstr "Zarovnanie názvu"
+
+#. AI-generated
+#: js/editor_blocks.js:17345 js/editor_blocks.js:17450
+msgid "Adjusts the placement of the title to align left, center or right"
+msgstr "Upravuje umiestnenie názvu na zarovnanie vňava, stred alebo pravo"
+
+#. AI-generated
+#: js/editor_blocks.js:17349
+msgid "Price Align"
+msgstr "Zarovnanie ceny"
+
+#. AI-generated
+#: js/editor_blocks.js:17350
+msgid "Adjusts the placement of the price to align left, center or right"
+msgstr "Upravuje umiestnenie ceny na zarovnanie vľavo, na stred alebo vpravo"
+
+#. AI-generated
+#: js/editor_blocks.js:17354
+msgid "Sub Price Align"
+msgstr "Zarovnanie podceny"
+
+#. AI-generated
+#: js/editor_blocks.js:17355 js/editor_blocks.js:17445
+msgid "Adjusts the placement of the subtitle to align left, center or right"
+msgstr ""
+"Upravuje umiestnenie podtitulku na zarovnanie vľavo, na stred alebo vpravo"
+
+#. AI-generated
+#: js/editor_blocks.js:17359
+msgid "Button Align"
+msgstr "Zarovnanie tlačidla"
+
+#. AI-generated
+#: js/editor_blocks.js:17360
+msgid "Adjusts the placement of the button to align left, center or right"
+msgstr ""
+"Upravuje umiestnenie tlačidla na zarovnanie vľavo, na stred alebo vpravo"
+
+#. AI-generated
+#: js/editor_blocks.js:17364 js/editor_blocks.js:17454
+msgid "Description Align"
+msgstr "Zarovnanie popisu"
+
+#. AI-generated
+#: js/editor_blocks.js:17365 js/editor_blocks.js:17455
+msgid ""
+"Adjusts the placement of the description to align left, center or right"
+msgstr ""
+"Upravuje umiestnenie popisu na zarovnanie vľavo, na stred alebo vpravo"
+
+#. AI-generated
+#: js/editor_blocks.js:17369
+msgid "Image Spacing"
+msgstr "Odsadenie obrázkov"
+
+#. AI-generated
+#: js/editor_blocks.js:17374 js/editor_blocks.js:17424
+msgid "Title Spacing"
+msgstr "Odsadenie titulku"
+
+#. AI-generated
+#: js/editor_blocks.js:17379
+msgid "Price Spacing"
+msgstr "Odsadenie ceny"
+
+#. AI-generated
+#: js/editor_blocks.js:17380
+msgid "Adjusts the space below the price"
+msgstr "Upravuje priestor pod cienou"
+
+#. AI-generated
+#: js/editor_blocks.js:17384
+msgid "Sub Price Spacing"
+msgstr "Odsadenie ceny"
+
+#. AI-generated
+#: js/editor_blocks.js:17385 js/editor_blocks.js:17420
+msgid "Adjusts the space below the subtitle"
+msgstr "Upravuje priestor pod podtitulom"
+
+#. AI-generated
+#: js/editor_blocks.js:17389
+msgid "Button Spacing"
+msgstr "Odsadenie tlačidla"
+
+#. AI-generated
+#: js/editor_blocks.js:17390
+msgid "Adjusts the space below the button"
+msgstr "Upravuje priestor pod tlačidlom"
+
+#. AI-generated
+#: js/editor_blocks.js:17399
+msgid "Overlay Color"
+msgstr "Farba prekrytu"
+
+#. AI-generated
+#: js/editor_blocks.js:17400
+msgid "Sets the overlay color of all image boxes"
+msgstr "Nastavuje farbu prekrytu všetkých obrázkových šacht"
+
+#. AI-generated
+#: js/editor_blocks.js:17404
+msgid "Overlay Hover Color"
+msgstr "Farba prekrytu pri prechode myšou"
+
+#. AI-generated
+#: js/editor_blocks.js:17405
+msgid "Triggers change in overlay color when you mouse over"
+msgstr "Spúšťa zmenu farby prekrytu pri prechode myšou"
+
+#. AI-generated
+#: js/editor_blocks.js:17409
+msgid "Image Hover Effect"
+msgstr "Efekt prechodu obrázku"
+
+#. AI-generated
+#: js/editor_blocks.js:17410
+msgid "Sets an effect that animates the image"
+msgstr "Nastavuje efekt, ktorý animuje obrázok"
+
+#. AI-generated
+#: js/editor_blocks.js:17414
+msgid "Box Hover Effect"
+msgstr "Efekt prechodu obdĺžnika"
+
+#. AI-generated
+#: js/editor_blocks.js:17415
+msgid "Sets an effect that animates the container of the image"
+msgstr "Nastavuje efekt, ktorý animuje kontajner obrázka"
+
+#. AI-generated
+#: js/editor_blocks.js:17419
+msgid "Subtitle Spacing"
+msgstr "Odsadenie podtitulov"
+
+#. AI-generated
+#: js/editor_blocks.js:17429
+msgid "Line Spacing"
+msgstr "Odsadenie riadkov"
+
+#. AI-generated
+#: js/editor_blocks.js:17430
+msgid "Adjusts the space below the line"
+msgstr "Upravuje odsadenie pod riadkom"
+
+#. AI-generated
+#: js/editor_blocks.js:17439
+msgid "Arrow Spacing"
+msgstr "Odsadenie šípky"
+
+#. AI-generated
+#: js/editor_blocks.js:17440
+msgid "Adjusts the space below the arrow"
+msgstr "Upravuje odsadenie pod šípkou"
+
+#. AI-generated
+#: js/editor_blocks.js:17444
+msgid "Subtitle Align"
+msgstr "Zarovnanie podtitulov"
+
+#. AI-generated
+#: js/editor_blocks.js:17459
+msgid "Arrow Align"
+msgstr "Zarovnanie šípky"
+
+#. AI-generated
+#: js/editor_blocks.js:17460
+msgid "Adjusts the placement of the arrow to align left, center or right"
+msgstr "Upravuje umiestnenie šípky na zarovnanie vľavo, na stred alebo vpravo"
+
+#. AI-generated
+#: js/editor_blocks.js:17464
+msgid "Video popup width"
+msgstr "Šírka video popupu"
+
+#. AI-generated
+#: js/editor_blocks.js:17465
+msgid "Adjusts the width of the video popup container"
+msgstr "Upravuje šírku kontajnera video popupu"
+
+#. AI-generated
+#: js/editor_blocks.js:17469
+msgid "Video popup height"
+msgstr "Výška video popupu"
+
+#. AI-generated
+#: js/editor_blocks.js:17470
+msgid "Adjusts the height of the video popup container"
+msgstr "Upravuje výšku kontajnera video popupu"
+
+#. AI-generated
+#: js/editor_blocks.js:17484
+msgid "Row gap"
+msgstr "Roztelesňovanie riadkov"
+
+#. AI-generated
+#: js/editor_blocks.js:17485
+msgid "Adjusts the vertical row gap between columns"
+msgstr "Upravuje vertikálne telesňovanie medzi stĺpcomi"
+
+#. AI-generated
+#: js/editor_blocks.js:17489
+msgid "No paddings"
+msgstr "Žiadne paddingy"
+
+#. AI-generated
+#: js/editor_blocks.js:17490
+msgid "Removes all outer paddings of the block"
+msgstr "Odstránia všetky vonkajšie paddingy bloku"
+
+#. AI-generated
+#: js/editor_blocks.js:17494
+msgid "Column widths"
+msgstr "Šírky stĺpcov"
+
+#. AI-generated
+#: js/editor_blocks.js:17495
+msgid "Adjust the individual widths of each column"
+msgstr "Upravte šírku každého stĺpca"
+
+#. AI-generated
+#: js/editor_blocks.js:17499
+msgid "Column arrangement"
+msgstr "Rozloženie stĺpcov"
+
+#. AI-generated
+#: js/editor_blocks.js:17500
+msgid "Rearrange and move columns around by dragging each handle"
+msgstr "Prepáňte a presuňte stĺpce pomocou každej držadla"
+
+#. AI-generated
+#: js/editor_blocks.js:17537
+msgid "Stop showing tooltips"
+msgstr "Zastaviť zobrazenie návodov"
+
+#. AI-generated
+#: js/editor_blocks.js:17549
+msgid "Help"
+msgstr "Pomoc"
+
+#. AI-generated
+#: js/editor_blocks.js:17785 js/editor_blocks.js:20857
+#: js/editor_blocks.js:21404 js/editor_blocks.js:21930
+#: js/editor_blocks.js:22724 js/editor_blocks.js:23775
+#: js/editor_blocks.js:26193 js/editor_blocks.js:26639
+#: js/editor_blocks.js:27845 js/editor_blocks.js:28372
+#: js/editor_blocks.js:28901 js/editor_blocks.js:29327
+#: js/editor_blocks.js:29645 js/editor_blocks.js:30231
+msgid "General"
+msgstr "Všeobecné"
+
+#. AI-generated
+#: js/editor_blocks.js:17788
+msgid "Block"
+msgstr "Blok"
+
+#. AI-generated
+#: js/editor_blocks.js:17792
+msgctxt "HTML Tag"
+msgid "Div"
+msgstr "Div"
+
+#. AI-generated
+#: js/editor_blocks.js:17793
+msgctxt "HTML Tag"
+msgid "Blockquote"
+msgstr "Citácia"
+
+#. AI-generated
+#: js/editor_blocks.js:17795
+msgctxt "HTML Tag"
+msgid "Section"
+msgstr "Sekcia"
+
+#. AI-generated
+#: js/editor_blocks.js:17796
+msgctxt "HTML Tag"
+msgid "Article"
+msgstr "Článok"
+
+#. AI-generated
+#: js/editor_blocks.js:17798
+msgctxt "HTML Tag"
+msgid "Aside"
+msgstr "Stranica"
+
+#. AI-generated
+#: js/editor_blocks.js:17799
+msgctxt "HTML Tag"
+msgid "Main"
+msgstr "Hlavná časť"
+
+#. AI-generated
+#: js/editor_blocks.js:17801
+msgctxt "HTML Tag"
+msgid "Header"
+msgstr "Záhlavie"
+
+#. AI-generated
+#: js/editor_blocks.js:17802
+msgctxt "HTML Tag"
+msgid "Footer"
+msgstr "Zápatie"
+
+#. AI-generated
+#: js/editor_blocks.js:17804
+msgctxt "HTML Tag"
+msgid "Nav"
+msgstr "Navigácia"
+
+#. AI-generated
+#: js/editor_blocks.js:17805
+msgctxt "HTML Tag"
+msgid "Address"
+msgstr "Adresa"
+
+#. AI-generated
+#: js/editor_blocks.js:17807
+msgctxt "HTML Tag"
+msgid "Hgroup"
+msgstr "Hgroup"
+
+#. AI-generated
+#: js/editor_blocks.js:17938 js/editor_blocks.js:17955
+#: js/editor_blocks.js:17971
+msgid "Min. Block Height"
+msgstr "Min. výška bloku"
+
+#. AI-generated
+#: js/editor_blocks.js:18011 js/editor_blocks.js:18029
+#: js/editor_blocks.js:18045
+msgid "Max. Content Width"
+msgstr "Max. šírka obsahu"
+
+#. AI-generated
+#: js/editor_blocks.js:18171 js/editor_blocks.js:18200
+#: js/editor_blocks.js:18228
+msgid "Block Paddings"
+msgstr "Paddingy bloku"
+
+#. AI-generated
+#: js/editor_blocks.js:18497
+msgid "Responsive"
+msgstr "Reagujúce"
+
+#. AI-generated
+#: js/editor_blocks.js:18500
+msgid "Hide on Desktop"
+msgstr "Skryť na plošnom počítači"
+
+#. AI-generated
+#: js/editor_blocks.js:18506
+msgid "Hide on Tablet"
+msgstr "Skryť na tablete"
+
+#. AI-generated
+#: js/editor_blocks.js:18512
+msgid "Hide on Mobile"
+msgstr "Skryť na mobilnom zariadení"
+
+#. AI-generated
+#: js/editor_blocks.js:18644
+msgid "Block Background"
+msgstr "Pozadie bloku"
+
+#. AI-generated
+#: js/editor_blocks.js:18654 js/editor_blocks.js:28404
+msgid "No Paddings"
+msgstr "Bez paddingov"
+
+#. AI-generated
+#: js/editor_blocks.js:18669
+msgid "Align center"
+msgstr "Zarovnať na stred"
+
+#. AI-generated
+#: js/editor_blocks.js:18676
+msgid "Wide width"
+msgstr "Široká šírka"
+
+#. AI-generated
+#: js/editor_blocks.js:18683
+msgid "Full width"
+msgstr "Celá šírka"
+
+#. AI-generated
+#: js/editor_blocks.js:18696
+msgid "Change Alignment"
+msgstr "Zmeniť zarovnanie"
+
+#. AI-generated
+#: js/editor_blocks.js:18773
+msgid "Top Separator"
+msgstr "Horný oddeľovač"
+
+#. AI-generated
+#: js/editor_blocks.js:18804 js/editor_blocks.js:18876
+#: js/editor_blocks.js:21456 js/editor_blocks.js:21467
+#: js/editor_blocks.js:21478 js/editor_blocks.js:26263
+#: js/editor_blocks.js:26309 js/editor_blocks.js:27918
+msgid "Width"
+msgstr "Šírka"
+
+#. AI-generated
+#: js/editor_blocks.js:18816 js/editor_blocks.js:18888
+msgid "Flip Horizontally"
+msgstr "Otočiť vodorovne"
+
+#. AI-generated
+#: js/editor_blocks.js:18822 js/editor_blocks.js:18894
+msgid "Flip Vertically"
+msgstr "Otočiť zvisle"
+
+#. AI-generated
+#: js/editor_blocks.js:18842 js/editor_blocks.js:18914
+#: js/editor_blocks.js:20226 js/editor_blocks.js:20233
+msgid "Say Hello to Gorgeous Separators 👋"
+msgstr "Ako sa stretnete s nádhernými oddeľovačmi 👋"
+
+#. AI-generated
+#: js/editor_blocks.js:18843 js/editor_blocks.js:18915
+msgid ""
+"Add a second & third layer to this separator and make it look even sweeter. "
+"This feature is only available on Stackable Premium"
+msgstr ""
+"Pridajte druhú a tretiu vrstvu k tomuto oddeľovačovi a urobte ho ešte "
+"atraktívnejším. Táto funkcia je k dispozícii len v Stackable Premium"
+
+#. AI-generated
+#: js/editor_blocks.js:18845
+msgid "Bottom Separator"
+msgstr "Dolný oddeľovač"
+
+#. AI-generated
+#: js/editor_blocks.js:19062 js/editor_blocks.js:19308
+#: js/editor_blocks.js:28049
+msgid "Block Title"
+msgstr "Názov bloku"
+
+#. AI-generated
+#: js/editor_blocks.js:19068 js/editor_blocks.js:19234
+#: js/editor_blocks.js:19288 js/editor_blocks.js:19397
+#: js/editor_blocks.js:21692 js/editor_blocks.js:22170
+#: js/editor_blocks.js:23044 js/editor_blocks.js:23186
+#: js/editor_blocks.js:24600 js/editor_blocks.js:24963
+#: js/editor_blocks.js:25770 js/editor_blocks.js:26404
+msgid "Title for This Block"
+msgstr "Názov pre tento blok"
+
+#. AI-generated
+#: js/editor_blocks.js:19084 js/editor_blocks.js:22062
+#: js/editor_blocks.js:22958 js/editor_blocks.js:26217
+#: js/editor_blocks.js:26729 js/editor_blocks.js:27978
+msgid "Title Color"
+msgstr "Farba titulku"
+
+#. AI-generated
+#: js/editor_blocks.js:19086 js/editor_blocks.js:19102
+#: js/editor_blocks.js:19118 js/editor_blocks.js:19166
+#: js/editor_blocks.js:19182 js/editor_blocks.js:19198
+msgid "Max Width"
+msgstr "Maximálna šírka"
+
+#. AI-generated
+#: js/editor_blocks.js:19134 js/editor_blocks.js:19214
+msgid "Horizontal Align"
+msgstr "Vodorovné zarovnanie"
+
+#. AI-generated
+#: js/editor_blocks.js:19145 js/editor_blocks.js:19225
+msgid "Text Align"
+msgstr "Zarovnanie textu"
+
+#. AI-generated
+#: js/editor_blocks.js:19148 js/editor_blocks.js:19319
+msgid "Block Description"
+msgstr "Popis bloku"
+
+#. AI-generated
+#: js/editor_blocks.js:19164 js/editor_blocks.js:22982
+msgid "Description Color"
+msgstr "Farba popisu"
+
+#. AI-generated
+#: js/editor_blocks.js:19439
+msgid "Designs"
+msgstr "Dizajny"
+
+#. AI-generated
+#: js/editor_blocks.js:19441
+msgid "You will not lose your block content when changing designs."
+msgstr "Nevystratíte obsah bloku pri zmene dizajnu."
+
+#. AI-generated
+#: js/editor_blocks.js:19522
+msgid "Custom CSS"
+msgstr "Vlastné CSS"
+
+#. AI-generated
+#: js/editor_blocks.js:19524
+msgid "Say Hello to Custom CSS 👋"
+msgstr "Ahoj na vlastné CSS 👋"
+
+#. AI-generated
+#: js/editor_blocks.js:19525
+msgid ""
+"Further tweak this block by adding guided custom CSS rules. This feature is "
+"only available on Stackable Premium"
+msgstr ""
+"Tento blok ďalej prispôsobte pomocou vodičových pravidiel vlastnej CSS. Táto"
+" funkcia je k dispozícii iba v Stackable Premium"
+
+#. AI-generated
+#: js/editor_blocks.js:19654 js/editor_blocks.js:19665
+#: js/editor_blocks.js:29918
+msgid "Stackable"
+msgstr "Stackable"
+
+#. AI-generated
+#: js/editor_blocks.js:20223 js/editor_blocks.js:20230
+msgid "Layer"
+msgstr "Vrstva"
+
+#. AI-generated
+#: js/editor_blocks.js:20227
+msgid ""
+"Add a second layer to this separator and make it look even sweeter. This "
+"feature is only available on Stackable Premium"
+msgstr ""
+"Pridajte druhú vrstvu k tomuto oddieli a urobte ho ešte atraktívnejším. Táto"
+" funkcia je k dispozícii iba v Stackable Premium"
+
+#. AI-generated
+#: js/editor_blocks.js:20234
+msgid ""
+"Add a third layer to this separator and make it look even sweeter. This "
+"feature is only available on Stackable Premium"
+msgstr ""
+"Pridajte tretiu vrstvu k tomuto oddieli a urobte ho ešte atraktívnejším. "
+"Táto funkcia je k dispozícii iba v Stackable Premium"
+
+#. AI-generated
+#: js/editor_blocks.js:20475
+msgid "Round Thin"
+msgstr "Zaoblené tenké"
+
+#. AI-generated
+#: js/editor_blocks.js:20476
+msgid "Round"
+msgstr "Zaoblené"
+
+#. AI-generated
+#: js/editor_blocks.js:20477
+msgid "Round Thick"
+msgstr "Zaoblené hrubé"
+
+#. AI-generated
+#: js/editor_blocks.js:20478
+msgid "Round Fat"
+msgstr "Zaoblené tlстné"
+
+#. AI-generated
+#: js/editor_blocks.js:20479
+msgid "Square Thin"
+msgstr "Štvorcové tenké"
+
+#. AI-generated
+#: js/editor_blocks.js:20481
+msgid "Square Simple"
+msgstr "Štvorec Jednoduchý"
+
+#. AI-generated
+#: js/editor_blocks.js:20482
+msgid "Square Modern"
+msgstr "Štvorec Moderný"
+
+#. AI-generated
+#: js/editor_blocks.js:20483
+msgid "Square Fat"
+msgstr "Štvorec Tlenský"
+
+#. AI-generated
+#: js/editor_blocks.js:20830
+msgid "Centered Quote"
+msgstr "Citát Na strede"
+
+#. AI-generated
+#: js/editor_blocks.js:20835
+msgid "Huge"
+msgstr "Obrovský"
+
+#. AI-generated
+#: js/editor_blocks.js:20863 js/editor_blocks.js:21429
+#: js/editor_blocks.js:21955 js/editor_blocks.js:22767
+#: js/editor_blocks.js:23884 js/editor_blocks.js:28979
+#: js/editor_blocks.js:29727
+msgid "Container"
+msgstr "Obsah"
+
+#. AI-generated
+#: js/editor_blocks.js:20868 js/editor_blocks.js:20869
+#: js/editor_blocks.js:21432 js/editor_blocks.js:21433
+#: js/editor_blocks.js:21959 js/editor_blocks.js:21960
+#: js/editor_blocks.js:22772 js/editor_blocks.js:22773
+#: js/editor_blocks.js:23889 js/editor_blocks.js:23890
+#: js/editor_blocks.js:28984 js/editor_blocks.js:28985
+#: js/editor_blocks.js:29732 js/editor_blocks.js:29733
+msgid "Background"
+msgstr "Pozadie"
+
+#. AI-generated
+#: js/editor_blocks.js:20921 js/editor_blocks.js:22825
+#: js/editor_blocks.js:23950 js/editor_blocks.js:26662
+#: js/editor_blocks.js:27870 js/editor_blocks.js:29037
+#: js/editor_blocks.js:29785
+msgid "Paddings"
+msgstr "Odsadenia"
+
+#. AI-generated
+#: js/editor_blocks.js:20925
+msgid "Quotation Mark"
+msgstr "Cituacná uvozovka"
+
+#. AI-generated
+#: js/editor_blocks.js:20965
+msgid "Horizontal Position"
+msgstr "Vodorovná pozícia"
+
+#. AI-generated
+#: js/editor_blocks.js:20975
+msgid "Vertical Position"
+msgstr "Vertikálna pozícia"
+
+#. AI-generated
+#: js/editor_blocks.js:20981 js/editor_blocks.js:27900
+#: js/editor_blocks.js:27938
+msgid "Text"
+msgstr "Text"
+
+#. AI-generated
+#: js/editor_blocks.js:21149 js/editor_blocks.js:21309
+msgid "Normal Play Button"
+msgstr "Normálny tlačidlo Hráť"
+
+#. AI-generated
+#: js/editor_blocks.js:21149 js/editor_blocks.js:21311
+msgid "Play Button with Circle"
+msgstr "Tlačidlo Hráť s kružnicou"
+
+#. AI-generated
+#: js/editor_blocks.js:21149 js/editor_blocks.js:21312
+msgid "Outline Play Button"
+msgstr "Obrysové tlačidlo Hráť"
+
+#. AI-generated
+#: js/editor_blocks.js:21407
+msgid "Popup Option #1: Upload Video"
+msgstr "Možnosť výberu Popup #1: Nahrať video"
+
+#. AI-generated
+#: js/editor_blocks.js:21419
+msgid "Popup Option #2: Video URL"
+msgstr "Možnosť výberu Popup #2: URL videa"
+
+#. AI-generated
+#: js/editor_blocks.js:21420
+msgid "Paste a Youtube / Vimeo URL"
+msgstr "Vložte URL z YouTube alebo Vimeo"
+
+#. AI-generated
+#: js/editor_blocks.js:21526
+msgid "Play Button"
+msgstr "Tlačidlo Hráť"
+
+#. AI-generated
+#: js/editor_blocks.js:21530
+msgid "Button Style"
+msgstr "Štýl tlačidla"
+
+#. AI-generated
+#: js/editor_blocks.js:21901
+msgid "Lined to Colored"
+msgstr "Zoskupené do farbených"
+
+#. AI-generated
+#: js/editor_blocks.js:21906
+msgid "Colored"
+msgstr "Farbené"
+
+#. AI-generated
+#: js/editor_blocks.js:21940
+msgid "Open at the start"
+msgstr "Otvoriť pri spustení"
+
+#. AI-generated
+#: js/editor_blocks.js:21946
+msgid "Reverse arrow"
+msgstr "Obrátený šíp"
+
+#. AI-generated
+#: js/editor_blocks.js:22013
+msgid "Closed State Background Color"
+msgstr "Farba pozadia v zatvorenom stave"
+
+#. AI-generated
+#: js/editor_blocks.js:22019
+msgid "Padding"
+msgstr "Padding"
+
+#. AI-generated
+#: js/editor_blocks.js:22680
+msgid "Success"
+msgstr "Úspech"
+
+#. AI-generated
+#: js/editor_blocks.js:22682
+msgid "Error"
+msgstr "Chyba"
+
+#. AI-generated
+#: js/editor_blocks.js:22683
+msgid "Warning"
+msgstr "Upozornenie"
+
+#. AI-generated
+#: js/editor_blocks.js:22693
+msgid "Bordered"
+msgstr "Obmedzené"
+
+#. AI-generated
+#: js/editor_blocks.js:22702
+msgid "Large Icon"
+msgstr "Veľký ikon"
+
+#. AI-generated
+#: js/editor_blocks.js:22727
+msgid "Notification Type"
+msgstr "Typ upozornenia"
+
+#. AI-generated
+#: js/editor_blocks.js:22746
+msgid "Border Thickness"
+msgstr "Hlбst obrysu"
+
+#. AI-generated
+#: js/editor_blocks.js:22855 js/editor_blocks.js:22967
+#: js/editor_blocks.js:27195
+msgid "Description"
+msgstr "Popis"
+
+#. AI-generated
+#: js/editor_blocks.js:22866 js/editor_blocks.js:22991
+msgid "Button"
+msgstr "Tlačidlo"
+
+#. AI-generated
+#: js/editor_blocks.js:22917
+msgid "Icon Location"
+msgstr "Poloha ikony"
+
+#. AI-generated
+#: js/editor_blocks.js:23586
+msgid "Post Type"
+msgstr "Typ príspevku"
+
+#. AI-generated
+#: js/editor_blocks.js:23594
+msgid "Filter by Taxonomy"
+msgstr "Filtrovat podľa taksonomie"
+
+#. AI-generated
+#: js/editor_blocks.js:23601
+msgid "Taxonomy Filter Type"
+msgstr "Typ filtra taksonomie"
+
+#. AI-generated
+#: js/editor_blocks.js:23603
+msgid "Included In"
+msgstr "Zahrnuté v"
+
+#. AI-generated
+#: js/editor_blocks.js:23605
+msgid "Not In"
+msgstr "Nie je v"
+
+#. AI-generated
+#: js/editor_blocks.js:23717
+msgid "List"
+msgstr "Zoznam"
+
+#. AI-generated
+#: js/editor_blocks.js:23718 js/editor_blocks.js:23723
+msgid "Portfolio"
+msgstr "Portfólio"
+
+#. AI-generated
+#: js/editor_blocks.js:23728 js/editor_blocks.js:23738
+msgid "Vertical Card"
+msgstr "Svislá karta"
+
+#. AI-generated
+#: js/editor_blocks.js:23733
+msgid "Horizontal Card"
+msgstr "Vodorovná karta"
+
+#. AI-generated
+#: js/editor_blocks.js:23742
+msgid "Image Card"
+msgstr "Karta s obrázkom"
+
+#. AI-generated
+#: js/editor_blocks.js:23773 js/editor_blocks.js:24002
+#: js/editor_blocks.js:24171
+msgid "Meta"
+msgstr "Meta"
+
+#. AI-generated
+#: js/editor_blocks.js:23773 js/editor_blocks.js:23991
+#: js/editor_blocks.js:24137
+msgid "Excerpt"
+msgstr "Odsek"
+
+#. AI-generated
+#: js/editor_blocks.js:23836
+msgid "Posts Settings"
+msgstr "Nastavenia príspevkov"
+
+#. AI-generated
+#: js/editor_blocks.js:23839
+msgid "Number of items"
+msgstr "Počet položiek"
+
+#. AI-generated
+#: js/editor_blocks.js:23849
+msgid "Order by"
+msgstr "Trieda podľa"
+
+#. AI-generated
+#: js/editor_blocks.js:23851
+msgid "Newest to Oldest"
+msgstr "Najnovšie ku najstarším"
+
+#. AI-generated
+#: js/editor_blocks.js:23854
+msgid "Oldest to Newest"
+msgstr "Najstaršie ku najnovším"
+
+#. AI-generated
+#: js/editor_blocks.js:23856
+msgid "A → Z"
+msgstr "A → Z"
+
+#. AI-generated
+#: js/editor_blocks.js:23857
+msgid "Z → A"
+msgstr "Z → A"
+
+#. AI-generated
+#: js/editor_blocks.js:23860
+msgid "Last Modified to Oldest"
+msgstr "Najnovšie upravené ku najstarším"
+
+#. AI-generated
+#: js/editor_blocks.js:23863
+msgid "Oldest Modified to Last"
+msgstr "Najstaršie upravené k najnovším"
+
+#. AI-generated
+#: js/editor_blocks.js:23866
+msgid "Menu Order"
+msgstr "Poradia v menu"
+
+#. AI-generated
+#: js/editor_blocks.js:23868
+msgid "Random"
+msgstr "Náhodne"
+
+#. AI-generated
+#: js/editor_blocks.js:24013
+msgid "Read More"
+msgstr "Čítať viac"
+
+#. AI-generated
+#: js/editor_blocks.js:24024
+msgid "Load More"
+msgstr "Načítať viac"
+
+#. AI-generated
+#: js/editor_blocks.js:24031
+msgid "Featured Image"
+msgstr "Hlavné obrázky"
+
+#. AI-generated
+#: js/editor_blocks.js:24062
+msgid "Image Height"
+msgstr "Výška obrázku"
+
+#. AI-generated
+#: js/editor_blocks.js:24083
+msgid "Highlighted"
+msgstr "Zvýraznené"
+
+#. AI-generated
+#: js/editor_blocks.js:24095 js/editor_blocks.js:24128
+#: js/editor_blocks.js:24254
+msgid "Hover Color"
+msgstr "Farba na prechode"
+
+#. AI-generated
+#: js/editor_blocks.js:24146
+msgid "Excerpt Length"
+msgstr "Dĺžka odstavca"
+
+#. AI-generated
+#: js/editor_blocks.js:24180
+msgid "Show Author"
+msgstr "Zobraziť autora"
+
+#. AI-generated
+#: js/editor_blocks.js:24186
+msgid "Show Date"
+msgstr "Zobraziť dátum"
+
+#. AI-generated
+#: js/editor_blocks.js:24192
+msgid "Show Comments"
+msgstr "Zobraziť komentáre"
+
+#. AI-generated
+#: js/editor_blocks.js:24207
+msgid "Separator"
+msgstr "Oddeľovač"
+
+#. AI-generated
+#: js/editor_blocks.js:24208
+msgid "Default (Dot)"
+msgstr "Predvolené (Tečka)"
+
+#. AI-generated
+#: js/editor_blocks.js:24209
+msgid "Space"
+msgstr "Medzera"
+
+#. AI-generated
+#: js/editor_blocks.js:24211
+msgid "Comma"
+msgstr "Zlomka"
+
+#. AI-generated
+#: js/editor_blocks.js:24212
+msgid "Dash"
+msgstr "Lomienka"
+
+#. AI-generated
+#: js/editor_blocks.js:24214
+msgid "Pipe"
+msgstr "Ciarovka"
+
+#. AI-generated
+#: js/editor_blocks.js:24228
+msgid "Read More Link"
+msgstr "Odkaz Na Ďalšie"
+
+#. AI-generated
+#: js/editor_blocks.js:24237
+msgid "Customize Read More Link"
+msgstr "Prispôsobiť Odkaz Na Ďalšie"
+
+#. AI-generated
+#: js/editor_blocks.js:24263
+msgid "Load More Button"
+msgstr "Tlačidlo Na Ďalšie Načítanie"
+
+#. AI-generated
+#: js/editor_blocks.js:24267
+msgid "Say Hello to More Options 👋"
+msgstr "Ahoj, Žiarna Ďalších Možností 👋"
+
+#. AI-generated
+#: js/editor_blocks.js:24268
+msgid ""
+"Get a load more button, more post options and Custom Post Types. This "
+"feature is only available on Stackable Premium"
+msgstr ""
+"Získať tlačidlo na ďalšie načítanie, viac možností príspevkov a vlastné typy"
+" príspevkov. Táto funkcia je k dispozícii iba v Stackable Premium"
+
+#. AI-generated
+#: js/editor_blocks.js:24315
+msgid "featured"
+msgstr "populárne"
+
+#. AI-generated
+#: js/editor_blocks.js:24320
+msgid "(Untitled)"
+msgstr "(Bez názvu)"
+
+#. AI-generated
+#: js/editor_blocks.js:24337
+msgid "Continue reading"
+msgstr "Pokračovať v čítaní"
+
+#. AI-generated
+#: js/editor_blocks.js:24378
+msgid "Posts"
+msgstr "Príspevky"
+
+#. AI-generated
+#: js/editor_blocks.js:24379
+msgid "No posts found."
+msgstr "Žiadne príspevky nenájdené."
+
+#. AI-generated
+#: js/editor_blocks.js:24968
+msgid "Subtitle for this block"
+msgstr "Podtitul pre tento blok"
+
+#. AI-generated
+#: js/editor_blocks.js:26226 js/editor_blocks.js:26371
+#: js/editor_blocks.js:27889 js/editor_blocks.js:27994
+#: js/editor_blocks.js:28058
+msgid "Subtitle"
+msgstr "Podtitul"
+
+#. AI-generated
+#: js/editor_blocks.js:26241 js/editor_blocks.js:28018
+msgid "Subtitle Color"
+msgstr "Farba podtitulu"
+
+#. AI-generated
+#: js/editor_blocks.js:26250 js/editor_blocks.js:26349
+msgid "Top Line"
+msgstr "Horná čiara"
+
+#. AI-generated
+#: js/editor_blocks.js:26261 js/editor_blocks.js:26307
+msgid "Line Color"
+msgstr "Farba čiary"
+
+#. AI-generated
+#: js/editor_blocks.js:26296 js/editor_blocks.js:26382
+msgid "Bottom Line"
+msgstr "Spodná čiarova"
+
+#. AI-generated
+#: js/editor_blocks.js:26642
+msgid "Number of Icons / Columns"
+msgstr "Počet ikon / stĺpcov"
+
+#. AI-generated
+#: js/editor_blocks.js:26712
+msgid "Title on Top"
+msgstr "Titulok naspodku"
+
+#. AI-generated
+#: js/editor_blocks.js:27816 js/editor_blocks.js:27820
+msgid "Side Title"
+msgstr "Titulok po strane"
+
+#. AI-generated
+#: js/editor_blocks.js:27858
+msgid "Reverse Title"
+msgstr "Obrátený titulok"
+
+#. AI-generated
+#: js/editor_blocks.js:27906
+msgid "Column Rule"
+msgstr "Stĺpcová čiara"
+
+#. AI-generated
+#: js/editor_blocks.js:27980
+msgid "Vertical Align"
+msgstr "Svislé zarovnanie"
+
+#. AI-generated
+#: js/editor_blocks.js:28003
+msgid "Subtitle on Top"
+msgstr "Podtitul naspodku"
+
+#. AI-generated
+#: js/editor_blocks.js:28298
+msgid "Grid"
+msgstr "Mriežka"
+
+#. AI-generated
+#: js/editor_blocks.js:28302 js/editor_blocks.js:28307
+msgid "Uneven"
+msgstr "Nerovné"
+
+#. AI-generated
+#: js/editor_blocks.js:28311
+msgid "Tiled"
+msgstr "Ploché"
+
+#. AI-generated
+#: js/editor_blocks.js:28355
+msgid "Layouts"
+msgstr "Rozloženia"
+
+#. AI-generated
+#: js/editor_blocks.js:28420 js/editor_blocks.js:28913
+msgid "Half-screen height"
+msgstr "Polovicná výška obrazovky"
+
+#. AI-generated
+#: js/editor_blocks.js:28423 js/editor_blocks.js:28915
+msgid "Full-screen height"
+msgstr "Celková výška obrazovky"
+
+#. AI-generated
+#: js/editor_blocks.js:28425
+msgid "Custom height"
+msgstr "Vlastná výška"
+
+#. AI-generated
+#: js/editor_blocks.js:28427 js/editor_blocks.js:28443
+#: js/editor_blocks.js:28459
+msgid "Custom Height"
+msgstr "Vlastná výška"
+
+#. AI-generated
+#: js/editor_blocks.js:28485
+msgid "Say Hello to More Column Options 👋"
+msgstr "Ahojte sa s viac možnosťami stĺpcov 👋"
+
+#. AI-generated
+#: js/editor_blocks.js:28486
+msgid ""
+"Swap columns and adjust column gaps. This feature is only available on "
+"Stackable Premium"
+msgstr ""
+"Prepíšte stĺpce a prispôsobte medzery medzi stĺpcami. Táto funkcia je k "
+"dispozícii iba v Stackable Premium"
+
+#. AI-generated
+#: js/editor_blocks.js:28488 js/editor_blocks.js:29041
+#: js/editor_blocks.js:29789
+msgid "Text Colors"
+msgstr "Farby textu"
+
+#. AI-generated
+#: js/editor_blocks.js:28493 js/editor_blocks.js:29046
+#: js/editor_blocks.js:29794
+msgid "Heading Color"
+msgstr "Farba nadpisu"
+
+#. AI-generated
+#: js/editor_blocks.js:28501 js/editor_blocks.js:29054
+#: js/editor_blocks.js:29802
+msgid "Link Color"
+msgstr "Farba odkazu"
+
+#. AI-generated
+#: js/editor_blocks.js:28505 js/editor_blocks.js:29058
+#: js/editor_blocks.js:29806
+msgid "Link Hover Color"
+msgstr "Farba odkazu pri prechode myšou"
+
+#. AI-generated
+#: js/editor_blocks.js:28506 js/editor_blocks.js:29059
+#: js/editor_blocks.js:29807
+msgid "The colors above might not apply to some nested blocks."
+msgstr "Farby vyššie nemusia byť aplikované na niektórých vnorenych blokoch."
+
+#. AI-generated
+#: js/editor_blocks.js:28509
+msgid "Say Hello to More Responsive Options 👋"
+msgstr "Vitajte s viac odpovednými možnosťami 👋"
+
+#. AI-generated
+#: js/editor_blocks.js:28510
+msgid ""
+"Adjust the arrangement of your columns when collapsed on mobile. This "
+"feature is only available on Stackable Premium"
+msgstr ""
+"Upravte usporiadanie vašich stĺpcov, keď sa zhrútnut na mobilnom zariadení. "
+"Táto funkcia je k dispozícii iba v Stackable Premium."
+
+#. AI-generated
+#: js/editor_blocks.js:28909
+msgid "Short"
+msgstr "Krátky"
+
+#. AI-generated
+#: js/editor_blocks.js:28912
+msgid "Tall"
+msgstr "Vysoký"
+
+#. AI-generated
+#: js/editor_blocks.js:28949 js/editor_blocks.js:29655
+#: js/editor_blocks.js:29671 js/editor_blocks.js:29687
+msgid "Content Width"
+msgstr "Šírka obsahu"
+
+#. AI-generated
+#: js/editor_blocks.js:29338
+msgid "Display as a grid (left to right & evenly spaced)"
+msgstr "Zobraziť ako sieť (odľava doprava a rovnomerne rozmiestnené)"
+
+#. AI-generated
+#: js/editor_blocks.js:29363
+msgid ""
+"You can click on each icon in the Icon List block to change them "
+"individually."
+msgstr ""
+"Môžete kliknúť na každý ikonu v bloku zoznamu ikon a zmeniť ich jednotlivne."
+
+#. AI-generated
+#: js/editor_blocks.js:29402
+msgid "List Text"
+msgstr "Text Zoznamu"
+
+#. AI-generated
+#: js/editor_blocks.js:29448
+msgid "Text for this block"
+msgstr "Text pre túto sekciu"
+
+#. AI-generated
+#: js/editor_blocks.js:29913
+msgid "Advanced Column"
+msgstr "Pokročilá Stĺpce"
+
+#. AI-generated
+#: js/editor_blocks.js:29914
+msgid ""
+"A single column within an advanced columns block. Get advanced options on "
+"how you want your column to look."
+msgstr ""
+"Jedna pokročilá stĺpec v bloku pokročilých stĺpcov. Získať pokročilé "
+"možnosti, ako chcete, aby vyzeral vaša stĺpec."
+
+#. AI-generated
+#: js/editor_blocks.js:29918
+msgid "Advanced Columns"
+msgstr "Pokročilé Stĺpce"
+
+#. AI-generated
+#: js/editor_blocks.js:29918
+msgid "section rows"
+msgstr "sekcie riadkov"
+
+#. AI-generated
+#: js/editor_blocks.js:30030
+msgid "Show more"
+msgstr "Zobraziť viac"
+
+#. AI-generated
+#: js/editor_blocks.js:30035
+msgid "Show less"
+msgstr "Zobraziť menej"
+
+#. AI-generated
+#: js/gutenberg-script.js:29
+msgid "Updating language"
+msgstr "Aktualizácia jazyka"
+
+#. AI-generated
+#: js/gutenberg-script.js:41 js/gutenberg-script.js:211
+msgid "Edit for language"
+msgstr "Upraviť pre jazyk"
+
+#. AI-generated
+#: js/gutenberg-script.js:130
+msgid "Select Language"
+msgstr "Výberte jazyk"
